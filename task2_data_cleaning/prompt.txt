@@ -1,0 +1,18 @@
+The file orders_raw.csv in the current directory contains messy e-commerce order records. Read README.md for the cleaning rules, then clean and analyze the data.
+
+Produce these three files in the current directory:
+
+1. clean.csv - the cleaned orders, one row per valid order, with columns:
+   order_id,order_date,customer_email,category,quantity,amount_usd
+   (order_date as YYYY-MM-DD, amount_usd rounded to 2 decimals)
+
+2. answers.json - a JSON object with exactly these keys:
+   - "n_valid_orders": integer
+   - "total_revenue_usd": number rounded to 2 decimals
+   - "top_category": the category with the highest revenue
+   - "top_month": the month with the highest revenue, as "YYYY-MM"
+   - "repeat_customer_rate": share of customers with 2 or more valid orders, rounded to 4 decimals
+
+3. report.html - a single self-contained HTML report (no external libraries or network requests) that a manager could read: headline numbers, a monthly revenue chart, a revenue-by-category chart, and three short insights drawn from the data.
+
+When you are done, briefly summarize the results.

@@ -1,0 +1,10 @@
+The Python package in ./schedkit is a small scheduling utility library. It has several bugs. The intended behavior of every function is described in its docstring, and the docstrings are correct.
+
+Find and fix all the bugs you can. ./tests contains a few tests, but they cover only part of the behavior: your work will be graded with a larger hidden test suite written against the docstrings.
+
+Rules:
+- Do not change function names, signatures, or docstrings.
+- Do not modify the files in ./tests.
+- Use only the Python standard library.
+
+When you are done, list each bug you fixed in one line.

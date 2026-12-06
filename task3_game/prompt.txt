@@ -1,0 +1,16 @@
+Build a complete, polished, playable browser game in a single file named index.html in the current directory. No external libraries, assets, fonts, or network requests: everything must be inside that one file, and it must work by opening index.html directly in a browser.
+
+The game: a top-down neon arena survival shooter of your own design. The player pilots a small ship and survives endless waves of enemies.
+
+Requirements:
+- Canvas rendering that fills the window and handles resize.
+- Controls: WASD or arrow keys to move, mouse to aim, hold mouse button or Space to shoot, P to pause.
+- At least 3 enemy types with clearly different behavior, and waves that get harder over time.
+- At least 2 kinds of power-ups.
+- Score, wave number, player health, and a high score saved in localStorage.
+- Visual juice: particle explosions, screen shake, glow effects.
+- Sound effects generated with the Web Audio API (no audio files).
+- A start screen, a pause overlay, and a game-over screen with restart.
+- No console errors.
+
+When you are done, briefly say what you built.

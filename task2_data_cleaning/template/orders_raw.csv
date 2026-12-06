@@ -1,0 +1,2233 @@
+order_id,order_date,customer_email,category,quantity,amount,currency
+ORD-10001,2026-09-20,once0@mail.example, electronics,1,96.43,USD
+ORD-10003,2026-11-24,once1@mail.example,HOME,4,325.88,USD
+ORD-10007,2 Apr 2026,once2@mail.example, home,1,101.43,USD
+ORD-10011,03/19/2026,user146@mail.example,Outdoor,0, 151.22 ,USD
+ORD-10013,23 Apr 2026,user154@mail.example,TOYS,2, $25.02 ,USD
+ORD-10014,27 Apr 2026,user050@mail.example,Beauty,4,68.01,USD
+ORD-10016,2026-01-24, Once6@mail.example ,BEAUTY,4,110.87,USD
+ORD-10018,2026-06-04,user325@mail.example,Books,4, 24.97 ,USD
+ORD-10021,2026-06-09,user273@mail.example, toys,2,107.24,USD
+ORD-10022,2026-02-18,user353@mail.example,Outdoor,4,$242.99,USD
+ORD-10025,2026-04-12,USER244@MAIL.EXAMPLE,BOOKS,3,$27.73,USD
+ORD-10026,2026-07-01,USER412@MAIL.EXAMPLE,BOOKS,4,95.52,usd
+ORD-10029,03/09/2026,USER226@MAIL.EXAMPLE,OUTDOOR,3,198.74,USD
+ORD-10030,2026-04-15,once13@mail.example,toys  ,2, $13.81 ,USD
+ORD-10034,2026-04-04, User274@mail.example , home,2,$181.96,USD
+ORD-10038,2026-02-13,user362@mail.example,HOME,4,$92.13,USD
+ORD-10040,07/16/2026,user317@mail.example,Home,3,€74.26,EUR
+ORD-10041,15 Sep 2026,user325@mail.example,Books,3, €25.90 ,EUR
+ORD-10043,10/13/2026,USER256@MAIL.EXAMPLE, outdoor,-2,215.24,EUR
+ORD-10046,2026-08-19, User313@mail.example ,Electronics,4,483.64,USD
+ORD-10049,2026-10-24,user067@mail.example,Books,1,$98.03,USD
+ORD-10053,08/04/2026,user317@mail.example, outdoor,1,$192.58,usd
+ORD-10057,22 Apr 2026,user059@mail.example,Books,4,11.22,USD
+ORD-10058,22 Jun 2026,user385@mail.example, electronics,4,$160.78,USD
+ORD-10060,20 Jan 2026,user391@mail.example,Toys,1,40.54,USD
+ORD-10061,04/22/2026,user192@mail.example,ELECTRONICS,-1,297.01,USD
+ORD-10062,2 Dec 2026,USER235@MAIL.EXAMPLE,Beauty,1,$58.79,usd
+ORD-10064,2026-04-13, User109@mail.example ,Electronics,2,168.28,USD
+ORD-10065,2026-10-03,user169@mail.example,Toys,-2,$110.67,USD
+ORD-10068,07/17/2026,user248@mail.example,Books,2,$32.24,usd
+ORD-10069,24 Jan 2026,qa1@test.example,BOOKS,1,15.77,USD
+ORD-10070,07/15/2026,user063@mail.example,Books,3,$9.01,USD
+ORD-10074,11/17/2026,user116@mail.example,ELECTRONICS,4,410.64,USD
+ORD-10075,11/16/2026,USER042@MAIL.EXAMPLE, beauty,4,62.93,USD
+ORD-10079,22 Jun 2026,user270@mail.example,Beauty,1,68.24,usd
+ORD-10080,2026-12-01,user398@mail.example,Books,1,$16.34,USD
+ORD-10083,16 Aug 2026,user390@mail.example,Home,2,90.55,EUR
+ORD-10086,2026-10-05,user228@mail.example, beauty,4,$46.80,usd
+ORD-10087,2026-02-02,user170@mail.example,Home,1, 79.95 ,USD
+ORD-10088,08/14/2026,user232@mail.example,Books,3, 30.38 ,USD
+ORD-10091,08/20/2026,once40@mail.example, toys,2,€78.37,EUR
+ORD-10092,07/22/2026,user234@mail.example,Home,3,76.26,USD
+ORD-10096,2026-05-22,user312@mail.example,Toys,3,33.08,usd
+ORD-10097,2026-07-05,user109@mail.example,Electronics,2,€362.14,EUR
+ORD-10101,09/24/2026,user285@mail.example,Books,3,28.21,USD
+ORD-10105,3 Dec 2026,USER280@MAIL.EXAMPLE,Beauty,1,$123.98,USD
+ORD-10107,02/13/2026,user281@mail.example,Beauty,3,N/A,EUR
+ORD-10109,11 Jan 2026,user031@mail.example,Electronics,3,151.64,EUR
+ORD-10111,2026-06-15,USER337@MAIL.EXAMPLE,Toys,4,58.74,USD
+ORD-10113,08/10/2026,once49@mail.example, toys,1, 51.90 ,eur
+ORD-10116,2026-09-24,user081@mail.example,HOME,1,142.26,USD
+ORD-10119,2026-03-21,user052@mail.example,Books,1,38.55,EUR
+ORD-10120,7 Nov 2026, User326@mail.example ,TOYS,3,$33.20,USD
+ORD-10122,05/16/2026,user380@mail.example, electronics,2,168.94,USD
+ORD-10125,28 Sep 2026,user286@mail.example, electronics,4,210.22,EUR
+ORD-10126,2026-11-18,user203@mail.example,Electronics,1,285.67,USD
+ORD-10129,2026-02-05,ONCE56@MAIL.EXAMPLE, beauty,3, $130.59 ,usd
+ORD-10130,2026-11-24,user353@mail.example,Home,4,€98.77,EUR
+ORD-10132,2026-10-13,user072@mail.example,BOOKS,1,13.11,USD
+ORD-10135,2026-08-03,user260@mail.example,Books,4, 53.12 ,EUR
+ORD-10137,2026-05-09,user363@mail.example, electronics,2, $292.81 ,usd
+ORD-10141,2026-08-22,user122@mail.example,Beauty,2,41.20,USD
+ORD-10143,03/19/2026,once62@mail.example,OUTDOOR,3, 379.63 ,USD
+ORD-10146,2026-08-23,once63@mail.example,Books,4, 44.34 ,eur
+ORD-10149,2026-02-13,user385@mail.example,Books,3, $22.42 ,USD
+ORD-10152,2026-02-10,user028@mail.example,Beauty,4,39.97,usd
+ORD-10154,06/18/2026,user385@mail.example,Books,3,77.29,USD
+ORD-10158,2026-09-15,user416@mail.example,Books,1,14.33,EUR
+ORD-10162,2026-10-11, User096@mail.example , books,1, 30.75 ,USD
+ORD-10162,2026-10-11, User096@mail.example , books,1,46.12,USD
+ORD-10164,04/21/2026,user048@mail.example,HOME,4,$189.26,USD
+ORD-10167,2026-11-23,user416@mail.example,Beauty,3,$27.26,USD
+ORD-10170,24 May 2026,user043@mail.example,home  ,3,142.07,EUR
+ORD-10172,2026-10-03, User391@mail.example , home,4,€190.83,EUR
+ORD-10176,2026-05-15,user066@mail.example,OUTDOOR,4,416.70,USD
+ORD-10179,2026-02-18,user149@mail.example,Outdoor,4,$265.78,usd
+ORD-10181,24 Nov 2026,user361@mail.example,Home,1,$156.51,USD
+ORD-10185,2026-01-13, User243@mail.example , toys,2,$103.36,USD
+ORD-10188,2026-10-23,user274@mail.example,Beauty,4,$53.12,usd
+ORD-10189,8 Mar 2026,once78@mail.example,Toys,3, $97.21 ,USD
+ORD-10190,2026-10-11,ONCE79@MAIL.EXAMPLE,Beauty,2,€37.73,EUR
+ORD-10194,2026-10-11,USER126@MAIL.EXAMPLE,Outdoor,4,$138.73,USD
+ORD-10198,2026-08-18, User236@mail.example ,BOOKS,4,33.04,USD
+ORD-10202,05/01/2026,user000@mail.example,Books,2,17.04,EUR
+ORD-10203,2026-10-06,user178@mail.example,home  ,4,$191.15,USD
+ORD-10203,2026-10-06,user178@mail.example,home  ,4,286.73,USD
+ORD-10206,11/04/2026,user228@mail.example,Toys,2, 43.75 ,EUR
+ORD-10209,06/23/2026,user204@mail.example,Electronics,4,€316.79,EUR
+ORD-10210,2026-03-20,user235@mail.example,Toys,3,$42.81,USD
+ORD-10214,11/18/2026,user213@mail.example,ELECTRONICS,4,318.42,USD
+ORD-10216,01/15/2026, Once88@mail.example ,Home,2,99.23,EUR
+ORD-10220,14 Nov 2026,user371@mail.example, outdoor,4,139.52,EUR
+ORD-10221,2026-03-25,user288@mail.example,Books,4,$14.62,USD
+ORD-10225,2026-09-09,once91@mail.example, books,4,14.04,USD
+ORD-10225,2026-09-09,once91@mail.example, books,4, $21.06 ,USD
+ORD-10226,06/11/2026,user003@mail.example,home  ,3,177.17,USD
+ORD-10228,07/04/2026,once93@mail.example,Books,4,70.75,USD
+ORD-10232,02/11/2026,user405@mail.example,Beauty,3,€84.19,EUR
+ORD-10233,2026-08-13,user243@mail.example,ELECTRONICS,3,174.30,USD
+ORD-10237,2026-10-22,user129@mail.example,Electronics,4,287.19,USD
+ORD-10238,2026-03-14,user415@mail.example,ELECTRONICS,3, 419.60 ,USD
+ORD-10241,2026-10-11,user058@mail.example,Electronics,1,484.47,EUR
+ORD-10243,2026-06-26,user375@mail.example,Outdoor,1,179.13,USD
+ORD-10246,10/05/2026,user404@mail.example,electronics  ,4, $501.23 ,USD
+ORD-10250,05/06/2026,QA6@TEST.example,Home,2,€68.94,EUR
+ORD-10253,22 Jul 2026,user291@mail.example,Beauty,2,28.94,USD
+ORD-10257,2026-05-17,user033@mail.example, electronics,2,€210.38,EUR
+ORD-10258,02/18/2026,once104@mail.example, books,1,94.52,USD
+ORD-10261,2026-12-04,user035@mail.example,Home,4,$132.19,USD
+ORD-10262,2026-05-06,user329@mail.example,home  ,1,201.12,USD
+ORD-10264,10/11/2026, User086@mail.example ,Electronics,1,324.62,EUR
+ORD-10265,14 Jun 2026,user268@mail.example,OUTDOOR,3, $188.14 ,USD
+ORD-10266,02/08/2026,user384@mail.example,Books,4,€13.38,EUR
+ORD-10268,2026-01-16,user024@mail.example,Home,1, 220.57 ,USD
+ORD-10269,03/01/2026,once111@mail.example,Books,1, 26.20 ,USD
+ORD-10271,16 Mar 2026,USER219@MAIL.EXAMPLE,Beauty,4,58.76,USD
+ORD-10274,05/18/2026,user295@mail.example, outdoor,2,,usd
+ORD-10276,03/11/2026, Once114@mail.example ,Books,2,$16.88,usd
+ORD-10278,2026-07-16, Once115@mail.example ,Books,1,24.37,USD
+ORD-10281,07/18/2026,once116@mail.example,Books,4,$21.77,USD
+ORD-10285,4 Nov 2026,once117@mail.example,books  ,4,$41.17,USD
+ORD-10286,01/25/2026,user006@mail.example,electronics  ,2,$353.50,USD
+ORD-10290,2026-02-26,user096@mail.example, toys,1,15.24,EUR
+ORD-10291,2026-11-21,user003@mail.example,BOOKS,2,9.23,EUR
+ORD-10293,09/01/2026,user041@mail.example,electronics  ,2, $230.12 ,usd
+ORD-10297,09/02/2026,user388@mail.example,Toys,3,$25.45,USD
+ORD-10301,2026-02-10,user368@mail.example,Electronics,1,€214.22,EUR
+ORD-10304,17 Jul 2026,user398@mail.example,BEAUTY,3,$43.32,USD
+ORD-10305,11/04/2026,user380@mail.example, electronics,4, $358.33 ,USD
+ORD-10306,08/27/2026,user417@mail.example,Books,2,$62.18,USD
+ORD-10309,01/25/2026,user172@mail.example,TOYS,2,31.30,USD
+ORD-10313,2026-11-14,user191@mail.example,Electronics,2,463.75,usd
+ORD-10316,7 Apr 2026, User327@mail.example ,Books,2,30.13,EUR
+ORD-10317,9 Nov 2026,once130@mail.example,Beauty,3,$98.21,USD
+ORD-10319,10/05/2026,user297@mail.example,Home,2,$249.50,USD
+ORD-10323,2026-06-02,user387@mail.example,books  ,2,N/A,eur
+ORD-10325,2026-08-09,user176@mail.example,Books,1,9.45,USD
+ORD-10328,09/17/2026,user071@mail.example,Beauty,1,27.96,EUR
+ORD-10330,23 Nov 2026,qa5@test.example,Books,3, $15.85 ,USD
+ORD-10334,2026-06-27,user016@mail.example,ELECTRONICS,2,317.20,USD
+ORD-10337,2026-06-11,user139@mail.example,Books,1,18.76,EUR
+ORD-10339,2026-01-02,user117@mail.example,Electronics,3, $334.19 ,usd
+ORD-10340,4 May 2026,user216@mail.example, home,1,$199.16,usd
+ORD-10343,02/14/2026,user390@mail.example,books  ,1,36.82,USD
+ORD-10344,06/24/2026,user258@mail.example,Home,3,€116.72,eur
+ORD-10346,2026-09-16,user251@mail.example,Beauty,3,69.21,USD
+ORD-10350,2026-08-12,user130@mail.example,Outdoor,4,$249.14,USD
+ORD-10351,2026-11-06,user258@mail.example,Toys,1, 26.55 ,USD
+ORD-10354,2026-02-25,user321@mail.example, beauty,4,35.47,USD
+ORD-10357,2026-09-16, Once146@mail.example ,electronics  ,3, 116.03 ,USD
+ORD-10358,5 Jan 2026,user393@mail.example,Books,1,119.74,USD
+ORD-10359,05/07/2026,user055@mail.example,Electronics,3,631.83,EUR
+ORD-10363,05/04/2026,user105@mail.example,HOME,3, $293.94 ,USD
+ORD-10367,03/15/2026,user270@mail.example, outdoor,3,128.33,USD
+ORD-10369,2026-06-25,user261@mail.example,Books,2,€17.65,EUR
+ORD-10369,2026-06-25,user261@mail.example,Books,2,26.47,EUR
+ORD-10372,2026-11-14,user131@mail.example,BOOKS,3,N/A,usd
+ORD-10374,2026-05-27,USER299@MAIL.EXAMPLE,beauty  ,2,€162.91,EUR
+ORD-10376,23 Apr 2026,user039@mail.example,Home,3,181.60,USD
+ORD-10378,2026-09-25,user369@mail.example,Electronics,4,$153.92,USD
+ORD-10379,2026-09-21,user065@mail.example,Outdoor,2,186.09,USD
+ORD-10380,02/24/2026,user240@mail.example,BEAUTY,3,€71.26,eur
+ORD-10383,2026-04-24,once158@mail.example,Books,3,$68.17,USD
+ORD-10387,2 Feb 2026,user073@mail.example,Home,2,$101.80,USD
+ORD-10389,05/14/2026,user347@mail.example,beauty  ,2,56.24,USD
+ORD-10391,11/18/2026,USER142@MAIL.EXAMPLE,ELECTRONICS,-1, $433.10 ,USD
+ORD-10393,4 Sep 2026,user121@mail.example,Toys,2,72.07,usd
+ORD-10396,2026-08-16,user126@mail.example,Beauty,4,35.12,EUR
+ORD-10398,2026-06-28,user348@mail.example,Electronics,4,745.39,USD
+ORD-10399,01/05/2026,user186@mail.example, books,3,31.68,USD
+ORD-10403,2026-06-04,user117@mail.example,Toys,1,47.01,EUR
+ORD-10407,2 Mar 2026,user287@mail.example, books,2,38.61,USD
+ORD-10411,22 Oct 2026,user051@mail.example,Home,3,58.34,EUR
+ORD-10413,2026-04-25,user338@mail.example,Electronics,1,208.77,USD
+ORD-10417,2026-04-02,qa1@test.example,TOYS,2,24.63,usd
+ORD-10418,2026-08-24,user290@mail.example,Books,3, $17.77 ,USD
+ORD-10422,07/18/2026,user388@mail.example,Electronics,3, $423.96 ,usd
+ORD-10423,2026-04-21,user231@mail.example,Electronics,4, 131.14 ,eur
+ORD-10427,10/03/2026,user208@mail.example,Electronics,3,$177.73,USD
+ORD-10429,10/16/2026,user311@mail.example,Electronics,3,336.16,USD
+ORD-10431,11/17/2026,user417@mail.example,Outdoor,3, 154.57 ,USD
+ORD-10432,12/01/2026,user240@mail.example,TOYS,4,27.13,EUR
+ORD-10434,05/06/2026,user055@mail.example,TOYS,3,$9.22,USD
+ORD-10435,2026-05-02,USER367@MAIL.EXAMPLE,Toys,1,$91.11,USD
+ORD-10439,2026-10-06,user258@mail.example,HOME,2,$85.87,USD
+ORD-10443,2026-02-06,user403@mail.example, books,4,71.72,USD
+ORD-10446,18 Oct 2026,user155@mail.example,Beauty,3,96.29,USD
+ORD-10450,2026-10-09,user093@mail.example,Electronics,2,310.02,EUR
+ORD-10454,17 Oct 2026,once184@mail.example,electronics  ,2,$791.12,USD
+ORD-10458,10/11/2026, User101@mail.example ,Outdoor,3,364.98,USD
+ORD-10460,07/20/2026,USER108@MAIL.EXAMPLE,beauty  ,4,$13.86,USD
+ORD-10461,27 Sep 2026,user153@mail.example,Books,1,33.22,USD
+ORD-10463,2026-01-03,user046@mail.example,Home,-1, 168.59 ,USD
+ORD-10464,2026-08-17,user353@mail.example,BEAUTY,3,$89.54,USD
+ORD-10465,2026-01-25, User073@mail.example ,Books,1, 9.71 ,USD
+ORD-10466,2026-06-02,user046@mail.example,BOOKS,4, 20.63 ,usd
+ORD-10468,2026-04-05,user396@mail.example,books  ,4,,USD
+ORD-10470,11/27/2026,user184@mail.example, toys,4,34.72,EUR
+ORD-10471,03/19/2026,user054@mail.example,books  ,4, $9.41 ,USD
+ORD-10473,2026-02-04,ONCE195@MAIL.EXAMPLE,HOME,3,$138.22,USD
+ORD-10474,2026-10-17,user262@mail.example,Electronics,4,$510.67,USD
+ORD-10477,2026-04-15,user317@mail.example,Home,4, €97.56 ,EUR
+ORD-10479,2026-03-21,user354@mail.example,beauty  ,1,98.65,EUR
+ORD-10482,02/07/2026,user130@mail.example,Books,2,$16.78,USD
+ORD-10486,01/03/2026,user286@mail.example, books,1,$26.06,USD
+ORD-10488,2026-11-14,once201@mail.example, outdoor,3,$77.73,USD
+ORD-10492,03/24/2026,once202@mail.example,Electronics,1, $368.12 ,USD
+ORD-10496,11/19/2026,user385@mail.example,Home,1,$429.08,USD
+ORD-10500,2026-09-03,user085@mail.example,Home,3, €314.67 ,EUR
+ORD-10504,2026-09-05,user255@mail.example,HOME,3,58.08,USD
+ORD-10507,22 Sep 2026,once206@mail.example,Electronics,2,153.64,usd
+ORD-10511,2026-02-15,user124@mail.example,Books,3,23.07,USD
+ORD-10512,2026-05-07,user133@mail.example,toys  ,3, €72.61 ,EUR
+ORD-10514,11/22/2026,user333@mail.example,Books,1,12.52,usd
+ORD-10518,2026-02-04,user174@mail.example,Electronics,2,450.39,USD
+ORD-10519,2026-08-17,user129@mail.example,Books,4, 12.44 ,USD
+ORD-10520,2026-03-03,USER089@MAIL.EXAMPLE,Home,2,100.78,USD
+ORD-10523,01/13/2026,once213@mail.example,Home,4,214.07,USD
+ORD-10525,08/24/2026,user404@mail.example,Books,2,22.14,USD
+ORD-10526,2026-11-14,user313@mail.example, beauty,2, 54.37 ,USD
+ORD-10527,06/04/2026,user182@mail.example,ELECTRONICS,2,248.80,usd
+ORD-10527,06/04/2026,user182@mail.example,ELECTRONICS,2,373.20,usd
+ORD-10528,03/15/2026,once217@mail.example,Electronics,1,335.12,USD
+ORD-10532,2026-11-01, User087@mail.example , home,3,$85.83,USD
+ORD-10532,2026-11-01, User087@mail.example , home,3,$128.75,USD
+ORD-10536,2026-10-17,user074@mail.example,Electronics,4,€279.00,EUR
+ORD-10538,2026-05-15,user391@mail.example,Books,3,$17.50,USD
+ORD-10541,2026-06-20,user084@mail.example,HOME,0,$178.90,usd
+ORD-10542,2026-05-28,user262@mail.example, electronics,1,$194.80,USD
+ORD-10544,2026-09-20, Once223@mail.example ,Electronics,3,426.18,USD
+ORD-10548,08/24/2026,user199@mail.example, electronics,1,€158.78,EUR
+ORD-10551,2026-02-17,once225@mail.example,Books,2,16.39,EUR
+ORD-10552,2026-11-27,once226@mail.example,beauty  ,4,63.46,USD
+ORD-10555,11/14/2026,USER240@MAIL.EXAMPLE,ELECTRONICS,4,$559.73,USD
+ORD-10558,03/05/2026,user038@mail.example,Home,2,172.77,USD
+ORD-10562,11/07/2026,QA9@TEST.example,ELECTRONICS,3,$978.58,USD
+ORD-10563,27 Jun 2026,user116@mail.example,electronics  ,4,$194.98,USD
+ORD-10565,2026-05-21,user045@mail.example,Books,4,38.00,EUR
+ORD-10566,03/18/2026,user335@mail.example,Toys,4,$24.72,USD
+ORD-10567,15 Sep 2026,user136@mail.example,Electronics,4,121.85,usd
+ORD-10571,2026-02-02,once234@mail.example,Books,2,36.90,USD
+ORD-10571,2026-02-02,once234@mail.example,Books,2,$55.35,USD
+ORD-10575,2026-04-04,user368@mail.example,Electronics,2, 287.54 ,USD
+ORD-10577,2026-11-15,user310@mail.example,BOOKS,4,24.43,USD
+ORD-10578,27 Oct 2026,user168@mail.example,Books,-1, €58.88 ,EUR
+ORD-10579,05/28/2026,once238@mail.example,BOOKS,1,58.44,USD
+ORD-10581,2026-12-01,user074@mail.example, electronics,2,€341.44,EUR
+ORD-10585,11/28/2026, User122@mail.example ,BOOKS,2,N/A,EUR
+ORD-10589,2026-04-13,user388@mail.example,Beauty,4,53.80,USD
+ORD-10591,25 Feb 2026,user097@mail.example,books  ,4,$38.99,USD
+ORD-10592,08/14/2026,user114@mail.example, home,1,€109.07,eur
+ORD-10594,26 Nov 2026,once244@mail.example,ELECTRONICS,3,€367.68,EUR
+ORD-10597,11/01/2026,USER212@MAIL.EXAMPLE,Electronics,3,€311.17,EUR
+ORD-10598,08/18/2026,user267@mail.example,Books,4,€28.79,EUR
+ORD-10600,2026-05-08, User183@mail.example ,BEAUTY,3,€49.30,EUR
+ORD-10603,21 Jul 2026,user178@mail.example,Home,3,142.35,USD
+ORD-10606,05/02/2026,user097@mail.example, electronics,4, $104.44 ,usd
+ORD-10607,01/21/2026,once250@mail.example,OUTDOOR,3,155.42,USD
+ORD-10607,01/21/2026,once250@mail.example,OUTDOOR,3,$233.13,USD
+ORD-10610,6 Jan 2026,user247@mail.example,Books,2, 30.93 ,usd
+ORD-10614,20 Oct 2026,user296@mail.example, toys,1, 94.26 ,EUR
+ORD-10617,15 Mar 2026,user179@mail.example,Home,4,333.08,EUR
+ORD-10620,2026-11-21,user192@mail.example, books,3,22.68,USD
+ORD-10621,11 Sep 2026, User329@mail.example ,OUTDOOR,3, 231.66 ,EUR
+ORD-10623,2026-02-04,user286@mail.example,Toys,4,45.27,USD
+ORD-10627,2026-12-03,user142@mail.example,Books,3, $47.14 ,USD
+ORD-10631,2026-12-01,user147@mail.example,Books,3,30.53,usd
+ORD-10635,02/10/2026,user107@mail.example,Toys,4,20.74,USD
+ORD-10635,02/10/2026,user107@mail.example,Toys,4,31.11,USD
+ORD-10636,2026-03-05,user416@mail.example,Home,4,164.89,USD
+ORD-10637,2026-05-17, User126@mail.example ,TOYS,1,74.84,USD
+ORD-10641,2026-01-08,once262@mail.example,Outdoor,-1, 94.39 ,USD
+ORD-10644,2026-02-16,user163@mail.example, beauty,4,,USD
+ORD-10648,2026-12-03,user030@mail.example,Electronics,3,455.70,USD
+ORD-10650,19 May 2026,user308@mail.example,BOOKS,4,$57.21,USD
+ORD-10653,2026-02-03,user066@mail.example, electronics,3,417.48,USD
+ORD-10656,2026-11-07,user112@mail.example,Toys,4,$8.24,USD
+ORD-10657,3 Sep 2026,USER086@MAIL.EXAMPLE,Home,3,96.38,USD
+ORD-10658,01/27/2026,user123@mail.example,BOOKS,4,$40.35,USD
+ORD-10660,10 Aug 2026,ONCE270@MAIL.EXAMPLE,electronics  ,2, 434.33 ,usd
+ORD-10663,2026-04-01,user031@mail.example,Electronics,1,$325.30,USD
+ORD-10665,2026-08-03,user214@mail.example,Electronics,1, €361.22 ,EUR
+ORD-10669,05/19/2026,user381@mail.example,Beauty,3,$26.90,USD
+ORD-10673,08/25/2026,user368@mail.example,Home,1,€167.20,EUR
+ORD-10673,08/25/2026,user368@mail.example,Home,1, 250.80 ,EUR
+ORD-10676,10/14/2026,qa2@test.example,Beauty,2,115.79,USD
+ORD-10678,2026-01-06,user149@mail.example, beauty,2,,USD
+ORD-10679,05/25/2026,user189@mail.example,Home,1, 102.17 ,USD
+ORD-10681,2026-07-09,user089@mail.example, toys,3, 14.74 ,EUR
+ORD-10685,2026-05-25,USER278@MAIL.EXAMPLE,Beauty,2,43.90,usd
+ORD-10688,2026-05-21, User139@mail.example ,Beauty,2,36.76,USD
+ORD-10692,2026-09-01,USER198@MAIL.EXAMPLE,Beauty,4,43.93,USD
+ORD-10694,2026-04-26,user018@mail.example,Electronics,3,529.95,USD
+ORD-10695,2026-06-28,user198@mail.example,Books,3,23.46,USD
+ORD-10697,1 Sep 2026,user332@mail.example,Home,3,143.96,USD
+ORD-10701,12 Nov 2026,user205@mail.example,ELECTRONICS,1, 269.47 ,USD
+ORD-10705,07/13/2026,once286@mail.example,Books,1,$64.06,USD
+ORD-10706,2026-05-02,user166@mail.example,Books,3,12.09,usd
+ORD-10710,20 Oct 2026, User418@mail.example ,Outdoor,4,€221.56,EUR
+ORD-10713,16 Jan 2026,user361@mail.example, home,3,177.34,USD
+ORD-10715,03/26/2026,USER164@MAIL.EXAMPLE,Home,3,€200.60,EUR
+ORD-10718,2026-04-15,once291@mail.example, electronics,2,€243.99,eur
+ORD-10719,2026-11-08,user243@mail.example,Beauty,4,$206.92,usd
+ORD-10722,2026-10-27,user114@mail.example,Electronics,3, $335.08 ,USD
+ORD-10724,2026-09-25,user328@mail.example,Books,3,N/A,USD
+ORD-10726,7 Oct 2026,user093@mail.example,Toys,3,$50.12,USD
+ORD-10730,2026-07-25,once296@mail.example,Toys,4,40.62,EUR
+ORD-10734,2026-07-02,user210@mail.example,ELECTRONICS,-2,425.63,USD
+ORD-10736,2026-07-22,user373@mail.example,Electronics,4,489.62,usd
+ORD-10737,2026-10-02,user101@mail.example,OUTDOOR,2,$292.10,usd
+ORD-10739,11/09/2026,user292@mail.example,Books,4,,USD
+ORD-10743,2026-10-12, User135@mail.example , outdoor,3,59.69,USD
+ORD-10744,11/18/2026,user346@mail.example,BEAUTY,4,105.86,USD
+ORD-10746,05/24/2026,user302@mail.example,Beauty,3,98.17,EUR
+ORD-10750,05/24/2026,user142@mail.example, electronics,2, 383.51 ,EUR
+ORD-10750,05/24/2026,user142@mail.example, electronics,2,€575.26,EUR
+ORD-10753,03/16/2026,user376@mail.example,Outdoor,1,$251.44,USD
+ORD-10754,23 Mar 2026,USER317@MAIL.EXAMPLE, toys,1, $60.52 ,USD
+ORD-10756,2026-10-08,user289@mail.example,Electronics,2,560.42,USD
+ORD-10759,4 Nov 2026,once308@mail.example,books  ,3,$84.65,USD
+ORD-10759,4 Nov 2026,once308@mail.example,books  ,3,$126.98,USD
+ORD-10760,2026-02-17,user294@mail.example,Beauty,3,$102.76,USD
+ORD-10763,2026-05-26,user385@mail.example,Books,2,20.80,USD
+ORD-10766,20 Oct 2026,user023@mail.example,toys  ,4,€26.28,EUR
+ORD-10767,3 Dec 2026, User300@mail.example ,beauty  ,1,$93.27,USD
+ORD-10769,2026-11-09,user337@mail.example,Books,1, 16.79 ,USD
+ORD-10771,05/08/2026,user237@mail.example,toys  ,2,$43.56,USD
+ORD-10772,09/01/2026,user219@mail.example,Books,3,21.88,USD
+ORD-10775,8 Jan 2026,user297@mail.example,Beauty,4,58.22,EUR
+ORD-10778,11/07/2026,user327@mail.example,Outdoor,-2,305.47,EUR
+ORD-10780,2026-06-19,USER242@MAIL.EXAMPLE,Outdoor,2,$46.46,USD
+ORD-10783,2026-09-26,user061@mail.example, books,2,$12.45,USD
+ORD-10787,2026-05-16,user183@mail.example,Books,1,60.58,usd
+ORD-10790,2026-08-24, User187@mail.example ,Toys,2,77.90,USD
+ORD-10793,2026-08-07,user328@mail.example,Books,3,33.21,USD
+ORD-10794,2026-04-05,qa1@test.example,Books,1, 25.26 ,USD
+ORD-10796,2026-02-10,user084@mail.example,Books,2,€20.57,EUR
+ORD-10800,09/17/2026,user288@mail.example,Home,1,268.94,USD
+ORD-10802,06/01/2026, User069@mail.example ,Home,2,331.56,USD
+ORD-10805,2026-01-22,user389@mail.example,toys  ,2,15.49,USD
+ORD-10808,10/24/2026,user415@mail.example,beauty  ,1,$81.82,USD
+ORD-10811,10/12/2026,user413@mail.example,Home,2, $80.46 ,USD
+ORD-10815,2026-07-26,user074@mail.example,Books,3,$52.37,USD
+ORD-10818,11/05/2026,user222@mail.example,Toys,1,46.77,USD
+ORD-10820,11/16/2026, Once332@mail.example ,Electronics,1,173.94,USD
+ORD-10821,2026-07-05, User414@mail.example ,ELECTRONICS,1, 171.77 ,usd
+ORD-10825,4 Jul 2026,user128@mail.example,Books,3,$13.07,USD
+ORD-10828,11/04/2026,user155@mail.example,Toys,4,66.11,USD
+ORD-10832,2026-10-24,user150@mail.example,electronics  ,2, 264.47 ,eur
+ORD-10835,15 Nov 2026, Once337@mail.example ,Toys,2,$21.70,USD
+ORD-10839,10/10/2026,USER288@MAIL.EXAMPLE,Beauty,4,62.14,USD
+ORD-10842,05/09/2026,user148@mail.example, electronics,4, 222.46 ,USD
+ORD-10843,2026-03-12,user183@mail.example,BOOKS,2,21.70,EUR
+ORD-10844,2026-05-20,user352@mail.example,beauty  ,3, $130.15 ,USD
+ORD-10845,24 Nov 2026,user260@mail.example,ELECTRONICS,3,$366.75,USD
+ORD-10847,2026-01-13,user382@mail.example,Outdoor,1,333.13,USD
+ORD-10851,11/05/2026, Once344@mail.example , home,1,,USD
+ORD-10854,04/12/2026,user289@mail.example,toys  ,2,€18.25,EUR
+ORD-10855,12/04/2026,USER176@MAIL.EXAMPLE,Beauty,2,$44.00,USD
+ORD-10859,03/14/2026,user179@mail.example, home,2, €107.53 ,EUR
+ORD-10861,2026-06-15,user270@mail.example,Books,4,23.37,EUR
+ORD-10865,05/05/2026,USER258@MAIL.EXAMPLE,HOME,2,124.95,USD
+ORD-10868,2026-06-18,ONCE350@MAIL.EXAMPLE,Books,-2,$128.67,USD
+ORD-10872,2026-10-18,user088@mail.example, electronics,3,$317.19,USD
+ORD-10876,2026-05-14,USER217@MAIL.EXAMPLE, books,2, 29.45 ,usd
+ORD-10879,25 Aug 2026,user163@mail.example,Beauty,1, 66.42 ,USD
+ORD-10882,2026-10-04, User332@mail.example ,BOOKS,2,36.23,eur
+ORD-10883,25 Jun 2026,user385@mail.example,Electronics,3, 304.36 ,USD
+ORD-10885,2026-07-28,user211@mail.example,Books,2,$37.06,USD
+ORD-10886,06/01/2026, User262@mail.example ,ELECTRONICS,2,$330.42,USD
+ORD-10890,2026-11-16,user187@mail.example,Home,1,184.88,EUR
+ORD-10891,02/24/2026,once359@mail.example,outdoor  ,4, $320.35 ,USD
+ORD-10891,02/24/2026,once359@mail.example,outdoor  ,4,$480.53,USD
+ORD-10894,11/13/2026, User108@mail.example ,ELECTRONICS,3,€182.11,EUR
+ORD-10898,11/14/2026,once361@mail.example,Books,3,$45.17,USD
+ORD-10902,14 Jun 2026,user287@mail.example,Books,3, $19.97 ,USD
+ORD-10904,25 Apr 2026,user224@mail.example, books,3,42.64,USD
+ORD-10907,20 Nov 2026,user004@mail.example,Electronics,3,319.72,USD
+ORD-10909,2026-06-15,user314@mail.example,Electronics,1,$643.60,USD
+ORD-10912,2026-06-16,user169@mail.example,Home,2,231.66,USD
+ORD-10913,2026-04-20, User390@mail.example ,Home,4,119.87,USD
+ORD-10916,08/02/2026,user252@mail.example,Books,3,22.88,EUR
+ORD-10917,08/22/2026,user390@mail.example,BOOKS,3,N/A,USD
+ORD-10919,2 Jun 2026, User048@mail.example ,Books,1,63.33,USD
+ORD-10920,2026-05-08,user387@mail.example,Books,3,26.88,EUR
+ORD-10921,4 Feb 2026,USER131@MAIL.EXAMPLE,Books,1,34.64,USD
+ORD-10925,2026-01-06,user250@mail.example,Outdoor,4,161.22,EUR
+ORD-10928,2026-02-22, Once374@mail.example ,Outdoor,2,,USD
+ORD-10929,10/07/2026,user416@mail.example,Beauty,3,80.12,USD
+ORD-10933,01/28/2026,once376@mail.example,BOOKS,1,$17.70,USD
+ORD-10937,02/02/2026,user039@mail.example,Home,3,110.38,USD
+ORD-10941,8 Oct 2026,user226@mail.example,Toys,2,31.19,EUR
+ORD-10943,6 Nov 2026,user273@mail.example,Home,3,164.74,EUR
+ORD-10945,10/03/2026,user325@mail.example,TOYS,-1,60.94,usd
+ORD-10947,2026-05-15,ONCE381@MAIL.EXAMPLE,Electronics,1,806.08,USD
+ORD-10950,05/26/2026,user419@mail.example,Books,4,40.99,EUR
+ORD-10951,2 Dec 2026,user308@mail.example,Home,3,102.67,EUR
+ORD-10952,04/06/2026,user054@mail.example,Books,3,38.75,USD
+ORD-10956,21 Mar 2026,user260@mail.example,HOME,4, €145.12 ,EUR
+ORD-10959,15 Sep 2026,user274@mail.example,Beauty,2,46.12,USD
+ORD-10960,2026-05-03,user370@mail.example,Home,1,125.54,USD
+ORD-10962,20 Jun 2026,user098@mail.example,Electronics,2,283.28,eur
+ORD-10962,20 Jun 2026,user098@mail.example,Electronics,2,€424.92,eur
+ORD-10964,2026-10-25,USER123@MAIL.EXAMPLE,Toys,3,$26.27,USD
+ORD-10968,2026-11-11,user321@mail.example,BOOKS,1, €9.39 ,EUR
+ORD-10969,2026-04-14, User086@mail.example ,Beauty,4,$81.85,USD
+ORD-10972,2026-10-17,user129@mail.example,BEAUTY,1,$57.18,USD
+ORD-10975,6 Sep 2026,user243@mail.example,Electronics,4, 453.30 ,USD
+ORD-10976,9 Mar 2026,user348@mail.example,ELECTRONICS,3,364.15,USD
+ORD-10977,2026-02-09,user063@mail.example,Electronics,1,$148.62,USD
+ORD-10979,10/06/2026,user348@mail.example,Books,3,22.55,EUR
+ORD-10980,02/27/2026, Once397@mail.example ,Books,3,11.94,EUR
+ORD-10983,06/18/2026, Qa6@test.example ,Home,3,$80.84,USD
+ORD-10986,02/17/2026,user412@mail.example,Electronics,3,338.16,USD
+ORD-10987,9 Feb 2026,user278@mail.example,Electronics,2,$292.62,USD
+ORD-10989,1 Nov 2026,user048@mail.example,Books,1,$24.90,USD
+ORD-10993,2026-06-02, User312@mail.example , beauty,4,57.00,EUR
+ORD-10995,22 Apr 2026, User416@mail.example , beauty,4,$28.13,USD
+ORD-10999,2026-03-11,USER318@MAIL.EXAMPLE,Books,4,€26.12,EUR
+ORD-11002,2026-09-17,user119@mail.example,Outdoor,1,$133.38,USD
+ORD-11004,2026-03-15,user158@mail.example,ELECTRONICS,2,€317.76,eur
+ORD-11007,2026-05-17,QA6@TEST.EXAMPLE,Books,2,24.28,EUR
+ORD-11009,6 May 2026,user294@mail.example, electronics,4,$280.50,USD
+ORD-11013,15 May 2026,user260@mail.example, books,4,24.65,USD
+ORD-11014,08/24/2026,user257@mail.example,Home,3,$197.83,USD
+ORD-11018,2026-09-20,user399@mail.example,Electronics,4,€148.43,EUR
+ORD-11021,2026-01-24,once412@mail.example,Books,4,10.43,USD
+ORD-11024,2026-01-22,user341@mail.example,Home,3, 50.42 ,USD
+ORD-11027,2026-11-04,user042@mail.example,Electronics,2,179.06,usd
+ORD-11028,2026-02-23,user023@mail.example,HOME,2,154.23,EUR
+ORD-11030,2026-12-03,user040@mail.example,Books,3,25.66,USD
+ORD-11032,8 Jan 2026,user252@mail.example,toys  ,4,49.53,USD
+ORD-11033,2026-04-05,user238@mail.example,electronics  ,4, $281.21 ,USD
+ORD-11037,2026-03-05,user246@mail.example,Books,4,34.39,USD
+ORD-11038,09/20/2026, User187@mail.example ,Toys,4,$25.97,USD
+ORD-11039,09/04/2026,user106@mail.example,Home,2,49.17,USD
+ORD-11043,2026-06-09,user270@mail.example,Home,3,262.91,USD
+ORD-11046,03/09/2026,user163@mail.example,ELECTRONICS,1,"$1,144.07",USD
+ORD-11050,2026-02-03,USER157@MAIL.EXAMPLE,Books,2,60.29,USD
+ORD-11051,20 Mar 2026,USER148@MAIL.EXAMPLE,home  ,4, $331.64 ,USD
+ORD-11053,2026-12-03,user183@mail.example, beauty,2, 107.84 ,USD
+ORD-11056,2026-06-10,once427@mail.example,Home,1,$120.69,USD
+ORD-11060,2026-02-09,user346@mail.example,books  ,4,$28.61,USD
+ORD-11061,2 Aug 2026,user236@mail.example,Electronics,4,622.87,USD
+ORD-11064,2026-08-13,once430@mail.example, books,2,34.01,EUR
+ORD-11068,22 Nov 2026,QA3@TEST.example,Toys,3,158.48,USD
+ORD-11072,7 Jul 2026,user274@mail.example,Electronics,1,$151.04,USD
+ORD-11073,05/02/2026,user239@mail.example,Electronics,2,$231.41,USD
+ORD-11075,2026-06-18,user023@mail.example, electronics,2,484.62,USD
+ORD-11078,2026-07-19,user026@mail.example, home,3, 408.44 ,usd
+ORD-11079,2026-04-01, Once436@mail.example ,Toys,2,58.93,USD
+ORD-11083,2026-02-26,user207@mail.example,OUTDOOR,4, $369.74 ,USD
+ORD-11084,2026-05-24,user398@mail.example,TOYS,2,$63.38,USD
+ORD-11085,2026-10-14,user210@mail.example,Outdoor,1, 492.94 ,USD
+ORD-11087,10/14/2026, User152@mail.example ,Books,4,$18.67,usd
+ORD-11089,04/13/2026,user022@mail.example,Electronics,2, 411.21 ,usd
+ORD-11089,04/13/2026,user022@mail.example,Electronics,2,616.81,usd
+ORD-11093,2026-10-17,user255@mail.example,BEAUTY,3,47.92,EUR
+ORD-11094,12 Sep 2026,user390@mail.example, books,1,$15.70,USD
+ORD-11098,2026-11-26,user213@mail.example,Toys,3,34.92,USD
+ORD-11100,12 Feb 2026,user113@mail.example,Home,4,245.11,USD
+ORD-11101,2026-10-12,USER171@MAIL.EXAMPLE,TOYS,4,15.68,EUR
+ORD-11105,11/14/2026,user380@mail.example,books  ,1,19.61,USD
+ORD-11106,14 Feb 2026,user239@mail.example,Electronics,3,$544.19,USD
+ORD-11108,06/16/2026, User382@mail.example ,electronics  ,1,N/A,USD
+ORD-11109,2026-09-08,user133@mail.example, toys,4,51.09,USD
+ORD-11112,2026-10-05, Once451@mail.example , books,3,18.59,USD
+ORD-11115,2026-09-21,user230@mail.example, beauty,1,N/A,EUR
+ORD-11118,2026-03-28,user335@mail.example,Books,4, $18.22 ,usd
+ORD-11120,2026-11-19,user294@mail.example, books,1, €47.02 ,EUR
+ORD-11123,10 Aug 2026,once455@mail.example,Books,2,34.07,usd
+ORD-11126,2026-10-16,user404@mail.example,Books,4,26.73,usd
+ORD-11127,8 Nov 2026, Once457@mail.example ,Electronics,4,188.23,usd
+ORD-11128,09/14/2026,user408@mail.example,Electronics,1, $283.84 ,USD
+ORD-11131,06/05/2026, Once459@mail.example ,BOOKS,4, 22.68 ,USD
+ORD-11135,01/08/2026,user211@mail.example,electronics  ,1, 283.59 ,USD
+ORD-11137,04/16/2026, User062@mail.example ,Toys,3,N/A,EUR
+ORD-11139,2026-05-27, User312@mail.example ,Outdoor,1,95.07,USD
+ORD-11143,2026-01-22,user380@mail.example,toys  ,4,81.26,USD
+ORD-11145,2026-02-11,user339@mail.example,Toys,3,€23.93,EUR
+ORD-11147,2026-09-01,user352@mail.example,Electronics,2, 265.71 ,EUR
+ORD-11151,2026-08-08,USER090@MAIL.EXAMPLE, electronics,3, 579.54 ,USD
+ORD-11151,2026-08-08,USER090@MAIL.EXAMPLE, electronics,3,$869.31,USD
+ORD-11155,11 Oct 2026,user229@mail.example,Outdoor,4,151.68,EUR
+ORD-11159,2026-06-08,user098@mail.example,Electronics,2, $368.65 ,USD
+ORD-11161,2026-11-27,once469@mail.example, beauty,1, 27.73 ,usd
+ORD-11164,2026-03-28,user110@mail.example, books,3,46.95,EUR
+ORD-11166,2026-10-23,user058@mail.example,Beauty,3,€109.06,EUR
+ORD-11169,01/02/2026,user390@mail.example, outdoor,4,$300.61,USD
+ORD-11172,2026-08-10,once473@mail.example,electronics  ,3,256.78,USD
+ORD-11176,07/13/2026,user217@mail.example,books  ,3,$27.08,USD
+ORD-11179,10/09/2026,USER019@MAIL.EXAMPLE,Home,3, $115.51 ,USD
+ORD-11183,2026-09-25,once476@mail.example,books  ,3,$10.26,USD
+ORD-11184,2026-10-05, User273@mail.example ,Electronics,3,N/A,USD
+ORD-11185,07/07/2026,user191@mail.example,Beauty,4, 41.85 ,USD
+ORD-11187,2026-11-11,QA7@TEST.example,electronics  ,2,$280.89,USD
+ORD-11191,2026-11-16,user386@mail.example,Beauty,4, 147.07 ,USD
+ORD-11194,2026-02-23,user412@mail.example,ELECTRONICS,4,$490.85,USD
+ORD-11198,4 Apr 2026, User103@mail.example ,Toys,1,$66.51,USD
+ORD-11202,2026-04-13, User138@mail.example , toys,1,151.80,USD
+ORD-11203,2026-07-16,once484@mail.example,Books,2,24.64,USD
+ORD-11206,2026-10-20,user148@mail.example,toys  ,2,25.95,eur
+ORD-11206,2026-10-20,user148@mail.example,toys  ,2,€38.92,eur
+ORD-11209,04/01/2026,user092@mail.example,Books,1,63.80,usd
+ORD-11210,10/08/2026,user112@mail.example,electronics  ,1,222.43,usd
+ORD-11213,12 Apr 2026,user064@mail.example,Beauty,1,$53.07,USD
+ORD-11215,5 Sep 2026,user119@mail.example,home  ,4,278.95,USD
+ORD-11219,2026-05-03,user327@mail.example,ELECTRONICS,1, $179.85 ,USD
+ORD-11220,27 Nov 2026,user181@mail.example, outdoor,4, $479.27 ,usd
+ORD-11222,01/21/2026,once492@mail.example,toys  ,3,$58.77,USD
+ORD-11226,4 Dec 2026, User095@mail.example ,Home,4,$62.26,USD
+ORD-11226,4 Dec 2026, User095@mail.example ,Home,4, $93.39 ,USD
+ORD-11230,2026-04-23,user134@mail.example,Books,3,6.39,EUR
+ORD-11233,06/06/2026,user366@mail.example,Electronics,3, 361.47 ,EUR
+ORD-11236,2026-02-08,user389@mail.example,Toys,2,N/A,EUR
+ORD-11240,2026-09-11,user289@mail.example,Outdoor,2,€232.45,EUR
+ORD-11241,01/16/2026,user324@mail.example,Outdoor,1,167.65,USD
+ORD-11244,9 Oct 2026,user198@mail.example,Toys,4, 52.46 ,USD
+ORD-11246,2026-05-06,user074@mail.example,Home,2,192.91,USD
+ORD-11250,2026-06-05,user291@mail.example,Toys,1,109.65,USD
+ORD-11254,17 Aug 2026, User355@mail.example ,Books,3,$26.54,USD
+ORD-11255,2026-05-23,user366@mail.example,Home,3,$79.16,USD
+ORD-11257,11/20/2026,user331@mail.example,Beauty,2,€26.32,eur
+ORD-11260,2026-09-07,user267@mail.example, beauty,4, $154.97 ,USD
+ORD-11264,2026-03-15,user033@mail.example,Books,3,€14.77,EUR
+ORD-11266,2026-09-17,user075@mail.example, outdoor,4,€201.77,EUR
+ORD-11269,11/12/2026,qa3@test.example,ELECTRONICS,2,$453.56,USD
+ORD-11273,2026-11-08,user305@mail.example,Home,4,$152.69,USD
+ORD-11277,10/25/2026,USER131@MAIL.EXAMPLE,BEAUTY,1,€112.91,EUR
+ORD-11281,04/25/2026,user050@mail.example,Outdoor,2,$163.98,USD
+ORD-11283,07/25/2026,user180@mail.example,TOYS,1,$60.17,USD
+ORD-11287,05/05/2026,user271@mail.example,Toys,4,88.48,USD
+ORD-11291,2026-12-02,user301@mail.example,Home,4,$89.76,USD
+ORD-11293,2026-05-10,user024@mail.example,Books,1,$7.16,USD
+ORD-11296,10/26/2026,ONCE516@MAIL.EXAMPLE,Electronics,1,473.63,USD
+ORD-11300,11/01/2026,user087@mail.example,Books,2,34.21,EUR
+ORD-11304,06/02/2026,user373@mail.example, outdoor,4,438.98,USD
+ORD-11306,2026-09-01,once519@mail.example,Outdoor,4,€254.20,eur
+ORD-11310,02/03/2026,user113@mail.example, beauty,3,187.14,USD
+ORD-11311,2026-12-02,user049@mail.example,Home,2,,USD
+ORD-11313,2026-05-03,user044@mail.example, toys,4,N/A,USD
+ORD-11314,2026-05-22,user312@mail.example,Books,0,$53.88,USD
+ORD-11318,03/12/2026,user162@mail.example,Toys,4,30.38,USD
+ORD-11320,2026-11-04,user257@mail.example,Home,3,414.76,eur
+ORD-11320,2026-11-04,user257@mail.example,Home,3,622.14,eur
+ORD-11323,2026-05-10,once526@mail.example,ELECTRONICS,4,$216.18,USD
+ORD-11324,2026-01-08,user187@mail.example,ELECTRONICS,1,438.53,EUR
+ORD-11326,07/06/2026,user377@mail.example,Home,4,218.62,USD
+ORD-11328,2026-06-01,once529@mail.example, home,1,€155.45,EUR
+ORD-11332,01/18/2026,user136@mail.example, electronics,2,$477.85,USD
+ORD-11334,2026-03-04,user075@mail.example,Electronics,4,451.49,EUR
+ORD-11337,2026-07-04, User266@mail.example ,Books,3,22.92,USD
+ORD-11337,2026-07-04, User266@mail.example ,Books,3,$34.38,USD
+ORD-11338,2026-04-12,user140@mail.example,Electronics,4,495.52,USD
+ORD-11339,2026-10-06,user412@mail.example,ELECTRONICS,1,244.79,EUR
+ORD-11340,2026-06-24,user312@mail.example,Books,2,34.83,USD
+ORD-11344,9 Jul 2026,user354@mail.example,toys  ,1,€56.79,EUR
+ORD-11348,2026-04-17,once537@mail.example,Toys,0,73.85,EUR
+ORD-11352,22 Apr 2026,user409@mail.example,Beauty,2,293.08,USD
+ORD-11353,28 Nov 2026,user199@mail.example,Books,4, 19.44 ,USD
+ORD-11355,08/04/2026,user324@mail.example,Toys,2,22.80,EUR
+ORD-11357,26 Aug 2026,user384@mail.example,Home,4,148.96,USD
+ORD-11361,11/17/2026,once542@mail.example,Toys,4,N/A,USD
+ORD-11362,08/20/2026,user315@mail.example,Books,2,43.60,USD
+ORD-11366,2026-02-23,once544@mail.example, books,3,11.80,USD
+ORD-11367,2026-11-20,QA9@TEST.example,Home,4,67.77,EUR
+ORD-11369,2026-10-10, User000@mail.example ,ELECTRONICS,4,$498.33,USD
+ORD-11372,2026-08-28,USER129@MAIL.EXAMPLE,Home,3, $103.97 ,USD
+ORD-11372,2026-08-28,USER129@MAIL.EXAMPLE,Home,3,155.95,USD
+ORD-11374,10/09/2026,user261@mail.example,OUTDOOR,1,231.41,USD
+ORD-11378,2026-10-13,user104@mail.example, electronics,4,371.45,EUR
+ORD-11380,2026-10-01,USER322@MAIL.EXAMPLE,Electronics,2,259.68,USD
+ORD-11382,2026-07-12,user349@mail.example,Beauty,3,59.58,USD
+ORD-11385,2026-06-17,once552@mail.example,electronics  ,3, 332.40 ,EUR
+ORD-11389,02/19/2026,user238@mail.example,Books,2, $10.40 ,USD
+ORD-11393,03/23/2026,user049@mail.example,Books,4, $35.23 ,USD
+ORD-11394,2026-09-21,once555@mail.example,Electronics,1,$478.51,USD
+ORD-11398,2026-08-13,user297@mail.example,Toys,3,$60.70,USD
+ORD-11402,03/05/2026,QA5@TEST.EXAMPLE, toys,2,45.08,USD
+ORD-11403,2026-02-24,once558@mail.example,Electronics,4, 418.20 ,USD
+ORD-11405,2026-03-19,user323@mail.example,Books,1,€22.45,EUR
+ORD-11409,06/27/2026,user175@mail.example,Toys,4,20.32,USD
+ORD-11410,2026-08-14,user178@mail.example, home,4,43.24,EUR
+ORD-11411,2026-06-28,user318@mail.example,Electronics,4,446.40,USD
+ORD-11413,05/27/2026,user191@mail.example,OUTDOOR,2,141.42,USD
+ORD-11414,10/09/2026,user006@mail.example,BEAUTY,2,36.43,USD
+ORD-11415,2026-03-05,user363@mail.example,Home,1,119.29,USD
+ORD-11416,2026-10-13,once566@mail.example,Books,2,16.29,USD
+ORD-11417,2026-07-28, User158@mail.example ,BOOKS,2,$12.77,usd
+ORD-11418,21 Jan 2026,user094@mail.example, electronics,4,389.88,USD
+ORD-11422,2026-01-10,user116@mail.example,Books,1,$58.70,usd
+ORD-11424,2026-02-19, User289@mail.example ,ELECTRONICS,4,222.87,USD
+ORD-11426,15 May 2026,user041@mail.example,Books,1, 49.44 ,EUR
+ORD-11430,2026-09-10,user382@mail.example,Books,3,N/A,usd
+ORD-11431,10/19/2026,user352@mail.example,Books,2, $15.83 ,USD
+ORD-11433,2026-05-11,user123@mail.example,Books,2, 56.17 ,USD
+ORD-11437,2026-03-04,user031@mail.example,Beauty,3,62.54,USD
+ORD-11440,2026-10-09,user409@mail.example,BOOKS,1,52.33,USD
+ORD-11441,2026-10-24,user021@mail.example,home  ,2, 142.79 ,USD
+ORD-11445,2026-03-04,user246@mail.example,Books,0,33.34,USD
+ORD-11449,16 Nov 2026, User153@mail.example ,Beauty,2,54.09,USD
+ORD-11451,2026-04-15,user289@mail.example,Toys,1,$30.17,USD
+ORD-11454,2026-08-18,user016@mail.example,HOME,3,,USD
+ORD-11456,09/17/2026,user409@mail.example,Electronics,-1,217.06,USD
+ORD-11459,2026-06-19,user252@mail.example,Home,1, 73.04 ,USD
+ORD-11463,02/26/2026,user084@mail.example,Books,3,$20.03,USD
+ORD-11464,04/01/2026,user166@mail.example, beauty,4, €76.67 ,EUR
+ORD-11465,02/19/2026,user269@mail.example,Home,2,€126.00,EUR
+ORD-11467,2026-10-10,user056@mail.example,Books,3,23.90,USD
+ORD-11471,2026-05-19,user206@mail.example,Books,1,€19.29,EUR
+ORD-11474,8 Jun 2026, Qa8@test.example ,Outdoor,3,$154.39,USD
+ORD-11477,10/07/2026,user167@mail.example,Home,3,$290.77,USD
+ORD-11479,22 Sep 2026,USER073@MAIL.EXAMPLE,Books,2, 30.77 ,usd
+ORD-11483,11/17/2026,user211@mail.example,Books,4,$16.84,USD
+ORD-11486,2026-09-16,user263@mail.example,ELECTRONICS,-1,$683.42,USD
+ORD-11489,2026-06-19,user402@mail.example,Beauty,4,$28.26,USD
+ORD-11490,2026-01-14,once595@mail.example,Electronics,3,$333.92,USD
+ORD-11493,04/05/2026,once596@mail.example,BEAUTY,3,€75.91,EUR
+ORD-11497,1 Oct 2026,user257@mail.example,HOME,3,277.25,EUR
+ORD-11500,2026-11-22,user375@mail.example,OUTDOOR,1,$70.51,USD
+ORD-11500,2026-11-22,user375@mail.example,OUTDOOR,1,105.77,USD
+ORD-11504,2026-09-12,user012@mail.example,Toys,2,€52.13,EUR
+ORD-11506,2026-09-16,user287@mail.example,books  ,4, 20.67 ,USD
+ORD-11509,03/09/2026,user336@mail.example,Electronics,1,$401.33,USD
+ORD-11512,03/10/2026,user301@mail.example, electronics,4,723.36,USD
+ORD-11515,2026-11-08,once603@mail.example,ELECTRONICS,2,$549.59,USD
+ORD-11516,2026-06-22,user042@mail.example,BEAUTY,4,,USD
+ORD-11517,2026-05-28,user298@mail.example,Home,3,$210.88,USD
+ORD-11521,13 Jul 2026,once606@mail.example,Beauty,1, 26.28 ,USD
+ORD-11522,2026-02-23,user389@mail.example,Toys,2,50.27,USD
+ORD-11524,04/23/2026,user367@mail.example,Beauty,2,35.96,USD
+ORD-11525,2026-09-02,user372@mail.example,Books,1,$19.09,USD
+ORD-11528,2026-03-21,user210@mail.example,ELECTRONICS,3,€366.74,EUR
+ORD-11531,2026-01-23,user299@mail.example,Books,4,€16.16,EUR
+ORD-11533,02/10/2026,user048@mail.example,Books,2,$29.70,USD
+ORD-11536,05/27/2026,once613@mail.example,Electronics,2, $253.25 ,USD
+ORD-11537,2026-08-09,user151@mail.example,Outdoor,2,229.66,USD
+ORD-11539,10 Jul 2026,user071@mail.example,home  ,1,€348.61,EUR
+ORD-11543,2026-05-25,user202@mail.example,Outdoor,3,$98.80,USD
+ORD-11547,08/03/2026,user059@mail.example,Outdoor,2, $97.25 ,USD
+ORD-11550,2026-03-05,user340@mail.example,BOOKS,3,39.59,USD
+ORD-11553,10/26/2026, User201@mail.example ,BOOKS,2, 24.04 ,EUR
+ORD-11556,2026-09-08,user051@mail.example, books,1,6.18,usd
+ORD-11559,10/13/2026,QA4@TEST.example,Toys,3, 140.39 ,EUR
+ORD-11560,22 Oct 2026,user207@mail.example,toys  ,3, $94.36 ,USD
+ORD-11563,14 Sep 2026,user121@mail.example, books,3, 41.08 ,USD
+ORD-11564,2026-04-11,user295@mail.example,Home,2,89.23,USD
+ORD-11568,2026-06-22,QA6@TEST.example,Outdoor,1,$251.07,USD
+ORD-11571,2026-07-07, User368@mail.example ,Toys,1,118.32,usd
+ORD-11572,2026-03-07,once627@mail.example,Beauty,1,27.96,USD
+ORD-11575,2026-07-02, User098@mail.example ,Electronics,2,158.54,EUR
+ORD-11577,13 Nov 2026,user371@mail.example,Books,1,58.20,USD
+ORD-11581,1 May 2026,user353@mail.example,beauty  ,1, 99.24 ,EUR
+ORD-11584,05/26/2026,user408@mail.example,Outdoor,3,456.29,EUR
+ORD-11587,04/14/2026,user265@mail.example,Outdoor,1,€296.81,EUR
+ORD-11589,07/09/2026,USER136@MAIL.EXAMPLE,Home,1,85.59,USD
+ORD-11592,11 Sep 2026,user302@mail.example,BOOKS,2,47.86,USD
+ORD-11594,4 Oct 2026,user117@mail.example,Beauty,3,113.39,EUR
+ORD-11595,2026-09-26,USER282@MAIL.EXAMPLE,toys  ,2,60.24,USD
+ORD-11598,2026-02-17,user027@mail.example,Books,4,28.32,USD
+ORD-11601,7 Jul 2026,QA7@TEST.example,BOOKS,2,38.44,USD
+ORD-11603,02/11/2026,user062@mail.example,Electronics,2,832.64,usd
+ORD-11605,21 Nov 2026,user232@mail.example,Toys,3,93.78,EUR
+ORD-11607,02/06/2026,user352@mail.example, electronics,3,359.97,EUR
+ORD-11608,10/05/2026,user180@mail.example,Toys,4, $49.94 ,USD
+ORD-11612,11/24/2026,user119@mail.example,beauty  ,2,94.99,USD
+ORD-11616,2026-05-15,USER036@MAIL.EXAMPLE, books,3,$38.37,usd
+ORD-11619,2026-04-05,user209@mail.example,OUTDOOR,1,225.13,USD
+ORD-11621,02/08/2026,USER402@MAIL.EXAMPLE,Electronics,3,148.34,USD
+ORD-11623,2026-12-04, User348@mail.example ,Toys,4, 45.45 ,USD
+ORD-11627,2026-04-13,USER240@MAIL.EXAMPLE, electronics,2,217.33,USD
+ORD-11628,06/14/2026, User257@mail.example ,Beauty,3,82.50,USD
+ORD-11632,10/24/2026,user207@mail.example,Home,1,42.32,usd
+ORD-11633,26 Aug 2026, User392@mail.example , electronics,4,$307.26,USD
+ORD-11634,2026-02-03,once652@mail.example,Beauty,1, 81.97 ,USD
+ORD-11634,2026-02-03,once652@mail.example,Beauty,1,$122.95,USD
+ORD-11637,2026-11-07,user233@mail.example,Home,1,155.55,EUR
+ORD-11640,02/03/2026, User055@mail.example , electronics,3,562.29,USD
+ORD-11641,2026-10-10,USER051@MAIL.EXAMPLE,Home,3,$248.00,USD
+ORD-11642,07/26/2026,user037@mail.example,TOYS,1,$99.66,USD
+ORD-11645,2026-05-13, Once657@mail.example , books,2,30.26,EUR
+ORD-11646,2026-02-05,user030@mail.example,Books,0,$20.97,usd
+ORD-11649,13 Nov 2026,once659@mail.example, electronics,4, $332.10 ,USD
+ORD-11649,13 Nov 2026,once659@mail.example, electronics,4,$498.15,USD
+ORD-11652,07/28/2026,user032@mail.example,Home,4,$59.74,USD
+ORD-11653,2026-08-22,user047@mail.example,BEAUTY,2,47.13,USD
+ORD-11655,2026-06-18, User180@mail.example ,Toys,2, 45.64 ,EUR
+ORD-11656,2026-03-17,user364@mail.example,beauty  ,1, 38.14 ,USD
+ORD-11657,07/02/2026,once664@mail.example, books,2, $31.92 ,USD
+ORD-11661,11/06/2026,user202@mail.example,books  ,4, 22.16 ,USD
+ORD-11665,2026-08-05,user360@mail.example,Electronics,4,$423.19,USD
+ORD-11666,2026-11-24,user181@mail.example,Beauty,4,,EUR
+ORD-11667,2026-04-24,user177@mail.example,Books,4, $25.05 ,USD
+ORD-11671,2 Mar 2026,user066@mail.example,Toys,4,50.57,USD
+ORD-11674,08/09/2026,USER390@MAIL.EXAMPLE,Home,4,$316.86,usd
+ORD-11676,06/23/2026,user295@mail.example,Books,3,25.78,USD
+ORD-11680,09/01/2026,user094@mail.example,Books,2,$60.13,USD
+ORD-11682,12/03/2026,USER076@MAIL.EXAMPLE,toys  ,-2, 27.34 ,USD
+ORD-11682,12/03/2026,USER076@MAIL.EXAMPLE,toys  ,-2,$41.01,USD
+ORD-11683,10/22/2026,USER090@MAIL.EXAMPLE,Electronics,3, $607.26 ,USD
+ORD-11686,2026-08-20,user198@mail.example,HOME,2,$71.25,USD
+ORD-11689,2026-04-13,USER085@MAIL.EXAMPLE,Beauty,1, $31.42 ,USD
+ORD-11693,2026-10-11,user132@mail.example,Beauty,2,$72.97,USD
+ORD-11695,26 Sep 2026,user369@mail.example,BOOKS,4, 22.09 ,usd
+ORD-11698,04/06/2026,user377@mail.example,electronics  ,2,$448.40,USD
+ORD-11700,2026-07-10,once680@mail.example,Electronics,4,1295.26,USD
+ORD-11702,05/13/2026,USER047@MAIL.EXAMPLE,Outdoor,4, €200.63 ,EUR
+ORD-11705,2026-01-01,user211@mail.example,TOYS,3,$22.19,USD
+ORD-11706,19 Jul 2026,USER214@MAIL.EXAMPLE,Outdoor,3,278.98,USD
+ORD-11707,08/12/2026,user399@mail.example,Outdoor,1,272.64,USD
+ORD-11707,08/12/2026,user399@mail.example,Outdoor,1, $408.96 ,USD
+ORD-11711,2026-11-25,once685@mail.example,HOME,1,$166.12,USD
+ORD-11713,26 May 2026,user407@mail.example,electronics  ,1,534.41,USD
+ORD-11717,21 Jul 2026,ONCE687@MAIL.EXAMPLE,Books,2,51.36,USD
+ORD-11719,8 Nov 2026,user032@mail.example,Beauty,1,$113.90,USD
+ORD-11721,4 Apr 2026,user227@mail.example, electronics,3,€499.66,EUR
+ORD-11725,2026-08-09,user344@mail.example,Toys,4,$134.17,USD
+ORD-11727,2026-11-20, User070@mail.example ,Electronics,4,€273.72,EUR
+ORD-11727,2026-11-20, User070@mail.example ,Electronics,4, 410.58 ,EUR
+ORD-11729,2026-05-11,qa2@test.example,Books,3,€71.72,EUR
+ORD-11731,08/02/2026,user075@mail.example,Beauty,2,20.59,USD
+ORD-11735,08/23/2026,USER075@MAIL.EXAMPLE,ELECTRONICS,-1,207.79,USD
+ORD-11739,8 Sep 2026,user017@mail.example,Toys,4,60.58,USD
+ORD-11742,06/27/2026,QA1@TEST.example,Home,3,200.68,USD
+ORD-11744,02/11/2026, Once697@mail.example ,BOOKS,1,,USD
+ORD-11748,2026-04-15,user238@mail.example,BEAUTY,4, 48.31 ,USD
+ORD-11752,2026-12-02,user243@mail.example,Toys,3, $54.67 ,USD
+ORD-11754,05/15/2026,user197@mail.example,Home,3,€98.29,EUR
+ORD-11756,06/08/2026,once701@mail.example,ELECTRONICS,2, $308.21 ,usd
+ORD-11758,22 Jan 2026,user303@mail.example,Home,2,€92.32,eur
+ORD-11759,2026-03-10,user139@mail.example, books,4,$39.89,USD
+ORD-11762,2026-11-14, User384@mail.example ,Books,1,$44.50,USD
+ORD-11766,27 Mar 2026,user174@mail.example,Electronics,4,672.28,usd
+ORD-11766,27 Mar 2026,user174@mail.example,Electronics,4,$1008.42,usd
+ORD-11770,2026-09-04,user269@mail.example,beauty  ,4, 15.44 ,USD
+ORD-11771,2026-03-06, User377@mail.example , toys,4,40.63,USD
+ORD-11773,2026-01-14,user241@mail.example,Books,1,20.63,USD
+ORD-11776,6 Jan 2026,user352@mail.example,Electronics,4,€391.19,eur
+ORD-11780,2026-10-13,user010@mail.example,ELECTRONICS,3,285.91,USD
+ORD-11784,2026-06-01,USER210@MAIL.EXAMPLE, home,4,107.05,EUR
+ORD-11787,11/18/2026,USER307@MAIL.EXAMPLE,Books,4,$35.80,USD
+ORD-11789,04/04/2026,user295@mail.example,Electronics,1,$382.71,USD
+ORD-11790,09/23/2026,qa9@test.example,Toys,4,$37.44,usd
+ORD-11792,02/06/2026,user039@mail.example,Electronics,2,184.34,EUR
+ORD-11793,2026-12-03,once716@mail.example,Books,2,29.80,usd
+ORD-11797,2026-10-16,user414@mail.example,ELECTRONICS,1,773.26,USD
+ORD-11797,2026-10-16,user414@mail.example,ELECTRONICS,1," 1,159.89 ",USD
+ORD-11799,2026-06-16,user017@mail.example,home  ,2,506.76,USD
+ORD-11800,04/04/2026,user290@mail.example,Books,2,8.21,USD
+ORD-11804,11/12/2026, User250@mail.example ,Books,4,43.35,USD
+ORD-11805,2026-03-02,once721@mail.example,Home,3,186.34,USD
+ORD-11808,2026-03-25,user281@mail.example,Books,2,,EUR
+ORD-11812,2026-01-21,user023@mail.example,Toys,1,N/A,usd
+ORD-11815,2026-03-03,user212@mail.example,beauty  ,2,$26.34,USD
+ORD-11819,6 Aug 2026,user355@mail.example,Home,4,92.31,EUR
+ORD-11822,09/02/2026,user298@mail.example,Toys,1,57.47,USD
+ORD-11824,2026-05-17,user127@mail.example,Beauty,4, 10.34 ,USD
+ORD-11826,2026-03-28,user370@mail.example,Books,2,25.71,EUR
+ORD-11829,03/14/2026,user119@mail.example,Toys,3,16.10,EUR
+ORD-11833,2026-05-06, User059@mail.example , beauty,3, 167.87 ,EUR
+ORD-11836,2026-07-04,user398@mail.example,ELECTRONICS,2,396.38,eur
+ORD-11837,2026-08-19, User234@mail.example ,beauty  ,4,€62.72,EUR
+ORD-11841,2026-06-23, User202@mail.example , toys,4,51.46,USD
+ORD-11842,04/19/2026,user283@mail.example,Beauty,3,44.13,eur
+ORD-11846,11/11/2026,once735@mail.example,TOYS,3,16.33,USD
+ORD-11847,2026-11-11,user339@mail.example, beauty,2,$57.38,USD
+ORD-11851,17 Apr 2026,user383@mail.example,Books,1, 40.34 ,USD
+ORD-11854,2026-10-12,user335@mail.example,Books,4,25.11,USD
+ORD-11854,2026-10-12,user335@mail.example,Books,4, $37.66 ,USD
+ORD-11855,2026-04-04,user051@mail.example, electronics,4,160.39,USD
+ORD-11858,4 Oct 2026,USER275@MAIL.EXAMPLE,Toys,2,$108.04,USD
+ORD-11860,2026-05-22,user116@mail.example,Home,4,151.75,USD
+ORD-11864,2026-09-08,user193@mail.example,Books,1,56.00,eur
+ORD-11866,05/23/2026,once743@mail.example,Beauty,3, 60.26 ,USD
+ORD-11870,08/01/2026,user350@mail.example, outdoor,2,$177.50,USD
+ORD-11871,15 May 2026,user306@mail.example,ELECTRONICS,4,476.45,EUR
+ORD-11873,2026-11-12,user002@mail.example,Outdoor,3,$126.64,USD
+ORD-11873,2026-11-12,user002@mail.example,Outdoor,3,189.96,USD
+ORD-11876,2026-02-22,QA4@TEST.EXAMPLE,Toys,1,62.20,USD
+ORD-11880,2026-09-19,once748@mail.example, books,3, $74.65 ,USD
+ORD-11883,12 Jun 2026, User065@mail.example ,Beauty,3,63.72,USD
+ORD-11884,2026-09-25, User216@mail.example ,Books,1,131.17,EUR
+ORD-11887,2026-01-10,user264@mail.example,Outdoor,-1,239.53,USD
+ORD-11890,08/02/2026,USER259@MAIL.EXAMPLE,toys  ,1, 34.06 ,EUR
+ORD-11891,09/27/2026,once753@mail.example, books,4, 8.04 ,EUR
+ORD-11893,09/18/2026,user060@mail.example,Beauty,4,$20.01,usd
+ORD-11895,2026-11-24,QA8@TEST.example,Books,3,36.92,USD
+ORD-11898,2026-11-14,once756@mail.example, books,4,$24.12,USD
+ORD-11902,2026-09-07,user312@mail.example,toys  ,1,$64.71,usd
+ORD-11905,2026-11-09,user075@mail.example,electronics  ,4,110.50,USD
+ORD-11907,09/01/2026,user142@mail.example,TOYS,4,39.52,USD
+ORD-11909,03/07/2026,once760@mail.example,OUTDOOR,3, $90.53 ,USD
+ORD-11911,9 May 2026,user350@mail.example,BOOKS,4,18.20,USD
+ORD-11912,11 Feb 2026,user312@mail.example,Toys,4, $55.20 ,USD
+ORD-11912,11 Feb 2026,user312@mail.example,Toys,4,82.80,USD
+ORD-11916,2026-10-21,user376@mail.example,Toys,3,18.82,EUR
+ORD-11918,2026-10-27,user274@mail.example,Books,2,$25.57,USD
+ORD-11919,5 Nov 2026,once765@mail.example,Beauty,3,81.03,USD
+ORD-11922,11/09/2026,once766@mail.example,Outdoor,4,462.40,USD
+ORD-11924,06/06/2026,qa3@test.example, beauty,3, 24.45 ,USD
+ORD-11925,2026-07-11,user351@mail.example,Books,3, 41.28 ,USD
+ORD-11928,2026-03-27,once769@mail.example,Home,2,111.76,EUR
+ORD-11929,05/05/2026,USER189@MAIL.EXAMPLE,Outdoor,4, $198.98 ,USD
+ORD-11930,9 Jan 2026,user100@mail.example,Home,3,90.55,usd
+ORD-11933,2026-12-03,user222@mail.example,Home,2, 256.98 ,USD
+ORD-11937,2026-09-07, User173@mail.example ,HOME,4,227.17,USD
+ORD-11940,2026-08-16, User223@mail.example ,Beauty,4,$187.66,USD
+ORD-11941,2026-03-04,user397@mail.example,Toys,1,17.68,EUR
+ORD-11942,14 Nov 2026,USER189@MAIL.EXAMPLE,Electronics,3, $359.15 ,usd
+ORD-11943,05/05/2026,user168@mail.example, electronics,4,€319.07,EUR
+ORD-11944,2026-11-23,USER353@MAIL.EXAMPLE,Books,2,18.66,USD
+ORD-11946,22 Aug 2026,user244@mail.example,Books,-2,13.82,usd
+ORD-11947,2026-08-02,USER350@MAIL.EXAMPLE, electronics,3,549.19,eur
+ORD-11951,2026-10-25,user268@mail.example,Outdoor,2,$218.47,USD
+ORD-11954,1 Nov 2026,user314@mail.example,Outdoor,2,181.15,usd
+ORD-11958,02/14/2026,user368@mail.example, electronics,3,$716.11,USD
+ORD-11961,3 Mar 2026,user416@mail.example,toys  ,1,21.95,USD
+ORD-11965,17 Oct 2026,USER322@MAIL.EXAMPLE,Electronics,4,$119.23,USD
+ORD-11965,17 Oct 2026,USER322@MAIL.EXAMPLE,Electronics,4,178.84,USD
+ORD-11969,2026-05-07,user088@mail.example,Books,3, $33.08 ,USD
+ORD-11970,2026-10-04,USER255@MAIL.EXAMPLE, electronics,4,253.26,USD
+ORD-11973,12 Mar 2026,once788@mail.example,ELECTRONICS,3,$280.51,USD
+ORD-11975,11/25/2026,once789@mail.example,Home,3,$112.74,USD
+ORD-11977,06/15/2026,user266@mail.example,Books,2,€15.90,EUR
+ORD-11980,06/13/2026,USER299@MAIL.EXAMPLE,ELECTRONICS,3, 591.40 ,eur
+ORD-11983,24 Jan 2026,user124@mail.example,Toys,2,$165.50,USD
+ORD-11987,09/19/2026,user311@mail.example,Books,3, 25.01 ,usd
+ORD-11988,2026-02-02,user344@mail.example,TOYS,3,€38.00,EUR
+ORD-11989,9 Nov 2026,user066@mail.example, toys,1,€118.11,eur
+ORD-11990,7 Sep 2026, User274@mail.example ,Home,3,94.81,USD
+ORD-11994,2026-11-18,user186@mail.example,Beauty,4,69.36,EUR
+ORD-11998,16 Jun 2026,user020@mail.example,Home,2,171.02,USD
+ORD-12001,2026-04-25,ONCE799@MAIL.EXAMPLE,BOOKS,2,$99.52,USD
+ORD-12002,2026-09-11,once800@mail.example,TOYS,2, $50.14 ,USD
+ORD-12006,2026-04-21,user201@mail.example,Books,1,38.99,USD
+ORD-12009,19 Nov 2026,user340@mail.example,Books,2,€6.79,eur
+ORD-12010,8 Feb 2026,ONCE803@MAIL.EXAMPLE,Toys,4,$79.19,USD
+ORD-12011,11/02/2026, Qa5@test.example ,Books,2,$57.82,USD
+ORD-12014,03/27/2026,user259@mail.example,Outdoor,2,$233.86,USD
+ORD-12016,2026-12-03,user375@mail.example,Home,2,223.01,USD
+ORD-12020,2026-05-11,user268@mail.example,books  ,1,107.22,USD
+ORD-12021,09/23/2026,once808@mail.example,electronics  ,3,262.58,EUR
+ORD-12022,2026-09-18,once809@mail.example,Books,1,43.28,USD
+ORD-12026,03/13/2026,qa5@test.example,Electronics,1,426.75,USD
+ORD-12029,08/13/2026,user365@mail.example,Books,1,€50.85,EUR
+ORD-12030,26 Nov 2026,user186@mail.example,Outdoor,3,$202.63,USD
+ORD-12031,2026-11-22,user114@mail.example,HOME,2,53.95,USD
+ORD-12033,11/14/2026,user398@mail.example, books,1,18.93,USD
+ORD-12036,2026-08-06,user058@mail.example,Electronics,4,404.36,USD
+ORD-12040,2026-02-28,user166@mail.example, books,1,€30.25,EUR
+ORD-12042,2026-03-24,user042@mail.example, home,2,$140.11,usd
+ORD-12045,05/13/2026,USER071@MAIL.EXAMPLE,OUTDOOR,4,124.22,EUR
+ORD-12049,07/09/2026,user415@mail.example,Home,4,172.84,EUR
+ORD-12051,2026-08-13,user101@mail.example,Books,3,36.06,EUR
+ORD-12053,2026-10-07,user407@mail.example,Electronics,1,432.59,EUR
+ORD-12054,2026-04-11,user354@mail.example,Beauty,4, 49.65 ,EUR
+ORD-12056,13 Jul 2026,USER288@MAIL.EXAMPLE,Books,4,$9.11,USD
+ORD-12060,10/27/2026,user356@mail.example, books,3,$32.78,USD
+ORD-12061,2026-02-07,user034@mail.example,ELECTRONICS,3,$776.49,USD
+ORD-12063,2026-12-02,USER118@MAIL.EXAMPLE,Electronics,4,$478.37,USD
+ORD-12067,2026-04-15,once827@mail.example,home  ,1,69.46,USD
+ORD-12069,07/01/2026,user306@mail.example,HOME,-1,$153.53,usd
+ORD-12071,04/05/2026,once829@mail.example,Beauty,3, 46.74 ,usd
+ORD-12073,02/03/2026,user306@mail.example,Electronics,2,$350.42,USD
+ORD-12075,2026-06-09,user256@mail.example,Home,3,N/A,EUR
+ORD-12079,6 Oct 2026,once832@mail.example, home,4, $100.61 ,USD
+ORD-12082,16 Mar 2026,USER223@MAIL.EXAMPLE,Books,1,22.82,USD
+ORD-12085,05/04/2026, Once834@mail.example ,Books,1,18.35,USD
+ORD-12087,02/12/2026,USER133@MAIL.EXAMPLE,home  ,3,92.14,USD
+ORD-12088,27 Oct 2026,QA8@TEST.example,electronics  ,4,810.50,USD
+ORD-12091,2026-06-04,user171@mail.example, toys,4, 16.18 ,EUR
+ORD-12094,2026-01-05,user410@mail.example, home,4,103.38,USD
+ORD-12097,6 May 2026, Once839@mail.example ,beauty  ,3,117.56,usd
+ORD-12101,01/28/2026,once840@mail.example,Electronics,4, 484.39 ,USD
+ORD-12105,07/21/2026,user271@mail.example,electronics  ,2,$243.61,USD
+ORD-12107,2026-03-03,ONCE842@MAIL.EXAMPLE,books  ,3,29.04,USD
+ORD-12108,2026-03-24,user381@mail.example,home  ,1,98.91,USD
+ORD-12108,2026-03-24,user381@mail.example,home  ,1,148.37,USD
+ORD-12112,2026-06-08,user009@mail.example,BOOKS,3,18.61,USD
+ORD-12115,03/26/2026,user230@mail.example, books,2,19.87,eur
+ORD-12117,03/17/2026,USER037@MAIL.EXAMPLE,Home,4, 183.30 ,USD
+ORD-12117,03/17/2026,USER037@MAIL.EXAMPLE,Home,4, $274.95 ,USD
+ORD-12119,2026-11-11,user014@mail.example,Books,3,21.93,USD
+ORD-12121,6 Nov 2026,user112@mail.example,electronics  ,1, 137.60 ,USD
+ORD-12123,2026-09-04, User060@mail.example ,toys  ,1, 58.57 ,EUR
+ORD-12124,2026-05-14,user395@mail.example, books,1,$53.81,USD
+ORD-12127,02/28/2026, User112@mail.example , beauty,1,56.49,EUR
+ORD-12128,2026-08-13, User028@mail.example ,Books,4,31.32,USD
+ORD-12131,2026-07-13,user373@mail.example,Electronics,2,573.24,USD
+ORD-12132,01/20/2026,user076@mail.example,Books,2,€31.39,EUR
+ORD-12135,12/01/2026,once855@mail.example,OUTDOOR,2,$141.06,USD
+ORD-12138,11/26/2026,user185@mail.example,ELECTRONICS,4,$133.00,USD
+ORD-12140,2026-03-27,user071@mail.example,Electronics,1,$333.90,USD
+ORD-12142,2026-10-25,user248@mail.example,ELECTRONICS,2,391.69,USD
+ORD-12144,12/02/2026,user407@mail.example,Electronics,3,$696.64,USD
+ORD-12147,1 Aug 2026,user124@mail.example,Books,4,$42.75,USD
+ORD-12151,2026-11-28,once861@mail.example,Electronics,3,48.70,USD
+ORD-12154,2026-06-12,user006@mail.example,Electronics,1,222.89,USD
+ORD-12155,2026-11-25,user212@mail.example, electronics,4, 227.59 ,USD
+ORD-12157,28 Nov 2026,once864@mail.example,Books,3,42.60,USD
+ORD-12161,02/23/2026,user336@mail.example,Books,4,28.28,USD
+ORD-12163,2026-09-24,user180@mail.example,Electronics,4, €196.54 ,EUR
+ORD-12164,01/03/2026,user005@mail.example,BOOKS,1, 12.02 ,usd
+ORD-12166,2026-03-21,user285@mail.example,BEAUTY,1, €83.90 ,EUR
+ORD-12167,10 Nov 2026,user010@mail.example,Toys,2,34.55,USD
+ORD-12168,28 Nov 2026,qa9@test.example,Home,1,$101.43,USD
+ORD-12170,03/25/2026,user090@mail.example,Home,1,94.43,USD
+ORD-12173,2026-11-06,user002@mail.example,Books,2,23.26,usd
+ORD-12177,2026-07-25,qa2@test.example, beauty,4, 204.18 ,USD
+ORD-12178,2026-03-27,user320@mail.example,TOYS,2, 62.63 ,USD
+ORD-12182,2026-11-23, User271@mail.example , home,3,116.96,USD
+ORD-12184,21 Feb 2026,user071@mail.example,Home,3,221.41,USD
+ORD-12186,09/02/2026,once877@mail.example,Home,-2,87.70,usd
+ORD-12187,2026-09-24,user064@mail.example,BOOKS,3, 22.59 ,EUR
+ORD-12188,16 Oct 2026,user147@mail.example,Books,4, $32.75 ,USD
+ORD-12189,2026-06-02,qa4@test.example,Electronics,3,555.97,USD
+ORD-12192,2026-05-01,user241@mail.example,Electronics,1,210.70,USD
+ORD-12194,2026-06-05,user242@mail.example,HOME,2,$135.51,USD
+ORD-12196,2026-02-12,once883@mail.example,HOME,3,268.71,USD
+ORD-12197,2026-07-15,user327@mail.example, books,4,$25.86,USD
+ORD-12198,2026-12-01,user137@mail.example,Electronics,2,$289.78,USD
+ORD-12202,2026-07-02,USER369@MAIL.EXAMPLE,Beauty,3, 52.15 ,usd
+ORD-12205,2026-12-01,user144@mail.example,Beauty,3,$33.39,USD
+ORD-12207,06/18/2026,once888@mail.example,home  ,2,51.38,eur
+ORD-12211,22 May 2026,user193@mail.example,books  ,4,27.98,eur
+ORD-12212,05/25/2026,user156@mail.example,Toys,4,$105.39,USD
+ORD-12216,05/03/2026,user180@mail.example,home  ,1,$102.54,USD
+ORD-12218,04/25/2026,user256@mail.example,Electronics,1, 275.32 ,EUR
+ORD-12220,11/24/2026,once893@mail.example,HOME,4,$86.43,USD
+ORD-12222,2026-02-07,user020@mail.example,Beauty,3,€69.77,EUR
+ORD-12225,2026-11-06,once895@mail.example,Beauty,0,€92.30,EUR
+ORD-12226,08/27/2026,ONCE896@MAIL.EXAMPLE,Books,1,€4.68,EUR
+ORD-12230,01/26/2026,once897@mail.example,outdoor  ,2,182.54,EUR
+ORD-12234,04/26/2026, User225@mail.example ,outdoor  ,2,169.68,USD
+ORD-12235,2 Sep 2026,user298@mail.example,Electronics,1,82.82,usd
+ORD-12238,14 Nov 2026,user008@mail.example, books,1,€57.43,EUR
+ORD-12238,14 Nov 2026,user008@mail.example, books,1, €86.14 ,EUR
+ORD-12241,04/13/2026, User158@mail.example , books,1,38.60,USD
+ORD-12242,03/18/2026,qa5@test.example,Beauty,2,$24.28,USD
+ORD-12245,14 Sep 2026,user064@mail.example,BEAUTY,1,$59.61,USD
+ORD-12249,2026-08-13,user049@mail.example,Toys,2,,USD
+ORD-12250,09/20/2026,USER338@MAIL.EXAMPLE,Electronics,2,158.31,USD
+ORD-12252,05/02/2026,user101@mail.example, home,1,210.03,USD
+ORD-12255,2026-08-01,user407@mail.example,Home,3,109.29,USD
+ORD-12256,09/06/2026,user404@mail.example,TOYS,3,$73.05,USD
+ORD-12257,2026-09-09,user248@mail.example,Books,4,21.23,USD
+ORD-12261,09/12/2026,USER387@MAIL.EXAMPLE,Beauty,2, $31.45 ,USD
+ORD-12263,7 Nov 2026,user063@mail.example,Books,2,$20.67,USD
+ORD-12267,11/01/2026,qa5@test.example,Books,3,45.99,usd
+ORD-12270,2026-07-27,user024@mail.example,BOOKS,4,$33.57,USD
+ORD-12272,2026-11-25,user088@mail.example,Books,4,$20.35,USD
+ORD-12276,10/27/2026,user140@mail.example,Toys,1,46.74,eur
+ORD-12277,03/08/2026,user089@mail.example,Home,4,€78.90,eur
+ORD-12280,02/10/2026,user056@mail.example,ELECTRONICS,3,181.69,USD
+ORD-12284,02/19/2026,user417@mail.example,Electronics,4, $335.63 ,USD
+ORD-12287,2026-05-09,user163@mail.example,home  ,3,154.99,USD
+ORD-12289,2026-01-02,user184@mail.example,Outdoor,3, 224.08 ,USD
+ORD-12290,2026-08-18,user115@mail.example,Beauty,2,$12.73,usd
+ORD-12293,2026-06-03,user394@mail.example,Outdoor,4,$173.56,USD
+ORD-12297,14 Nov 2026,user213@mail.example, books,4,$38.77,USD
+ORD-12300,2026-03-20,user045@mail.example,Books,2, $17.86 ,USD
+ORD-12303,2026-03-26,user212@mail.example, toys,4, $41.98 ,USD
+ORD-12303,2026-03-26,user212@mail.example, toys,4,62.97,USD
+ORD-12306,2026-06-25,user163@mail.example,Books,1, 28.24 ,EUR
+ORD-12309,2026-05-16,user284@mail.example,Beauty,1, 26.27 ,EUR
+ORD-12311,13 Feb 2026,user150@mail.example,Beauty,4,27.31,EUR
+ORD-12313,2026-09-28, User005@mail.example ,Home,1,€91.53,EUR
+ORD-12315,2026-03-02, User325@mail.example ,Home,4,41.55,USD
+ORD-12318,10/18/2026,user267@mail.example,BOOKS,1,15.00,USD
+ORD-12321,05/04/2026,user049@mail.example,Electronics,2,$405.82,USD
+ORD-12325,2026-06-18,QA4@TEST.example,Home,2, 173.28 ,EUR
+ORD-12326,2026-12-02,USER332@MAIL.EXAMPLE,BEAUTY,3,77.61,USD
+ORD-12328,21 Jul 2026,user254@mail.example,BEAUTY,4,74.93,USD
+ORD-12332,2026-03-18,user318@mail.example,Toys,1,16.09,USD
+ORD-12336,2026-12-01,user155@mail.example,books  ,4, $35.21 ,USD
+ORD-12340,2026-07-27,user364@mail.example,Electronics,1,$369.63,USD
+ORD-12341,2026-11-13,user214@mail.example,Electronics,4,€260.66,EUR
+ORD-12343,2026-03-02,user040@mail.example,Books,1,12.90,USD
+ORD-12344,3 Dec 2026,user198@mail.example,Outdoor,4,123.69,eur
+ORD-12348,20 Sep 2026,once942@mail.example,Outdoor,2,186.35,USD
+ORD-12351,06/06/2026,once943@mail.example,Electronics,3,136.93,USD
+ORD-12352,2026-08-06,user362@mail.example,ELECTRONICS,2,552.65,USD
+ORD-12355,2026-11-02,user113@mail.example, electronics,1,361.29,EUR
+ORD-12356,2026-11-09,user164@mail.example,Beauty,3,48.55,USD
+ORD-12358,2026-04-16,user133@mail.example,BOOKS,3,€14.94,EUR
+ORD-12359,2026-05-08,user047@mail.example,Outdoor,2,194.08,USD
+ORD-12360,2026-10-13,user014@mail.example,Electronics,2,630.04,USD
+ORD-12364,4 Feb 2026,user360@mail.example, toys,3,67.87,USD
+ORD-12368,2026-09-18,user339@mail.example,Home,2,98.69,USD
+ORD-12371,2026-01-26,user272@mail.example,books  ,4,18.73,USD
+ORD-12375,20 Jul 2026,user002@mail.example,toys  ,3, 96.85 ,EUR
+ORD-12379,6 Nov 2026,user383@mail.example,Home,3,$135.52,USD
+ORD-12382,2026-11-01,user219@mail.example,Toys,3,52.37,USD
+ORD-12385,05/22/2026,user023@mail.example, home,2,285.56,EUR
+ORD-12386,2026-08-23,user035@mail.example,electronics  ,2,236.01,USD
+ORD-12386,2026-08-23,user035@mail.example,electronics  ,2,$354.01,USD
+ORD-12389,2026-01-14, Qa7@test.example ,books  ,3,€83.05,EUR
+ORD-12393,2026-11-07,user174@mail.example,outdoor  ,2,$365.74,USD
+ORD-12394,12/01/2026,user110@mail.example,Outdoor,2, €227.53 ,EUR
+ORD-12397,2026-11-24,user339@mail.example,Home,3, 121.71 ,USD
+ORD-12399,17 Sep 2026,user037@mail.example,Home,3,N/A,EUR
+ORD-12400,10/06/2026,user120@mail.example,Electronics,4,$397.82,USD
+ORD-12402,11/10/2026,user070@mail.example,Outdoor,1,119.40,USD
+ORD-12403,2026-05-04,user085@mail.example, books,3,€133.71,EUR
+ORD-12406,2026-11-19,user067@mail.example,Beauty,1,207.45,EUR
+ORD-12410,2026-11-19, Once967@mail.example , home,4, 26.39 ,USD
+ORD-12412,2026-03-08,user332@mail.example,Home,4,$147.06,USD
+ORD-12416,2026-06-10, User041@mail.example ,Home,2, 89.82 ,USD
+ORD-12418,2026-03-14,user118@mail.example,Electronics,4,284.66,USD
+ORD-12418,2026-03-14,user118@mail.example,Electronics,4, 426.99 ,USD
+ORD-12420,27 Mar 2026,user418@mail.example,Toys,3,38.51,USD
+ORD-12424,02/02/2026,user136@mail.example,Home,4,220.41,EUR
+ORD-12425,2026-11-09,USER004@MAIL.EXAMPLE, home,1,78.76,USD
+ORD-12428,01/11/2026,user083@mail.example, beauty,3, 80.72 ,USD
+ORD-12430,11/20/2026,user360@mail.example, toys,2,38.31,USD
+ORD-12433,2026-06-07,user163@mail.example,ELECTRONICS,4,$476.01,USD
+ORD-12435,10/11/2026,once977@mail.example,Electronics,3, 159.41 ,USD
+ORD-12439,2026-09-17,user123@mail.example, home,3,144.90,usd
+ORD-12441,2026-09-15,USER330@MAIL.EXAMPLE,Toys,3,70.64,usd
+ORD-12444,10/01/2026,user252@mail.example,BOOKS,3,$25.17,USD
+ORD-12447,2026-01-02,user386@mail.example,Home,2,256.87,USD
+ORD-12449,2026-08-05,once982@mail.example,BEAUTY,1, 29.01 ,USD
+ORD-12451,2026-06-12,once983@mail.example,Home,2,169.14,EUR
+ORD-12453,2026-11-17,user031@mail.example,Home,3, $158.09 ,USD
+ORD-12457,2026-09-07, User331@mail.example ,Electronics,4,$412.84,USD
+ORD-12459,2026-06-11,user168@mail.example,Books,2, 15.49 ,USD
+ORD-12462,2026-11-09,user277@mail.example,Home,3,236.71,USD
+ORD-12462,2026-11-09,user277@mail.example,Home,3,$355.06,USD
+ORD-12466,11/12/2026, User189@mail.example ,Toys,-2,25.93,USD
+ORD-12469,2026-05-24,once989@mail.example,Beauty,3,$101.68,USD
+ORD-12472,2026-11-13,user413@mail.example,Books,3,$23.03,USD
+ORD-12474,2026-03-20,user095@mail.example,electronics  ,4,$250.07,USD
+ORD-12476,7 Jun 2026,user204@mail.example,Toys,2,38.35,USD
+ORD-12480,4 Dec 2026,user211@mail.example, beauty,4, 98.87 ,USD
+ORD-12482,10/23/2026,user054@mail.example,Home,3,199.26,USD
+ORD-12484,3 Jul 2026,user249@mail.example, books,2,34.09,EUR
+ORD-12486,2026-03-25,user045@mail.example,BOOKS,1, 13.18 ,EUR
+ORD-12486,2026-03-25,user045@mail.example,BOOKS,1,€19.77,EUR
+ORD-12488,4 Dec 2026,user137@mail.example,Home,1,$91.13,USD
+ORD-12492,02/22/2026,user362@mail.example,Beauty,2,87.24,USD
+ORD-12493,2026-06-05,once999@mail.example,Outdoor,3, $114.45 ,USD
+ORD-12496,11/24/2026,user036@mail.example,Books,3,$22.87,USD
+ORD-12497,2026-05-20,user049@mail.example,Beauty,3, €47.58 ,EUR
+ORD-12500,09/19/2026,user139@mail.example,HOME,2,150.84,USD
+ORD-12502,03/12/2026,user110@mail.example,electronics  ,1,,USD
+ORD-12503,13 Jan 2026,user218@mail.example,Electronics,2, $481.58 ,USD
+ORD-12503,13 Jan 2026,user218@mail.example,Electronics,2,$722.37,USD
+ORD-12506,9 Jan 2026,user234@mail.example,books  ,1,23.53,USD
+ORD-12507,26 Sep 2026,once1006@mail.example,Books,3,$24.29,USD
+ORD-12509,2026-09-04,once1007@mail.example, home,1,159.39,USD
+ORD-12512,06/06/2026,USER052@MAIL.EXAMPLE,Home,2,N/A,USD
+ORD-12515,2026-11-16,qa3@test.example,Home,3,$210.13,USD
+ORD-12518,2026-05-11, User171@mail.example ,Electronics,4,264.79,USD
+ORD-12521,2026-12-03,once1011@mail.example,ELECTRONICS,1,$213.55,USD
+ORD-12522,23 Jun 2026, User019@mail.example , beauty,2, 55.08 ,USD
+ORD-12524,04/25/2026,user292@mail.example,Toys,3,37.47,eur
+ORD-12527,09/06/2026,user273@mail.example, books,2,33.63,USD
+ORD-12529,07/25/2026, Qa4@test.example ,Beauty,1,85.88,USD
+ORD-12531,28 Aug 2026,user254@mail.example, books,4,54.02,EUR
+ORD-12535,2026-02-08,QA8@TEST.example,Electronics,4,539.29,usd
+ORD-12539,02/08/2026,user330@mail.example,beauty  ,1,$43.96,USD
+ORD-12543,2026-11-04, User360@mail.example ,Home,1,,USD
+ORD-12546,2026-09-07,user105@mail.example, books,2,22.35,USD
+ORD-12550,2026-10-01,user389@mail.example, beauty,1,€25.93,EUR
+ORD-12551,10/09/2026,user025@mail.example,Books,2,23.19,USD
+ORD-12554,20 Jun 2026,user216@mail.example,BOOKS,3,26.90,EUR
+ORD-12556,06/17/2026,user053@mail.example,Home,2,88.46,USD
+ORD-12559,02/28/2026, User385@mail.example ,home  ,2,104.73,USD
+ORD-12560,10/14/2026,user303@mail.example,outdoor  ,4,99.89,EUR
+ORD-12564,2026-08-02,user203@mail.example, toys,2,,USD
+ORD-12567,2026-08-01,user385@mail.example,Books,3, 16.05 ,usd
+ORD-12571,08/11/2026,once1029@mail.example,Toys,4, 69.15 ,USD
+ORD-12575,4 Dec 2026,user378@mail.example,Toys,4,$52.39,USD
+ORD-12578,2026-11-19,user091@mail.example,Home,4,189.10,USD
+ORD-12579,2026-10-15,USER036@MAIL.EXAMPLE, electronics,4, 408.85 ,USD
+ORD-12581,2026-04-01,user000@mail.example,Books,4,$14.31,USD
+ORD-12581,2026-04-01,user000@mail.example,Books,4,21.46,USD
+ORD-12585,2026-11-20,USER043@MAIL.EXAMPLE,electronics  ,1,$189.24,USD
+ORD-12586,09/23/2026,qa8@test.example, electronics,2,€531.94,EUR
+ORD-12590,01/23/2026,user336@mail.example,Electronics,2,$263.51,USD
+ORD-12593,6 Aug 2026,user073@mail.example,Electronics,2,"1,205.66",EUR
+ORD-12594,2026-11-06,user256@mail.example,Beauty,2,$111.05,USD
+ORD-12595,2026-09-08,user365@mail.example, home,3,$260.03,USD
+ORD-12597,21 May 2026,user078@mail.example,Books,3,22.53,USD
+ORD-12599,12 Mar 2026,user117@mail.example,books  ,0,$30.25,USD
+ORD-12600,2026-02-07,user029@mail.example,Beauty,-2, 78.97 ,USD
+ORD-12603,10/14/2026,user248@mail.example,Electronics,4,$283.29,USD
+ORD-12604,18 Oct 2026,user178@mail.example,Toys,1,52.01,usd
+ORD-12606,2026-04-13,user021@mail.example,Books,4, 50.02 ,USD
+ORD-12610,08/06/2026,once1046@mail.example,Books,3,23.39,USD
+ORD-12613,2026-11-17,user400@mail.example,Home,2,244.59,USD
+ORD-12614,2026-07-25,user250@mail.example,electronics  ,1,114.08,USD
+ORD-12617,01/28/2026,user381@mail.example,Home,1,€78.89,EUR
+ORD-12619,10/10/2026,user264@mail.example,Electronics,4,$407.55,USD
+ORD-12622,2026-11-17,user140@mail.example,Outdoor,3, 64.35 ,USD
+ORD-12626,28 Mar 2026,user358@mail.example,Books,1, 37.10 ,USD
+ORD-12629,2026-03-09,user231@mail.example,Books,3, 22.99 ,usd
+ORD-12632,07/02/2026,user109@mail.example,Books,1,80.03,USD
+ORD-12634,11/20/2026, User145@mail.example ,Home,1,$342.59,USD
+ORD-12638,05/07/2026,once1056@mail.example,Toys,2,42.10,USD
+ORD-12642,02/20/2026,user282@mail.example,Toys,1,$23.53,USD
+ORD-12642,02/20/2026,user282@mail.example,Toys,1,35.30,USD
+ORD-12646,2026-09-01,once1058@mail.example,Home,2,,USD
+ORD-12648,2026-06-27,user220@mail.example, toys,3,63.99,USD
+ORD-12652,2026-07-21,user287@mail.example,books  ,1,$32.14,USD
+ORD-12655,03/24/2026, User224@mail.example ,Beauty,4,96.26,USD
+ORD-12656,2026-08-08,user093@mail.example,ELECTRONICS,4,$749.38,USD
+ORD-12660,09/16/2026,USER075@MAIL.EXAMPLE, toys,3,$124.27,USD
+ORD-12663,05/19/2026,user271@mail.example, electronics,1,,USD
+ORD-12665,2026-02-15,once1065@mail.example,Outdoor,2,51.38,USD
+ORD-12667,24 Nov 2026,user338@mail.example,books  ,2,$52.09,USD
+ORD-12671,04/03/2026, User287@mail.example ,BEAUTY,1,32.97,USD
+ORD-12673,09/12/2026,user371@mail.example,toys  ,4,$41.28,USD
+ORD-12673,09/12/2026,user371@mail.example,toys  ,4,61.92,USD
+ORD-12677,2026-10-21,once1069@mail.example,Toys,4,61.56,USD
+ORD-12679,2026-06-16, User013@mail.example ,Books,1,29.38,EUR
+ORD-12683,2026-07-16,user388@mail.example,BEAUTY,3,57.05,USD
+ORD-12684,2026-08-08,once1072@mail.example,Home,3,340.22,USD
+ORD-12687,2026-11-23,user382@mail.example,Books,1,$135.40,usd
+ORD-12690,2026-02-03, User313@mail.example ,HOME,1,$195.98,usd
+ORD-12694,2026-10-13,user407@mail.example, beauty,3,62.41,USD
+ORD-12696,2026-08-13,user120@mail.example,Electronics,4, $358.00 ,USD
+ORD-12699,2026-11-02,user221@mail.example, toys,3,20.41,USD
+ORD-12702,2026-04-08,user045@mail.example,Beauty,1,$60.95,USD
+ORD-12705,19 Nov 2026,once1079@mail.example,Outdoor,3,221.43,usd
+ORD-12708,2026-11-14,user201@mail.example,Books,1,,EUR
+ORD-12709,03/14/2026,USER361@MAIL.EXAMPLE,Electronics,1,€619.18,EUR
+ORD-12711,4 Nov 2026,user238@mail.example,Electronics,1,172.69,USD
+ORD-12715,2026-04-16,user046@mail.example,Electronics,3, $643.14 ,USD
+ORD-12716,18 Apr 2026,user291@mail.example, electronics,2,$1212.14,USD
+ORD-12719,04/14/2026, User387@mail.example ,Home,3,176.31,USD
+ORD-12723,02/26/2026,user215@mail.example,Books,1, 61.18 ,eur
+ORD-12725,2026-12-02,user083@mail.example,Electronics,3, 544.81 ,EUR
+ORD-12727,03/12/2026,user013@mail.example,Books,3,$11.50,USD
+ORD-12728,02/01/2026,user040@mail.example,Outdoor,4, $231.39 ,USD
+ORD-12729,2026-10-26,once1090@mail.example,Home,4,129.73,USD
+ORD-12732,03/15/2026,once1091@mail.example,Beauty,3,32.87,USD
+ORD-12733,2026-05-11,once1092@mail.example,Home,4,$181.23,USD
+ORD-12734,10/14/2026,user063@mail.example,Toys,3, 16.53 ,USD
+ORD-12738,05/09/2026,once1094@mail.example,Toys,1,30.48,USD
+ORD-12742,06/09/2026,user011@mail.example,BEAUTY,3,47.78,USD
+ORD-12744,2026-11-16,user128@mail.example,ELECTRONICS,2,437.80,EUR
+ORD-12747,2026-04-13,user234@mail.example,Beauty,4,94.35,EUR
+ORD-12748,2026-06-04,user389@mail.example, electronics,1,$428.05,USD
+ORD-12749,2026-09-11,user089@mail.example,Books,4,$24.72,USD
+ORD-12750,2026-06-16,user033@mail.example,Home,4,120.74,EUR
+ORD-12754,2026-05-17,once1101@mail.example,Electronics,2, 291.68 ,USD
+ORD-12758,08/06/2026,user070@mail.example,Books,2,21.00,EUR
+ORD-12760,2026-09-06,user198@mail.example,Electronics,4,$94.91,USD
+ORD-12763,2026-06-27,qa1@test.example,TOYS,2,39.81,USD
+ORD-12764,10/11/2026,user318@mail.example,Toys,2, 75.69 ,EUR
+ORD-12764,10/11/2026,user318@mail.example,Toys,2,113.53,EUR
+ORD-12768,09/05/2026,user369@mail.example,Home,1, 65.38 ,USD
+ORD-12772,2026-07-16,user156@mail.example,Beauty,1,59.21,USD
+ORD-12774,03/22/2026,user374@mail.example,Toys,4,$23.22,USD
+ORD-12776,2026-04-27,once1109@mail.example,Beauty,3,43.21,eur
+ORD-12776,2026-04-27,once1109@mail.example,Beauty,3,64.81,eur
+ORD-12778,2026-06-12,user141@mail.example,Toys,3,$63.67,USD
+ORD-12782,2026-10-19,user311@mail.example,Home,4,96.67,USD
+ORD-12784,2026-11-16,USER414@MAIL.EXAMPLE,Beauty,4,45.80,USD
+ORD-12787,01/26/2026, User332@mail.example ,Beauty,3,€19.44,EUR
+ORD-12789,08/17/2026,user011@mail.example,Books,2,33.23,USD
+ORD-12790,07/22/2026,user039@mail.example,Beauty,2,114.14,usd
+ORD-12791,03/22/2026,QA9@TEST.example,Home,4,475.37,USD
+ORD-12794,04/27/2026,user251@mail.example, beauty,3,€35.31,EUR
+ORD-12798,2026-08-14,once1118@mail.example,Home,2,77.19,USD
+ORD-12801,09/12/2026,user016@mail.example,Electronics,2,€366.69,EUR
+ORD-12804,10/11/2026, User050@mail.example ,Electronics,3,230.73,USD
+ORD-12806,2026-09-06,user204@mail.example,ELECTRONICS,3,486.43,USD
+ORD-12807,2026-07-11,user213@mail.example,BEAUTY,2,61.19,USD
+ORD-12811,2026-04-26,USER323@MAIL.EXAMPLE,HOME,1,152.87,EUR
+ORD-12815,11/17/2026,user200@mail.example,Outdoor,1,113.52,USD
+ORD-12815,11/17/2026,user200@mail.example,Outdoor,1,170.28,USD
+ORD-12817,2026-09-16,user049@mail.example,Home,3,78.35,EUR
+ORD-12821,2026-03-28,user133@mail.example,Books,3,16.14,EUR
+ORD-12825,06/02/2026, User271@mail.example ,Beauty,2,62.25,USD
+ORD-12829,01/26/2026,user288@mail.example,Books,4,14.02,USD
+ORD-12832,2026-07-01,user344@mail.example,Outdoor,1,$316.56,USD
+ORD-12836,2026-09-25,USER086@MAIL.EXAMPLE,ELECTRONICS,3,467.39,USD
+ORD-12838,2026-03-14,user222@mail.example,Books,2,48.86,USD
+ORD-12842,5 Jun 2026,user141@mail.example,BOOKS,4, $19.84 ,USD
+ORD-12844,2026-01-22,once1133@mail.example,Electronics,1, 205.84 ,USD
+ORD-12848,2026-05-03,USER023@MAIL.EXAMPLE,Home,1,251.29,USD
+ORD-12851,16 Mar 2026,user172@mail.example,HOME,4,191.01,USD
+ORD-12853,11/02/2026,user405@mail.example, beauty,1,$27.64,usd
+ORD-12855,11/23/2026,USER278@MAIL.EXAMPLE,BEAUTY,4, 70.33 ,USD
+ORD-12858,2026-07-28,user022@mail.example,OUTDOOR,1,370.71,USD
+ORD-12862,2026-10-13,USER145@MAIL.EXAMPLE,Home,1,40.10,USD
+ORD-12865,2026-05-22,user091@mail.example,books  ,2,$20.80,USD
+ORD-12867,2026-10-05,user050@mail.example,BOOKS,2,$28.10,USD
+ORD-12869,21 Nov 2026,user108@mail.example,Toys,0,35.96,EUR
+ORD-12873,11/03/2026,QA9@TEST.example,Home,3, 87.17 ,USD
+ORD-12874,2026-10-20,user210@mail.example,Beauty,1,34.71,USD
+ORD-12877,08/03/2026,user075@mail.example,electronics  ,1, 221.36 ,EUR
+ORD-12879,25 Nov 2026,user127@mail.example,Books,4,51.15,USD
+ORD-12880,2026-05-01,user147@mail.example,electronics  ,2, 518.41 ,eur
+ORD-12884,04/16/2026,user272@mail.example,HOME,1,182.01,USD
+ORD-12885,2026-11-14,user123@mail.example,Electronics,3,203.62,USD
+ORD-12886,5 Feb 2026,once1150@mail.example, books,1, $33.10 ,USD
+ORD-12888,2026-07-24,user124@mail.example,books  ,3,24.43,usd
+ORD-12891,2 Sep 2026,user408@mail.example,Electronics,1, 186.02 ,USD
+ORD-12894,2026-11-26,user175@mail.example,BOOKS,3,10.83,USD
+ORD-12897,16 Jul 2026,user159@mail.example,electronics  ,1,$470.19,USD
+ORD-12901,09/01/2026,ONCE1155@MAIL.EXAMPLE,Electronics,4,$381.97,USD
+ORD-12902,03/26/2026,user053@mail.example,BOOKS,1,€26.40,EUR
+ORD-12903,2026-04-28,user407@mail.example,Toys,3,90.13,USD
+ORD-12907,12/01/2026,user077@mail.example,HOME,4, 277.21 ,usd
+ORD-12911,3 Jan 2026,user032@mail.example,Books,3,42.45,EUR
+ORD-12912,2026-02-17,user334@mail.example,toys  ,-2,$35.07,USD
+ORD-12915,2026-08-28,once1161@mail.example,Home,1,128.12,USD
+ORD-12918,11/28/2026,user334@mail.example,Books,2,$17.28,USD
+ORD-12920,23 Nov 2026,user272@mail.example,Outdoor,2, €308.28 ,EUR
+ORD-12922,08/25/2026,user106@mail.example,home  ,3, 128.49 ,usd
+ORD-12925,04/25/2026, User191@mail.example ,home  ,3,$102.64,USD
+ORD-12927,2026-03-20,user268@mail.example,Books,2,$15.79,USD
+ORD-12929,28 Nov 2026,USER094@MAIL.EXAMPLE,HOME,1,89.73,EUR
+ORD-12932,8 May 2026,user339@mail.example,BOOKS,2,37.25,USD
+ORD-12936,2026-05-21,once1169@mail.example,Toys,3,51.77,USD
+ORD-12940,2026-04-28,user359@mail.example,Books,1,$15.04,USD
+ORD-12943,11/02/2026,user273@mail.example,Books,1, $16.46 ,USD
+ORD-12946,2026-11-12,user117@mail.example,Home,3,$80.60,usd
+ORD-12950,08/25/2026,user300@mail.example,BEAUTY,3,$62.28,USD
+ORD-12953,03/17/2026,USER161@MAIL.EXAMPLE,Electronics,4,577.94,USD
+ORD-12954,12 Aug 2026,USER226@MAIL.EXAMPLE,BOOKS,4,$12.02,usd
+ORD-12955,2026-03-17,user241@mail.example,Beauty,4,60.85,usd
+ORD-12956,04/28/2026,user331@mail.example,HOME,1,$148.66,USD
+ORD-12959,2026-09-27,USER292@MAIL.EXAMPLE,Beauty,1,40.27,usd
+ORD-12962,10/25/2026,user413@mail.example, electronics,4, 168.53 ,USD
+ORD-12965,22 Nov 2026,user145@mail.example,Beauty,2,38.73,EUR
+ORD-12967,2026-09-18,user114@mail.example,Books,3, 11.34 ,EUR
+ORD-12971,2026-05-17,user043@mail.example,Outdoor,4, €270.21 ,eur
+ORD-12973,2026-11-23,user050@mail.example,Books,4,11.32,usd
+ORD-12975,2026-09-26,user413@mail.example,Electronics,1,251.27,USD
+ORD-12979,2026-08-01,once1185@mail.example,Toys,1,51.80,USD
+ORD-12980,06/02/2026,USER060@MAIL.EXAMPLE,Books,1, 23.22 ,USD
+ORD-12981,10/09/2026,user258@mail.example,Home,1, 269.15 ,USD
+ORD-12985,10/26/2026,qa8@test.example,TOYS,2,89.65,USD
+ORD-12987,2026-11-18, User347@mail.example ,Toys,1,N/A,USD
+ORD-12991,2026-10-26,user356@mail.example, books,3,€30.13,EUR
+ORD-12995,7 May 2026,user192@mail.example,Toys,2,88.99,USD
+ORD-12996,2 Aug 2026,ONCE1192@MAIL.EXAMPLE,BOOKS,3,,usd
+ORD-12997,21 May 2026,user322@mail.example,Home,2,$427.22,USD
+ORD-13001,8 Jan 2026,user210@mail.example, toys,3, 24.17 ,EUR
+ORD-13003,2026-12-01,user371@mail.example,Beauty,3,74.78,EUR
+ORD-13007,11/23/2026,user353@mail.example,Toys,4,44.99,EUR
+ORD-13010,05/24/2026,user391@mail.example,Outdoor,4,$140.18,USD
+ORD-13012,9 May 2026,user264@mail.example, electronics,4,$193.42,USD
+ORD-13016,02/14/2026,user413@mail.example,Toys,3,$53.08,USD
+ORD-13018,2026-07-14,user278@mail.example,BOOKS,2,25.68,EUR
+ORD-13021,2026-09-19,once1201@mail.example,Books,1,18.55,USD
+ORD-13022,2026-08-17,once1202@mail.example,Home,2,176.80,USD
+ORD-13025,09/24/2026,user338@mail.example,Electronics,1, 352.85 ,USD
+ORD-13028,24 Jan 2026,once1204@mail.example,Home,2,$93.86,USD
+ORD-13031,04/11/2026,USER309@MAIL.EXAMPLE,BOOKS,3,26.85,USD
+ORD-13033,2026-12-03,user190@mail.example,Books,4,55.45,USD
+ORD-13035,08/07/2026,user007@mail.example,Home,1,120.57,USD
+ORD-13039,11/25/2026,user417@mail.example,Books,2, 13.43 ,EUR
+ORD-13043,2026-08-15,once1209@mail.example,Outdoor,3,413.53,eur
+ORD-13043,2026-08-15,once1209@mail.example,Outdoor,3,620.29,eur
+ORD-13047,2026-08-24,user009@mail.example,Toys,3,78.96,USD
+ORD-13050,2026-09-08,user394@mail.example,Electronics,1, €373.54 ,EUR
+ORD-13053,09/20/2026,user121@mail.example,Electronics,4,999.66,EUR
+ORD-13053,09/20/2026,user121@mail.example,Electronics,4,"1,499.49",EUR
+ORD-13055,26 Oct 2026,user312@mail.example,BOOKS,4,16.59,EUR
+ORD-13057,10/05/2026,user192@mail.example,Home,1,75.35,USD
+ORD-13058,05/28/2026,once1215@mail.example,books  ,1, $23.37 ,USD
+ORD-13059,20 Jul 2026,once1216@mail.example,Home,-1,305.88,USD
+ORD-13060,9 Jan 2026,user364@mail.example,HOME,1, 115.33 ,USD
+ORD-13061,10/03/2026,user261@mail.example,Beauty,1,€46.80,EUR
+ORD-13064,05/24/2026,once1219@mail.example,Books,1,66.11,EUR
+ORD-13066,2026-02-04,user133@mail.example,Beauty,3, 28.24 ,EUR
+ORD-13068,07/21/2026,once1221@mail.example,HOME,1, 120.17 ,USD
+ORD-13070,2026-08-18,USER163@MAIL.EXAMPLE,Home,3,152.39,eur
+ORD-13072,03/21/2026,USER245@MAIL.EXAMPLE,HOME,3,126.13,USD
+ORD-13074,10/02/2026, User216@mail.example ,Electronics,2,486.76,eur
+ORD-13077,10/09/2026,user184@mail.example, electronics,2, 306.27 ,EUR
+ORD-13078,2026-08-15,user069@mail.example, books,4,60.47,USD
+ORD-13080,2026-01-17,user003@mail.example, books,2,€47.71,EUR
+ORD-13082,2026-12-03,once1228@mail.example,HOME,3,€173.48,eur
+ORD-13082,2026-12-03,once1228@mail.example,HOME,3,€260.22,eur
+ORD-13085,2026-03-10,user225@mail.example,electronics  ,2, $283.81 ,USD
+ORD-13088,2026-01-03,user028@mail.example,books  ,3,€13.95,EUR
+ORD-13090,27 Aug 2026, User218@mail.example ,HOME,1,$576.01,usd
+ORD-13094,2026-01-05,user157@mail.example,Electronics,2, €701.75 ,EUR
+ORD-13098,2026-04-04,user183@mail.example,Books,1,€25.10,EUR
+ORD-13102,2026-03-16,user385@mail.example, books,1,€60.32,EUR
+ORD-13105,2026-03-11,user326@mail.example,Electronics,2,93.86,USD
+ORD-13109,2026-04-27,user026@mail.example,Home,3, €81.66 ,EUR
+ORD-13109,2026-04-27,user026@mail.example,Home,3,122.49,EUR
+ORD-13113,2026-04-27,once1237@mail.example,Electronics,2, €78.68 ,eur
+ORD-13116,08/06/2026,user309@mail.example, books,2, €87.86 ,EUR
+ORD-13118,2026-03-05, User399@mail.example ,Beauty,3,22.72,USD
+ORD-13121,03/12/2026,user275@mail.example,electronics  ,4,491.02,usd
+ORD-13125,4 Dec 2026,user378@mail.example, beauty,3,37.48,EUR
+ORD-13125,4 Dec 2026,user378@mail.example, beauty,3,56.22,EUR
+ORD-13127,11/06/2026,user148@mail.example, toys,2, 33.97 ,USD
+ORD-13128,2026-03-11, User152@mail.example ,Beauty,3,N/A,USD
+ORD-13131,2026-05-01,once1244@mail.example, electronics,1,91.14,USD
+ORD-13133,2026-09-12,user258@mail.example,Books,1,$10.49,USD
+ORD-13135,03/03/2026,user214@mail.example, home,1,81.70,USD
+ORD-13137,2026-12-01,user332@mail.example,Outdoor,3,428.31,USD
+ORD-13141,09/24/2026,user394@mail.example,Electronics,1,546.24,usd
+ORD-13142,2026-06-16,user393@mail.example,BOOKS,3,$37.77,USD
+ORD-13144,2026-11-12,user389@mail.example,outdoor  ,1,125.63,EUR
+ORD-13148,2026-09-22,user344@mail.example,BOOKS,1,$58.57,USD
+ORD-13152,19 Sep 2026,once1252@mail.example,ELECTRONICS,3,900.25,USD
+ORD-13155,2026-01-09,user115@mail.example, electronics,2, 296.77 ,USD
+ORD-13156,12/04/2026,user204@mail.example,beauty  ,4,€135.96,EUR
+ORD-13159,12/04/2026,user403@mail.example,books  ,2,26.49,USD
+ORD-13162,03/25/2026,once1256@mail.example,Books,3,49.94,USD
+ORD-13164,2026-12-01,user339@mail.example,HOME,1, 155.87 ,USD
+ORD-13168,05/02/2026,user120@mail.example,home  ,2,245.30,EUR
+ORD-13170,2026-02-04,user060@mail.example,ELECTRONICS,3,149.17,USD
+ORD-13171,23 Mar 2026,user228@mail.example,TOYS,4,64.91,USD
+ORD-13173,04/23/2026,qa2@test.example,Toys,4, $26.13 ,USD
+ORD-13174,2026-03-23,user108@mail.example,home  ,4,86.92,USD
+ORD-13175,2026-11-20,user175@mail.example, electronics,1,493.05,USD
+ORD-13179,2026-05-10,user003@mail.example,Books,2,51.45,USD
+ORD-13183,2026-11-08,QA9@TEST.example,Electronics,4,$208.08,usd
+ORD-13187,15 Sep 2026,user358@mail.example,TOYS,4,$65.89,USD
+ORD-13189,17 Mar 2026,user290@mail.example,Home,1,$119.52,USD
+ORD-13190,14 Feb 2026,user163@mail.example,outdoor  ,2,€144.52,EUR
+ORD-13194,11 Sep 2026,user067@mail.example, home,1,131.18,USD
+ORD-13195,2026-05-27,user208@mail.example,Electronics,3,$492.88,USD
+ORD-13196,2026-01-27,user270@mail.example,home  ,2,$124.31,usd
+ORD-13200,2026-06-01,user193@mail.example,Electronics,4,849.82,usd
+ORD-13201,11/26/2026,user293@mail.example,Beauty,3,29.48,USD
+ORD-13203,26 Aug 2026,user092@mail.example,Toys,1,59.06,USD
+ORD-13204,2026-08-24,USER355@MAIL.EXAMPLE,Beauty,2,$37.02,USD
+ORD-13205,2026-03-26,once1276@mail.example,OUTDOOR,4,167.74,usd
+ORD-13209,20 May 2026,USER376@MAIL.EXAMPLE,Outdoor,4, 195.46 ,USD
+ORD-13212,14 Jul 2026,user089@mail.example,Home,1,$174.60,USD
+ORD-13216,2026-08-16, User376@mail.example ,Electronics,1,1004.68,USD
+ORD-13217,2026-01-17,user407@mail.example,Electronics,2,204.65,USD
+ORD-13219,08/27/2026, User074@mail.example ,Toys,4, 66.99 ,usd
+ORD-13221,2026-10-17,user318@mail.example,Books,1,$76.88,USD
+ORD-13224,2026-11-01, User111@mail.example ,ELECTRONICS,4,273.80,EUR
+ORD-13228,05/13/2026,user114@mail.example,Toys,4,$70.65,usd
+ORD-13229,2026-11-11,user208@mail.example,Beauty,4, 222.75 ,USD
+ORD-13233,2026-08-22,USER218@MAIL.EXAMPLE,Beauty,1,71.39,USD
+ORD-13234,2026-01-09,ONCE1287@MAIL.EXAMPLE,books  ,4, €20.27 ,eur
+ORD-13236,2026-11-09,user302@mail.example,BOOKS,1,$23.69,USD
+ORD-13238,05/18/2026,user131@mail.example,BEAUTY,4,€37.49,EUR
+ORD-13241,2026-04-20,QA3@TEST.example,Beauty,4,83.48,USD
+ORD-13243,12/03/2026,user268@mail.example, electronics,3,602.39,USD
+ORD-13246,1 Aug 2026,user197@mail.example,Home,3,82.77,USD
+ORD-13248,2026-09-12,user380@mail.example,Books,2,28.41,USD
+ORD-13249,2026-11-17,user036@mail.example,Electronics,0,403.86,USD
+ORD-13251,2026-06-12,user419@mail.example,Beauty,1,$29.42,usd
+ORD-13252,2026-06-10,user169@mail.example,Home,4,139.89,usd
+ORD-13254,2026-09-01,USER144@MAIL.EXAMPLE,Toys,1,$55.18,USD
+ORD-13257,08/03/2026,user015@mail.example,Books,2,$28.92,USD
+ORD-13258,10/09/2026,user327@mail.example,HOME,2,$77.88,USD
+ORD-13262,09/28/2026,user223@mail.example,Toys,4,45.09,EUR
+ORD-13262,09/28/2026,user223@mail.example,Toys,4, 67.64 ,EUR
+ORD-13265,17 Feb 2026,user234@mail.example,Toys,3,,USD
+ORD-13267,10 Jan 2026,user347@mail.example,Electronics,4,€266.23,EUR
+ORD-13267,10 Jan 2026,user347@mail.example,Electronics,4, 399.35 ,EUR
+ORD-13269,23 Apr 2026,user162@mail.example,electronics  ,3,€493.96,EUR
+ORD-13271,2026-10-27,user189@mail.example,home  ,1,$431.28,USD
+ORD-13274,10/17/2026,user238@mail.example,Home,3,79.00,USD
+ORD-13278,2026-09-21,once1306@mail.example,Beauty,1,€70.94,EUR
+ORD-13279,2026-11-10,user001@mail.example,electronics  ,4,$264.84,USD
+ORD-13280,2026-03-20,user323@mail.example,Books,1,8.92,USD
+ORD-13282,03/11/2026,USER107@MAIL.EXAMPLE,Books,4, 51.57 ,USD
+ORD-13286,2026-04-06,user281@mail.example,Books,3, $27.14 ,usd
+ORD-13289,07/04/2026,once1311@mail.example,Books,1,15.75,USD
+ORD-13290,06/15/2026,user246@mail.example,Toys,3,€94.79,EUR
+ORD-13294,2026-12-04,user167@mail.example, books,1, $48.98 ,USD
+ORD-13296,17 Oct 2026,user134@mail.example,Toys,1,29.91,EUR
+ORD-13300,2026-08-16,once1315@mail.example, books,4, 33.05 ,usd
+ORD-13304,2026-10-10,user180@mail.example,Toys,4,$37.59,USD
+ORD-13305,2026-03-06,user093@mail.example,ELECTRONICS,4,812.83,EUR
+ORD-13309,2026-06-27,QA4@TEST.example,Toys,3,$32.14,USD
+ORD-13311,2026-06-26,user327@mail.example, books,2,24.01,USD
+ORD-13312,11/07/2026,user398@mail.example, home,2, 106.56 ,USD
+ORD-13314,2026-02-16,user117@mail.example,Electronics,3,538.46,USD
+ORD-13315,10 Sep 2026,user274@mail.example,Books,3,€31.52,EUR
+ORD-13316,15 Jun 2026,user414@mail.example,Toys,2,$44.60,USD
+ORD-13320,05/09/2026,user026@mail.example, books,3,10.79,EUR
+ORD-13322,07/05/2026,user101@mail.example,Beauty,1,66.88,USD
+ORD-13323,23 Oct 2026,user010@mail.example,HOME,3,$282.79,usd
+ORD-13324,2026-02-21, Once1327@mail.example ,TOYS,3,€48.59,EUR
+ORD-13325,6 Nov 2026,once1328@mail.example,BOOKS,4,€31.91,EUR
+ORD-13328,08/10/2026,USER159@MAIL.EXAMPLE,toys  ,4,66.29,USD
+ORD-13330,21 Nov 2026,QA7@TEST.example,Home,2,$147.17,USD
+ORD-13332,10 Jul 2026,user010@mail.example,Electronics,3,$67.04,USD
+ORD-13335,02/07/2026, Once1332@mail.example , toys,1,$81.68,USD
+ORD-13339,2026-05-25,user059@mail.example,toys  ,4, €65.10 ,EUR
+ORD-13340,2026-06-08,user108@mail.example, toys,4,€51.64,EUR
+ORD-13342,01/21/2026,once1335@mail.example,home  ,3,136.31,USD
+ORD-13343,13 Mar 2026,user115@mail.example, books,1,46.24,usd
+ORD-13346,22 Nov 2026,user203@mail.example, books,1, 64.01 ,USD
+ORD-13350,2026-10-17,QA3@TEST.example,Beauty,4,28.89,USD
+ORD-13350,2026-10-17,QA3@TEST.example,Beauty,4, $43.34 ,USD
+ORD-13354,2026-07-02,user298@mail.example,Electronics,4,307.05,USD
+ORD-13358,2026-06-11,user271@mail.example,Electronics,4,111.94,USD
+ORD-13360,11 Oct 2026,user150@mail.example, home,2,305.42,usd
+ORD-13361,24 Jun 2026,once1342@mail.example,BEAUTY,4, 46.62 ,USD
+ORD-13364,17 May 2026,user057@mail.example, books,4,$44.30,USD
+ORD-13368,03/03/2026,user356@mail.example,books  ,2,$51.40,USD
+ORD-13370,22 Apr 2026,USER095@MAIL.EXAMPLE,Books,4,€84.01,EUR
+ORD-13374,09/12/2026, Once1346@mail.example , home,0,$205.12,USD
+ORD-13377,10/08/2026,user286@mail.example,Electronics,2, $303.16 ,USD
+ORD-13381,2026-06-28,user177@mail.example,outdoor  ,4,543.63,USD
+ORD-13385,11/03/2026,user243@mail.example,books  ,2,24.98,USD
+ORD-13387,2026-03-11,once1350@mail.example,beauty  ,2,86.36,EUR
+ORD-13391,05/24/2026,user366@mail.example,Home,4,€205.88,eur
+ORD-13394,11/18/2026,user142@mail.example,Books,3,$31.55,USD
+ORD-13398,2026-11-05,USER269@MAIL.EXAMPLE,Outdoor,3,$250.73,USD
+ORD-13402,11/07/2026,USER226@MAIL.EXAMPLE,home  ,4,219.59,USD
+ORD-13405,2026-04-10,user074@mail.example,BOOKS,1,$8.20,USD
+ORD-13407,10/18/2026,user293@mail.example,Books,3,21.45,EUR
+ORD-13410,2026-11-17,user165@mail.example,Electronics,1, 296.35 ,USD
+ORD-13411,2026-01-17,user077@mail.example,Home,2,$201.42,USD
+ORD-13412,15 May 2026,user111@mail.example,BOOKS,1,15.61,USD
+ORD-13415,24 Feb 2026,once1360@mail.example,Books,2,12.41,EUR
+ORD-13418,2026-10-18,user329@mail.example,Electronics,2,€237.96,EUR
+ORD-13418,2026-10-18,user329@mail.example,Electronics,2,356.94,EUR
+ORD-13422,04/26/2026,user205@mail.example,Books,1,€33.44,EUR
+ORD-13423,2026-04-22,user382@mail.example,Electronics,4,$1051.97,usd
+ORD-13426,2026-11-19,user301@mail.example,BOOKS,2,$36.79,USD
+ORD-13430,2026-06-06,user145@mail.example,Home,4,257.32,USD
+ORD-13434,28 Sep 2026,user207@mail.example,beauty  ,2,116.91,EUR
+ORD-13435,21 May 2026,user222@mail.example,electronics  ,1,185.15,EUR
+ORD-13439,2026-04-06,USER099@MAIL.EXAMPLE,Outdoor,4,344.45,EUR
+ORD-13440,2026-11-16,user362@mail.example,BOOKS,4,$69.48,USD
+ORD-13444,2026-07-10,user276@mail.example,Books,2, €38.05 ,EUR
+ORD-13447,2026-11-21,user097@mail.example,Home,2,83.17,USD
+ORD-13448,07/20/2026,USER417@MAIL.EXAMPLE, home,1, 254.58 ,USD
+ORD-13449,2026-07-06, User003@mail.example ,Books,2, 27.55 ,usd
+ORD-13451,11/01/2026,USER385@MAIL.EXAMPLE,BEAUTY,2,$97.77,USD
+ORD-13452,2026-04-07,user131@mail.example,beauty  ,2,53.23,USD
+ORD-13455,24 May 2026,user070@mail.example,Outdoor,2,232.67,eur
+ORD-13456,01/16/2026, User203@mail.example ,Toys,3,57.04,usd
+ORD-13457,2026-04-04,once1378@mail.example, beauty,4, 118.97 ,EUR
+ORD-13458,3 Sep 2026,user284@mail.example,Outdoor,3,€495.32,EUR
+ORD-13461,03/21/2026,user324@mail.example,Toys,2, 14.34 ,eur
+ORD-13463,2026-09-10,user051@mail.example,Books,3,€22.53,EUR
+ORD-13467,2026-11-19,user368@mail.example,Beauty,1, 15.77 ,USD
+ORD-13470,2026-09-09,user026@mail.example, electronics,2,131.95,usd
+ORD-13473,02/26/2026,user223@mail.example,OUTDOOR,3, 139.95 ,USD
+ORD-13477,2026-04-16,once1385@mail.example,Toys,2,$13.32,USD
+ORD-13480,2026-10-07,USER171@MAIL.EXAMPLE, home,4,€71.67,EUR
+ORD-13482,2 Oct 2026,USER011@MAIL.EXAMPLE,Home,3,165.36,EUR
+ORD-13485,2026-02-22,user362@mail.example,Home,-2,137.38,USD
+ORD-13486,9 Jun 2026,user376@mail.example,Beauty,3,43.49,USD
+ORD-13490,2026-06-21,once1390@mail.example,Electronics,2,218.06,EUR
+ORD-13492,14 May 2026,user103@mail.example,Electronics,1,103.04,USD
+ORD-13495,2026-05-22,user151@mail.example,HOME,2,N/A,EUR
+ORD-13498,23 Jun 2026,USER123@MAIL.EXAMPLE,BOOKS,4,84.82,EUR
+ORD-13502,2026-05-12,user137@mail.example,Books,2, $21.99 ,usd
+ORD-13506,2026-11-06,once1395@mail.example,ELECTRONICS,3,249.22,USD
+ORD-13510,22 Oct 2026,user260@mail.example,BEAUTY,3,$52.14,USD
+ORD-13514,2026-11-13,USER292@MAIL.EXAMPLE, electronics,1, $363.16 ,USD
+ORD-13515,04/10/2026,user253@mail.example,Electronics,1,482.59,usd
+ORD-13517,08/15/2026, User219@mail.example ,Electronics,3,729.61,EUR
+ORD-13521,2026-10-09,user276@mail.example,Outdoor,2, 239.54 ,USD
+ORD-13524,11 May 2026,user286@mail.example,home  ,1,€145.06,EUR
+ORD-13525,07/23/2026,USER065@MAIL.EXAMPLE,Beauty,3,40.94,USD
+ORD-13528,07/11/2026, Once1403@mail.example ,Beauty,2,114.22,USD
+ORD-13529,2026-11-07,user258@mail.example,Home,4,$140.11,USD
+ORD-13533,02/21/2026,user155@mail.example,outdoor  ,0,€74.16,EUR
+ORD-13535,2026-06-26,user351@mail.example,Electronics,2,$353.56,usd
+ORD-13538,19 Feb 2026,user063@mail.example,Beauty,1,€442.92,eur
+ORD-13542,25 Aug 2026,user206@mail.example,BEAUTY,1,60.19,EUR
+ORD-13543,01/14/2026,USER207@MAIL.EXAMPLE,Home,4, 77.54 ,USD
+ORD-13546,05/22/2026,user011@mail.example,outdoor  ,1,$360.34,USD
+ORD-13547,2026-08-27,user165@mail.example,home  ,4,119.96,USD
+ORD-13548,2026-11-19, User099@mail.example ,Electronics,1,172.71,USD
+ORD-13550,2026-10-20,user364@mail.example,toys  ,1, 48.61 ,usd
+ORD-13552,11/10/2026,once1414@mail.example,TOYS,4, $56.58 ,USD
+ORD-13555,04/12/2026,once1415@mail.example,HOME,1,368.60,USD
+ORD-13556,05/19/2026,once1416@mail.example,Home,1,$82.88,USD
+ORD-13558,11/14/2026,USER091@MAIL.EXAMPLE,Books,3,44.59,USD
+ORD-13561,2026-04-14,user328@mail.example,Electronics,2,€342.11,eur
+ORD-13564,2026-12-04,once1419@mail.example,Home,2, $86.27 ,USD
+ORD-13565,18 Jun 2026,once1420@mail.example,Electronics,4,238.37,USD
+ORD-13566,2026-05-26, User021@mail.example , outdoor,3,$125.99,USD
+ORD-13570,09/27/2026,USER233@MAIL.EXAMPLE,Toys,2,41.02,USD
+ORD-13574,05/24/2026,user114@mail.example,Books,3,12.42,USD
+ORD-13575,2026-04-11,user365@mail.example,Books,1,€27.07,EUR
+ORD-13577,02/18/2026,once1425@mail.example,Electronics,2,409.30,USD
+ORD-13578,2026-06-02,user270@mail.example,Electronics,2,547.86,USD
+ORD-13581,09/11/2026,user051@mail.example,Home,4,371.39,USD
+ORD-13582,2026-01-13,user178@mail.example,Toys,4,72.58,usd
+ORD-13584,2026-01-18, User288@mail.example ,Electronics,4,416.64,EUR
+ORD-13588,03/16/2026,user321@mail.example, books,3,19.99,USD
+ORD-13590,12/03/2026,user317@mail.example,Books,4,€56.41,EUR
+ORD-13591,6 Jun 2026,user375@mail.example, books,-1, 35.45 ,EUR
+ORD-13592,2026-02-08,user108@mail.example,Beauty,2,132.98,USD
+ORD-13593,03/05/2026,user177@mail.example,Outdoor,3, 306.18 ,EUR
+ORD-13597,11/01/2026,user091@mail.example,Electronics,2,414.42,USD
+ORD-13600,04/15/2026,user223@mail.example,Toys,2, 74.13 ,USD
+ORD-13601,01/06/2026,user383@mail.example,Beauty,3,$49.66,usd
+ORD-13605,2026-07-27,user153@mail.example,Home,3,$79.26,USD
+ORD-13609,2026-11-20,user418@mail.example,Books,2, 34.53 ,EUR
+ORD-13610,02/13/2026,user219@mail.example,outdoor  ,2,€125.96,eur
+ORD-13612,2026-01-11,user028@mail.example,Books,3,37.13,USD
+ORD-13613,2026-09-07,user365@mail.example,Beauty,3,€46.59,EUR
+ORD-13615,07/18/2026, User234@mail.example ,Books,2,,USD
+ORD-13618,20 Mar 2026,user181@mail.example,Home,3,154.82,USD
+ORD-13621,11 Nov 2026,user155@mail.example,Books,2,$27.71,USD
+ORD-13623,2026-06-16,USER210@MAIL.EXAMPLE,Home,4, 230.45 ,EUR
+ORD-13624,08/16/2026, User021@mail.example ,Home,4,82.76,USD
+ORD-13626,2026-11-06,user267@mail.example, electronics,2, 265.91 ,USD
+ORD-13627,03/24/2026,user071@mail.example,ELECTRONICS,4,332.46,USD
+ORD-13630,2026-05-05,user343@mail.example,OUTDOOR,1,$92.96,USD
+ORD-13630,2026-05-05,user343@mail.example,OUTDOOR,1,139.44,USD
+ORD-13634,2026-09-07,user357@mail.example,Home,2, 71.68 ,USD
+ORD-13636,5 Jul 2026,USER340@MAIL.EXAMPLE,Toys,3, 18.78 ,eur
+ORD-13638,11/26/2026,user223@mail.example,Electronics,1,241.85,USD
+ORD-13641,25 Apr 2026,user038@mail.example,Outdoor,2, 74.23 ,EUR
+ORD-13643,2026-11-08,user001@mail.example,HOME,3,,USD
+ORD-13644,08/12/2026,user163@mail.example,Books,3, 34.45 ,USD
+ORD-13647,19 Sep 2026, User085@mail.example ,BEAUTY,1,127.29,USD
+ORD-13651,4 Dec 2026, User374@mail.example ,Beauty,2,55.21,USD
+ORD-13654,2026-02-01,user277@mail.example,Electronics,1,311.14,USD
+ORD-13658,05/12/2026,user299@mail.example,Toys,3, 91.73 ,usd
+ORD-13661,2026-12-02,user000@mail.example,Electronics,4,623.42,USD
+ORD-13664,2026-06-28,user263@mail.example,ELECTRONICS,1,N/A,USD
+ORD-13668,2026-02-16,user119@mail.example,Home,3,109.05,usd
+ORD-13670,16 Aug 2026, User079@mail.example ,Home,4,91.78,EUR
+ORD-13672,2026-10-09,user290@mail.example,Home,2,69.45,USD
+ORD-13676,2026-04-23, User046@mail.example ,HOME,3,$188.39,USD
+ORD-13678,26 Sep 2026,user328@mail.example,Books,2,17.40,USD
+ORD-13682,08/20/2026,once1468@mail.example,Beauty,2,40.54,USD
+ORD-13683,2026-03-22,user396@mail.example,Books,3,31.47,USD
+ORD-13687,2026-02-07,user145@mail.example,Books,2,€13.02,EUR
+ORD-13688,2026-08-01,USER127@MAIL.EXAMPLE,Outdoor,2,,USD
+ORD-13689,02/17/2026, Once1472@mail.example ,Beauty,1,64.19,eur
+ORD-13693,03/20/2026,user157@mail.example,Beauty,4,$44.47,USD
+ORD-13697,2026-01-04, User149@mail.example , outdoor,3,€300.15,EUR
+ORD-13700,03/24/2026,user406@mail.example,BEAUTY,1,79.31,usd
+ORD-13700,03/24/2026,user406@mail.example,BEAUTY,1,$118.97,usd
+ORD-13703,06/04/2026,user139@mail.example,Electronics,4, $624.82 ,usd
+ORD-13706,2026-09-19,user366@mail.example, beauty,3,$52.64,USD
+ORD-13708,2026-11-03, User127@mail.example ,BOOKS,3,37.28,USD
+ORD-13712,10/11/2026,user039@mail.example,Books,4,$52.79,USD
+ORD-13715,2026-07-21, User248@mail.example ,Home,2,$207.78,USD
+ORD-13718,2026-01-28,user019@mail.example,ELECTRONICS,2,$114.85,USD
+ORD-13719,2026-10-15,user338@mail.example,Toys,1,47.43,EUR
+ORD-13723,2026-11-03,once1483@mail.example,Outdoor,2,44.18,USD
+ORD-13724,09/09/2026,once1484@mail.example,books  ,2,,EUR
+ORD-13727,03/08/2026,user397@mail.example,Electronics,1,706.40,USD
+ORD-13729,08/25/2026,user336@mail.example,ELECTRONICS,2,$472.20,USD
+ORD-13732,2026-12-01,user059@mail.example, electronics,2,909.33,USD
+ORD-13733,2026-02-24,user036@mail.example,Toys,2,N/A,USD
+ORD-13735,18 Jan 2026,user405@mail.example,Books,4,$29.79,USD
+ORD-13735,18 Jan 2026,user405@mail.example,Books,4,$44.69,USD
+ORD-13738,05/06/2026,user343@mail.example,Beauty,1,278.85,USD
+ORD-13741,2026-11-02,user309@mail.example,Home,3,$249.85,USD
+ORD-13744,2026-11-10,user230@mail.example,Books,2,$13.05,USD
+ORD-13747,2026-08-25, User254@mail.example ,Books,2,14.62,USD
+ORD-13750,11/17/2026,user198@mail.example,Beauty,4,133.58,EUR
+ORD-13753,2026-02-11,user038@mail.example, beauty,3,14.24,USD
+ORD-13757,2026-05-26,user132@mail.example,Toys,1,67.79,USD
+ORD-13760,2026-02-28,user404@mail.example,Home,2,72.31,EUR
+ORD-13761,07/07/2026, User225@mail.example , toys,3,34.74,USD
+ORD-13764,2026-06-26, User126@mail.example ,Beauty,1,113.85,USD
+ORD-13768,2026-01-26,user417@mail.example,ELECTRONICS,2,229.04,usd
+ORD-13771,2026-08-01, User286@mail.example ,BOOKS,1,$12.53,USD
+ORD-13774,12/04/2026,user199@mail.example,electronics  ,-2,565.88,EUR
+ORD-13776,2026-06-21, User258@mail.example ,Outdoor,3,145.82,eur
+ORD-13777,08/11/2026, User202@mail.example ,outdoor  ,4,130.35,EUR
+ORD-13781,2026-12-03,USER163@MAIL.EXAMPLE,Books,1,38.06,USD
+ORD-13784,2026-08-08,once1506@mail.example,HOME,4,66.93,USD
+ORD-13786,1 Jul 2026,ONCE1507@MAIL.EXAMPLE,Beauty,1, 38.84 ,USD
+ORD-13787,11/06/2026,user410@mail.example,home  ,3,167.03,EUR
+ORD-13789,2026-08-24,user085@mail.example,BEAUTY,3,$42.99,USD
+ORD-13790,16 Nov 2026,user234@mail.example,toys  ,4,$40.72,USD
+ORD-13794,04/15/2026,user280@mail.example, electronics,1,217.67,USD
+ORD-13795,10/07/2026,once1512@mail.example,Outdoor,1,$124.56,USD
+ORD-13797,2026-05-22,once1513@mail.example,Outdoor,2,290.87,USD
+ORD-13800,2026-04-13,user026@mail.example,Books,3,20.55,usd
+ORD-13803,18 Apr 2026,once1515@mail.example,ELECTRONICS,3,1215.91,USD
+ORD-13807,2026-05-12,user285@mail.example,Outdoor,2,165.74,USD
+ORD-13811,12/04/2026,user317@mail.example,Books,4,$35.25,USD
+ORD-13815,7 Aug 2026,user287@mail.example,ELECTRONICS,3, 313.11 ,USD
+ORD-13819,10 Oct 2026,user028@mail.example,Electronics,4,510.05,USD
+ORD-13822,2026-01-17,user062@mail.example,Electronics,2,192.43,USD
+ORD-13824,3 May 2026,user369@mail.example,Outdoor,4,€345.97,EUR
+ORD-13828,8 Jun 2026,user264@mail.example,BOOKS,4,29.25,USD
+ORD-13832,02/07/2026,user399@mail.example,Books,4,22.82,EUR
+ORD-13833,05/14/2026,user383@mail.example,Home,2,326.89,USD
+ORD-13834,11/23/2026,user251@mail.example,BOOKS,3,20.03,USD
+ORD-13838,2026-05-25, User138@mail.example , outdoor,4, 145.21 ,USD
+ORD-13840,06/28/2026,user357@mail.example,electronics  ,3,423.50,USD
+ORD-13841,2026-01-14,once1528@mail.example,Home,2,116.23,usd
+ORD-13844,11/12/2026,user035@mail.example,Electronics,4,$263.23,USD
+ORD-13847,2026-04-22,user322@mail.example,HOME,4,149.11,USD
+ORD-13850,03/15/2026, User114@mail.example ,Beauty,2,$39.58,usd
+ORD-13851,2026-11-10,once1532@mail.example, home,2,$268.97,USD
+ORD-13853,2026-10-09,user016@mail.example,Home,3,512.92,EUR
+ORD-13854,2026-01-17, User416@mail.example ,ELECTRONICS,2,195.44,EUR
+ORD-13856,2026-11-05,user180@mail.example,Books,-1,13.03,USD
+ORD-13859,2026-03-14,once1536@mail.example,Outdoor,3,$303.47,USD
+ORD-13861,03/18/2026,user200@mail.example, home,4,155.07,USD
+ORD-13862,07/25/2026,user399@mail.example,Electronics,1,231.18,USD
+ORD-13865,03/05/2026,user158@mail.example,Electronics,1,$320.28,USD
+ORD-13866,2026-11-13,user323@mail.example,Electronics,3,$116.78,USD
+ORD-13866,2026-11-13,user323@mail.example,Electronics,3,$175.17,USD
+ORD-13867,10/01/2026,user285@mail.example,Beauty,4,36.97,USD
+ORD-13871,2 Jul 2026,once1542@mail.example,Beauty,4,81.34,USD
+ORD-13875,2026-04-02,user318@mail.example,Beauty,2,$63.71,USD
+ORD-13878,2026-11-24,user140@mail.example,Home,4,129.94,USD
+ORD-13881,2026-12-04,user020@mail.example,Electronics,2,€322.38,EUR
+ORD-13885,13 Jun 2026,user145@mail.example, electronics,2, 327.86 ,USD
+ORD-13888,08/22/2026,user181@mail.example,BOOKS,3,€25.63,EUR
+ORD-13892,2026-01-14,user180@mail.example,Electronics,1,441.35,usd
+ORD-13896,28 Feb 2026,user007@mail.example,Home,2,39.47,USD
+ORD-13899,10/27/2026,user311@mail.example,Beauty,3,46.80,USD
+ORD-13903,2026-10-15,user194@mail.example, outdoor,3, 185.73 ,EUR
+ORD-13907,2026-07-01,user230@mail.example,Electronics,1,454.19,USD
+ORD-13911,2026-04-14,user361@mail.example,Books,3, 94.60 ,USD
+ORD-13912,2026-03-19,user025@mail.example,Books,1,$17.44,USD
+ORD-13914,2026-01-27,USER088@MAIL.EXAMPLE,electronics  ,4,767.00,USD
+ORD-13915,03/24/2026,user226@mail.example,ELECTRONICS,2,569.68,USD
+ORD-13916,4 Jul 2026,USER218@MAIL.EXAMPLE,Electronics,2, €771.94 ,EUR
+ORD-13917,2026-06-12,USER064@MAIL.EXAMPLE,Home,1, 303.93 ,USD
+ORD-13921,16 Jun 2026,once1559@mail.example,Beauty,1,92.20,USD
+ORD-13924,10/26/2026, User375@mail.example ,books  ,2,20.56,USD
+ORD-13925,2026-01-09,user415@mail.example,Outdoor,4, $307.93 ,usd
+ORD-13925,2026-01-09,user415@mail.example,Outdoor,4,461.89,usd
+ORD-13926,10 Jul 2026,user095@mail.example,Electronics,2,261.86,USD
+ORD-13926,10 Jul 2026,user095@mail.example,Electronics,2,$392.79,USD
+ORD-13927,11/05/2026,USER172@MAIL.EXAMPLE,Outdoor,3, $91.10 ,USD
+ORD-13927,11/05/2026,USER172@MAIL.EXAMPLE,Outdoor,3,136.65,USD
+ORD-13928,23 Feb 2026,ONCE1564@MAIL.EXAMPLE,books  ,1,22.40,USD
+ORD-13929,2026-12-01,user211@mail.example, electronics,1,N/A,USD
+ORD-13933,2026-04-20,user079@mail.example,Beauty,4,49.44,USD
+ORD-13933,2026-04-20,user079@mail.example,Beauty,4, 74.16 ,USD
+ORD-13934,11/04/2026,user264@mail.example,Electronics,2,656.13,usd
+ORD-13937,2026-04-11,user018@mail.example,BOOKS,1,51.90,USD
+ORD-13940,2026-09-01,once1569@mail.example,Books,4, 44.21 ,USD
+ORD-13942,2026-08-24,user268@mail.example,Beauty,3,79.61,USD
+ORD-13943,11/02/2026,user306@mail.example,HOME,4,$131.27,usd
+ORD-13944,2026-07-03,USER057@MAIL.EXAMPLE,Books,4,54.08,EUR
+ORD-13946,23 Mar 2026,once1573@mail.example, home,1, 95.34 ,USD
+ORD-13948,19 Feb 2026,user132@mail.example,Beauty,2,$47.30,USD
+ORD-13950,11/28/2026,user315@mail.example, toys,3,$22.90,USD
+ORD-13953,11/05/2026,user106@mail.example,beauty  ,0, 68.21 ,USD
+ORD-13956,2026-01-17,user208@mail.example, books,3, $19.87 ,USD
+ORD-13958,08/06/2026,user253@mail.example, electronics,1, 196.56 ,usd
+ORD-13962,2026-07-20,user181@mail.example,HOME,3,$69.86,USD
+ORD-13964,6 Oct 2026, Qa3@test.example ,Beauty,2,$35.42,USD
+ORD-13964,6 Oct 2026, Qa3@test.example ,Beauty,2,53.13,USD
+ORD-13965,2026-06-13,USER317@MAIL.EXAMPLE,Electronics,2,$436.32,USD
+ORD-13966,2026-03-13,user175@mail.example, books,4,$23.84,usd
+ORD-13969,2026-08-03,user379@mail.example,Electronics,1, 340.11 ,USD
+ORD-13970,4 May 2026,once1584@mail.example,Toys,3,$43.56,USD
+ORD-13971,23 Sep 2026,user365@mail.example, electronics,1, $1018.51 ,USD
+ORD-13974,28 Apr 2026,user254@mail.example,Books,4,43.34,USD
+ORD-13974,28 Apr 2026,user254@mail.example,Books,4,65.01,USD
+ORD-13975,2026-09-10,user120@mail.example,TOYS,4, €71.07 ,EUR
+ORD-13976,11/11/2026,user402@mail.example,Electronics,1,$231.32,usd
+ORD-13978,2026-08-06,ONCE1589@MAIL.EXAMPLE,Outdoor,2,312.47,USD
+ORD-13980,2026-04-26,user172@mail.example,home  ,2,154.04,USD
+ORD-13984,2026-11-07, User022@mail.example ,Books,2,8.43,USD
+ORD-13985,17 Jan 2026,user194@mail.example,BEAUTY,4,79.49,EUR
+ORD-13988,01/22/2026,user313@mail.example,Home,1, 327.27 ,usd
+ORD-13991,2026-11-10,user038@mail.example,Beauty,1, 31.38 ,EUR
+ORD-13994,1 May 2026,user260@mail.example,Electronics,4,153.44,USD
+ORD-13996,4 Nov 2026, User418@mail.example ,TOYS,1,54.95,usd
+ORD-14000,2026-11-21,USER185@MAIL.EXAMPLE,Books,2,45.85,USD
+ORD-14001,2026-12-01,user135@mail.example,Home,4,151.23,USD
+ORD-14002,19 Feb 2026,user268@mail.example,Electronics,2,€933.63,eur
+ORD-14005,2026-12-03,user008@mail.example,TOYS,4, 58.71 ,USD
+ORD-14007,3 Jan 2026,user139@mail.example, electronics,2, 467.81 ,USD
+ORD-14009,05/12/2026,user403@mail.example, beauty,2,16.55,EUR
+ORD-14010,2026-07-04,user144@mail.example,Books,3,5.07,USD
+ORD-14011,11/04/2026,user244@mail.example,Books,1,17.03,eur
+ORD-14012,16 Jan 2026,USER204@MAIL.EXAMPLE,Home,2, $90.74 ,USD
+ORD-14014,2026-04-10, User116@mail.example ,Books,1, €8.69 ,EUR
+ORD-14018,2026-04-28,user396@mail.example,Toys,1,29.06,USD
+ORD-14020,2026-06-10,qa9@test.example,Electronics,1, 199.35 ,USD
+ORD-14021,2026-09-04,user035@mail.example, books,4,€20.16,EUR
+ORD-14022,05/08/2026,USER019@MAIL.EXAMPLE, home,3, 147.81 ,USD
+ORD-14023,2026-01-17,once1611@mail.example,Beauty,4,43.19,USD
+ORD-14024,1 Mar 2026,user346@mail.example,Electronics,3,€288.39,EUR
+ORD-14026,11/23/2026,user051@mail.example, toys,4,104.58,USD
+ORD-14030,2026-09-08,user233@mail.example,BEAUTY,2,125.03,USD
+ORD-14033,2026-09-10,user205@mail.example,Toys,2,$40.13,USD
+ORD-14034,2026-11-09,user349@mail.example,Electronics,4,565.10,USD
+ORD-14038,10/16/2026, User336@mail.example ,Electronics,-1, 255.18 ,USD
+ORD-14042,2026-07-20,user038@mail.example,Electronics,1,$1015.10,USD
+ORD-14044,08/13/2026,user078@mail.example,Toys,3,64.63,eur
+ORD-14048,02/24/2026,user133@mail.example, outdoor,1,140.14,USD
+ORD-14052,14 Jul 2026,user268@mail.example,Beauty,1,N/A,EUR
+ORD-14056,08/23/2026,USER248@MAIL.EXAMPLE,Books,3,18.26,USD
+ORD-14057,2026-01-02,user273@mail.example,Home,1,97.83,USD
+ORD-14060,17 Jan 2026,user251@mail.example,Toys,3,$104.91,USD
+ORD-14064,2026-12-01,USER082@MAIL.EXAMPLE,Books,2,14.58,USD
+ORD-14066,2026-05-17,user076@mail.example,Books,4,€23.29,EUR
+ORD-14070,2026-05-23,user007@mail.example,Books,3,56.90,EUR
+ORD-14071,2026-11-20,user182@mail.example,Beauty,4,$21.87,USD
+ORD-14072,2026-11-10,QA8@TEST.EXAMPLE,Electronics,3,$651.84,USD
+ORD-14074,10/28/2026,user344@mail.example,Books,4,10.85,USD
+ORD-14075,2026-02-26,qa5@test.example,Home,2,272.13,USD
+ORD-14076,2026-03-05, User118@mail.example , toys,2,17.17,EUR
+ORD-14077,08/17/2026,USER030@MAIL.EXAMPLE, home,1,99.83,eur
+ORD-14079,05/27/2026,user043@mail.example,Electronics,0,541.17,USD
+ORD-14081,06/23/2026,user141@mail.example,beauty  ,1,96.00,USD
+ORD-14084,09/01/2026,user308@mail.example,HOME,-2,$262.94,USD
+ORD-14086,17 Jun 2026,user014@mail.example, electronics,3,$370.47,USD
+ORD-14087,07/10/2026,user017@mail.example,Books,3,$21.37,USD
+ORD-14089,02/14/2026,once1639@mail.example,Electronics,1,318.07,EUR
+ORD-14092,2026-11-19,USER367@MAIL.EXAMPLE,BOOKS,3,$24.76,USD
+ORD-14093,2026-10-11,USER290@MAIL.EXAMPLE,BEAUTY,1,76.50,EUR
+ORD-14097,09/12/2026,user399@mail.example, books,3, €21.83 ,EUR
+ORD-14100,10/03/2026,user145@mail.example,BOOKS,2,$56.09,USD
+ORD-14101,2026-07-17,user267@mail.example,Home,1,$103.86,USD
+ORD-14104,2026-05-09,user074@mail.example,Books,3,12.11,USD
+ORD-14107,07/07/2026,user012@mail.example, home,1,84.71,USD
+ORD-14109,16 Sep 2026,user314@mail.example,Electronics,3,$298.24,USD
+ORD-14110,05/20/2026,user234@mail.example,Home,4, $200.53 ,USD
+ORD-14112,8 Sep 2026,USER013@MAIL.EXAMPLE,Home,2,130.89,USD
+ORD-14113,2026-05-07,USER171@MAIL.EXAMPLE,Home,2, 239.49 ,EUR
+ORD-14117,25 Jul 2026,user416@mail.example,ELECTRONICS,4,612.68,usd
+ORD-14121,2026-11-08,ONCE1652@MAIL.EXAMPLE,Toys,4,€62.42,EUR
+ORD-14122,18 Aug 2026,user291@mail.example,Electronics,4,$547.43,USD
+ORD-14123,2026-08-11,user330@mail.example,Books,4,23.96,USD
+ORD-14124,2026-11-13,USER400@MAIL.EXAMPLE,Electronics,2,$200.91,USD
+ORD-14128,2026-07-09,user206@mail.example, outdoor,3,$145.25,USD
+ORD-14132,08/28/2026,user395@mail.example,BOOKS,1, 36.59 ,USD
+ORD-14134,09/05/2026,user050@mail.example,Books,1,17.45,USD
+ORD-14137,11/17/2026,user206@mail.example,Books,2,16.90,USD
+ORD-14139,2026-09-20,user312@mail.example,Toys,2,24.88,USD
+ORD-14141,2026-06-21,user408@mail.example,Books,4,$22.71,USD
+ORD-14144,2026-01-21,once1662@mail.example,Home,3,68.85,USD
+ORD-14148,2026-10-05,user224@mail.example, books,2,$29.81,USD
+ORD-14151,03/17/2026,once1664@mail.example,electronics  ,4,$75.93,USD
+ORD-14155,04/24/2026,qa8@test.example, books,1,18.89,USD
+ORD-14158,8 Nov 2026,user131@mail.example,BEAUTY,4,33.13,eur
+ORD-14162,03/25/2026,user280@mail.example,ELECTRONICS,4,$157.28,USD
+ORD-14166,09/28/2026,user260@mail.example,Electronics,3,685.74,USD
+ORD-14168,2026-07-13,user177@mail.example,Outdoor,1,203.87,USD
+ORD-14170,09/07/2026,user365@mail.example,Toys,2, $30.60 ,USD
+ORD-14174,2026-07-08,USER049@MAIL.EXAMPLE,Home,2, 392.78 ,USD
+ORD-14176,2026-08-04,once1672@mail.example, toys,1,$75.45,USD
+ORD-14180,2026-01-04,once1673@mail.example, books,2, 10.30 ,USD
+ORD-14182,07/13/2026,user046@mail.example,Home,1,93.87,USD
+ORD-14184,2026-11-14,user195@mail.example, books,2, $34.01 ,usd
+ORD-14186,06/11/2026,user362@mail.example,Books,2, 19.46 ,USD
+ORD-14188,24 Jan 2026,user108@mail.example,Books,4,49.25,USD
+ORD-14189,2026-01-25,user393@mail.example,Books,3, $17.60 ,USD
+ORD-14192,2026-03-23,user406@mail.example,Home,3,94.80,USD
+ORD-14193,07/27/2026,once1680@mail.example, home,4,$62.49,USD
+ORD-14197,2026-08-18,user297@mail.example,Beauty,1,N/A,USD
+ORD-14200,09/08/2026,user056@mail.example,Electronics,2,,USD
+ORD-14202,8 Jan 2026,user351@mail.example,Home,2,189.44,USD
+ORD-14203,2026-09-27, User373@mail.example ,Toys,2,€57.18,EUR
+ORD-14207,01/24/2026,user248@mail.example,ELECTRONICS,3, 339.72 ,USD
+ORD-14208,2026-09-07,USER158@MAIL.EXAMPLE,Toys,3,$58.08,USD
+ORD-14212,2026-05-18,user060@mail.example,Toys,1,€64.81,EUR
+ORD-14213,2026-01-23,user233@mail.example,Home,3,76.42,usd
+ORD-14217,2026-06-13,user363@mail.example,Electronics,1,$272.11,USD
+ORD-14220,5 Jun 2026,user025@mail.example,Home,1,$166.51,USD
+ORD-14223,02/17/2026,USER130@MAIL.EXAMPLE, home,3,89.44,USD
+ORD-14225,7 Apr 2026,user172@mail.example, books,2,25.49,EUR
+ORD-14228,2026-06-13,once1693@mail.example,Home,2,$76.82,USD
+ORD-14231,2026-11-19,USER233@MAIL.EXAMPLE,Books,4,€26.13,EUR
+ORD-14232,08/05/2026, User197@mail.example ,Books,3,20.47,USD
+ORD-14235,22 Jul 2026,USER297@MAIL.EXAMPLE,ELECTRONICS,1,185.84,EUR
+ORD-14238,2026-04-26,user416@mail.example,Outdoor,1,$47.86,USD
+ORD-14239,2026-02-22,once1698@mail.example, books,3,€39.56,EUR
+ORD-14243,2026-07-26,user350@mail.example, home,3,€91.74,EUR
+ORD-14245,2026-02-22,user232@mail.example, electronics,4,259.44,EUR
+ORD-14248,09/07/2026,user001@mail.example,Outdoor,1,80.82,usd
+ORD-14252,17 Mar 2026,user068@mail.example,Books,2,$49.74,USD
+ORD-14256,04/24/2026, User164@mail.example ,Toys,0, 42.77 ,USD
+ORD-14257,2026-06-19, User163@mail.example ,TOYS,1, 87.91 ,eur
+ORD-14261,2026-08-18,user279@mail.example,Electronics,4,410.16,USD
+ORD-14265,01/08/2026,once1706@mail.example,Books,3,7.24,USD
+ORD-14269,09/20/2026,qa4@test.example,beauty  ,2,$36.73,USD
+ORD-14270,20 Jan 2026,user163@mail.example,Home,0,188.79,USD
+ORD-14274,11/04/2026,user381@mail.example,OUTDOOR,4, €238.91 ,EUR
+ORD-14275,11/23/2026,user147@mail.example,toys  ,3,96.28,USD
+ORD-14276,2026-03-10,user279@mail.example,BOOKS,3,29.33,usd
+ORD-14280,06/02/2026,user327@mail.example,Outdoor,2,$272.72,USD
+ORD-14283,2026-10-18,user407@mail.example,electronics  ,2,596.36,USD
+ORD-14285,2026-10-03,once1714@mail.example,Books,1, 22.94 ,USD
+ORD-14289,11 Nov 2026,user393@mail.example,BOOKS,1, 20.81 ,usd
+ORD-14290,2026-11-18,QA9@TEST.EXAMPLE, electronics,2,$274.32,USD
+ORD-14294,2026-11-05,USER152@MAIL.EXAMPLE, beauty,4, 102.31 ,USD
+ORD-14298,2026-04-08,USER167@MAIL.EXAMPLE,Electronics,1,$863.74,USD
+ORD-14302,2026-03-25,once1719@mail.example,Books,3,37.63,EUR
+ORD-14306,22 Oct 2026, User021@mail.example ,Electronics,3, $477.90 ,USD
+ORD-14309,2026-01-12,once1721@mail.example,Beauty,3,81.00,USD
+ORD-14313,04/19/2026,USER189@MAIL.EXAMPLE,BOOKS,3, 25.51 ,USD
+ORD-14317,2026-05-09,user012@mail.example,books  ,3,46.85,USD
+ORD-14319,11/22/2026, User187@mail.example ,Home,1,106.43,EUR
+ORD-14321,04/28/2026,QA1@TEST.example,Books,1,37.98,EUR
+ORD-14322,06/08/2026,user125@mail.example,TOYS,3, 79.33 ,USD
+ORD-14324,13 May 2026,USER126@MAIL.EXAMPLE,BEAUTY,1, 26.01 ,usd
+ORD-14327,03/15/2026,user098@mail.example,Toys,2,65.08,USD
+ORD-14329,2026-01-20,user122@mail.example,Beauty,2,$97.65,USD
+ORD-14332,3 Jan 2026,user194@mail.example,Books,2,$33.70,USD
+ORD-14335,23 Nov 2026,user235@mail.example,BEAUTY,4,€55.06,EUR
+ORD-14338,06/13/2026,user195@mail.example,Toys,2, 47.72 ,EUR
+ORD-14340,2026-09-20,user177@mail.example,Toys,1,$48.89,USD
+ORD-14343,09/13/2026,user261@mail.example,Beauty,2,$26.78,USD
+ORD-14347,2026-03-26,user204@mail.example,Electronics,4,401.61,USD
+ORD-14350,05/28/2026,user222@mail.example,BOOKS,3,$35.30,USD
+ORD-14352,21 Oct 2026,once1737@mail.example,BEAUTY,4,59.21,EUR
+ORD-14355,19 Sep 2026,user365@mail.example,Beauty,3, 56.39 ,EUR
+ORD-14358,01/18/2026,user345@mail.example,Outdoor,2,$258.73,USD
+ORD-14360,3 Nov 2026,user405@mail.example,BOOKS,2,25.24,USD
+ORD-14364,2026-09-01,user171@mail.example,Outdoor,1,132.77,usd
+ORD-14366,02/08/2026,user200@mail.example,Outdoor,1,$261.76,USD
+ORD-14367,02/10/2026,once1743@mail.example,Beauty,2,€109.43,eur
+ORD-14368,12/03/2026,USER235@MAIL.EXAMPLE,Toys,1,62.35,USD
+ORD-14371,05/07/2026,user113@mail.example,ELECTRONICS,4, 480.97 ,EUR
+ORD-14374,2026-09-27, User048@mail.example , books,1,43.57,EUR
+ORD-14375,02/17/2026,user210@mail.example,Electronics,2,137.79,USD
+ORD-14377,2026-09-03,user049@mail.example,Books,4,16.69,EUR
+ORD-14379,08/11/2026,user065@mail.example,Books,2,50.87,USD
+ORD-14382,2026-10-07,once1750@mail.example,Books,1,26.53,USD
+ORD-14384,2026-02-19,once1751@mail.example,BEAUTY,2,54.04,USD
+ORD-14387,04/24/2026,user169@mail.example,Home,1,130.31,usd
+ORD-14391,3 Sep 2026,user190@mail.example,Electronics,3,299.10,USD
+ORD-14392,09/07/2026,user201@mail.example,Home,4, 68.17 ,EUR
+ORD-14395,2026-05-06,user130@mail.example,Home,4,65.60,USD
+ORD-14396,18 Feb 2026, User026@mail.example ,Toys,4,28.02,USD
+ORD-14398,8 Nov 2026,user150@mail.example,Electronics,-1, 219.66 ,usd
+ORD-14399,2026-11-02,user102@mail.example,Books,3, €15.81 ,EUR
+ORD-14401,05/12/2026,once1759@mail.example,Home,4,326.64,usd
+ORD-14404,2026-07-10,user055@mail.example,Toys,4,,USD
+ORD-14406,2026-05-14,once1761@mail.example,HOME,1,108.29,USD
+ORD-14410,2026-04-17,user415@mail.example, books,1, $48.18 ,USD
+ORD-14414,11/15/2026,user265@mail.example,Electronics,3,249.83,usd
+ORD-14415,11/22/2026,user284@mail.example,Electronics,3,€491.44,EUR
+ORD-14416,2026-04-20,user297@mail.example, books,3,$10.94,USD
+ORD-14420,6 Oct 2026, User200@mail.example ,ELECTRONICS,4,$393.09,USD
+ORD-14423,2026-12-01,user156@mail.example,HOME,2,€142.76,EUR
+ORD-14427,2026-01-18,user062@mail.example,Electronics,3,$289.38,USD
+ORD-14429,22 Nov 2026,user407@mail.example,OUTDOOR,2,106.80,USD
+ORD-14430,4 Apr 2026,user170@mail.example,toys  ,3,€42.49,EUR
+ORD-14431,2026-09-20,user333@mail.example,Outdoor,2,86.20,USD
+ORD-14432,2026-02-18,user072@mail.example,Toys,3,66.17,USD
+ORD-14434,08/09/2026,once1773@mail.example,Books,3,N/A,eur
+ORD-14438,2026-11-08,user099@mail.example,ELECTRONICS,1,$273.22,usd
+ORD-14440,01/21/2026,user374@mail.example,Electronics,1,774.72,USD
+ORD-14441,18 Mar 2026,user276@mail.example,Books,2,7.74,usd
+ORD-14443,2 Sep 2026,once1777@mail.example,Home,3, $313.96 ,USD
+ORD-14445,2026-01-11,user033@mail.example,ELECTRONICS,1,,USD
+ORD-14447,2026-01-11,user336@mail.example,BOOKS,2,15.63,usd
+ORD-14448,2026-04-24,user259@mail.example,Electronics,3,342.90,USD
+ORD-14450,09/24/2026,once1781@mail.example, toys,3,26.29,USD
+ORD-14452,2026-01-09,user203@mail.example,Books,4,19.81,USD
+ORD-14455,2026-10-23,once1783@mail.example,BOOKS,4,8.22,USD
+ORD-14456,2026-08-10,user294@mail.example,Beauty,4,70.98,USD
+ORD-14460,05/03/2026,user308@mail.example,Home,4,€51.23,eur
+ORD-14463,2026-01-02,user403@mail.example, books,2,$10.56,USD
+ORD-14467,2026-09-03,user072@mail.example,Books,1, 18.08 ,USD
+ORD-14470,02/04/2026,once1788@mail.example,Books,2,21.32,USD
+ORD-14472,2026-07-09,user317@mail.example,TOYS,1,N/A,USD
+ORD-14473,27 Jun 2026,user209@mail.example,home  ,1,$122.61,USD
+ORD-14475,2026-11-23,user153@mail.example,electronics  ,4, €195.97 ,eur
+ORD-14478,2026-05-11,user381@mail.example,ELECTRONICS,4,€443.04,EUR
+ORD-14481,28 Jul 2026,once1793@mail.example,Electronics,3,616.20,USD
+ORD-14485,8 Sep 2026,user243@mail.example,ELECTRONICS,1, 383.02 ,EUR
+ORD-14489,2026-11-21,once1795@mail.example, electronics,4,148.24,USD
+ORD-14492,2026-01-20,USER186@MAIL.EXAMPLE,Toys,4,$66.98,USD
+ORD-14493,2026-06-18,user336@mail.example, books,1,$29.65,USD
+ORD-14497,2026-05-11,user100@mail.example, outdoor,1,$137.11,USD
+ORD-14500,12/03/2026,USER256@MAIL.EXAMPLE,Home,2,221.31,EUR
+ORD-14504,10/17/2026,user326@mail.example,Books,2,€17.89,eur
+ORD-14508,2026-03-13,user056@mail.example,Electronics,1,432.65,USD
+ORD-14509,18 Feb 2026,once1802@mail.example,Beauty,1,95.68,USD
+ORD-14512,2026-09-19,once1803@mail.example,Electronics,4,$328.60,USD
+ORD-14516,2026-03-19,user271@mail.example,Beauty,4,$99.80,USD
+ORD-14519,2026-03-18,user115@mail.example,BEAUTY,2,€27.00,EUR
+ORD-14521,11/15/2026,user387@mail.example,Home,3,$77.89,USD
+ORD-14525,05/21/2026,user311@mail.example,Toys,4,82.79,USD
+ORD-14529,02/09/2026,user083@mail.example,electronics  ,4,287.27,USD
+ORD-14532,28 May 2026, User152@mail.example ,Toys,2,24.85,usd
+ORD-14536,1 Sep 2026,user097@mail.example, home,1,79.81,usd
+ORD-14540,09/19/2026,user054@mail.example,electronics  ,1," 1,457.83 ",USD
+ORD-14544,2026-01-09,user084@mail.example,BOOKS,2,40.20,usd
+ORD-14546,2026-10-02,once1813@mail.example, books,1,56.84,USD
+ORD-14548,2026-07-24,user406@mail.example,Outdoor,3,428.81,USD
+ORD-14549,23 Nov 2026,user183@mail.example, beauty,4,€116.44,eur
+ORD-14551,2026-07-20,user022@mail.example,Outdoor,3,115.22,USD
+ORD-14552,10/26/2026,user140@mail.example,Beauty,4,$23.88,USD
+ORD-14554,2026-03-09,user103@mail.example, electronics,2,€534.37,EUR
+ORD-14558,2026-11-15,user168@mail.example,Books,4,€24.67,EUR
+ORD-14561,2026-11-10,user077@mail.example,electronics  ,1,114.98,USD
+ORD-14564,2026-11-19,user040@mail.example,Books,2,,USD
+ORD-14566,2026-11-04,user294@mail.example,Home,4, 163.67 ,USD
+ORD-14567,02/15/2026,once1823@mail.example,Beauty,2,20.33,usd
+ORD-14570,19 Sep 2026, User074@mail.example ,Home,4,258.25,USD
+ORD-14571,12/04/2026,user354@mail.example,Books,1, 30.00 ,usd
+ORD-14574,2026-10-12,user014@mail.example,Electronics,4,170.84,USD
+ORD-14578,14 Mar 2026,user149@mail.example,electronics  ,3,$499.10,USD
+ORD-14582,2026-09-06,user101@mail.example,ELECTRONICS,2, 855.74 ,USD
+ORD-14583,2026-09-23,user069@mail.example,Electronics,1,€214.21,EUR
+ORD-14585,2026-10-11, User141@mail.example ,Books,4, 39.42 ,USD
+ORD-14588,2026-01-17,user039@mail.example, books,3, 17.00 ,EUR
+ORD-14589,11 Jun 2026,user174@mail.example, home,3,$189.33,usd
+ORD-14591,2026-05-25,user269@mail.example,BEAUTY,1, 36.51 ,USD
+ORD-14595,02/27/2026,once1834@mail.example,Electronics,2, 392.08 ,USD
+ORD-14597,7 Jul 2026,once1835@mail.example,Home,2,$318.05,USD
+ORD-14598,2026-02-05, User091@mail.example , electronics,2,€807.91,EUR
+ORD-14600,4 Sep 2026,user354@mail.example,beauty  ,3, $91.09 ,USD
+ORD-14602,06/28/2026,user247@mail.example, books,0, 28.44 ,eur
+ORD-14606,08/26/2026,user277@mail.example,Outdoor,4,$417.86,USD
+ORD-14610,09/26/2026,USER304@MAIL.EXAMPLE,Books,3,$52.33,USD
+ORD-14611,2026-03-02,user398@mail.example,Books,4,€56.73,EUR
+ORD-14614,01/26/2026,user152@mail.example,Electronics,3,$823.51,USD
+ORD-14617,2026-03-11, User112@mail.example ,Home,1,122.34,eur
+ORD-14621,2026-09-05,user265@mail.example, outdoor,1,$293.42,USD
+ORD-14625,2026-08-10,user043@mail.example,ELECTRONICS,1, 297.70 ,usd
+ORD-14626,19 Mar 2026,user284@mail.example,Outdoor,3,$125.19,USD
+ORD-14629,12 Nov 2026,once1847@mail.example, electronics,1,416.30,USD
+ORD-14632,16 Mar 2026,user055@mail.example,Books,1,25.42,USD
+ORD-14632,16 Mar 2026,user055@mail.example,Books,1,38.13,USD
+ORD-14636,04/08/2026,USER112@MAIL.EXAMPLE,Beauty,1,$115.53,USD
+ORD-14636,04/08/2026,USER112@MAIL.EXAMPLE,Beauty,1, 173.30 ,USD
+ORD-14639,2026-09-12,user271@mail.example,Toys,1,€43.25,EUR
+ORD-14642,13 Feb 2026,once1851@mail.example,Toys,3,$85.20,USD
+ORD-14645,15 May 2026,USER322@MAIL.EXAMPLE,Beauty,4,28.92,USD
+ORD-14645,15 May 2026,USER322@MAIL.EXAMPLE,Beauty,4,43.38,USD
+ORD-14646,2026-07-28,user395@mail.example,Electronics,3,311.03,USD
+ORD-14647,04/15/2026,user315@mail.example,Books,2,21.48,USD
+ORD-14650,2026-04-06,QA1@TEST.example,beauty  ,3,€64.85,EUR
+ORD-14653,03/24/2026,user161@mail.example,home  ,4,$473.15,USD
+ORD-14654,14 Jan 2026,user345@mail.example,TOYS,1, $16.63 ,usd
+ORD-14657,26 Jul 2026,user412@mail.example,BEAUTY,1,$57.38,USD
+ORD-14658,02/06/2026,once1859@mail.example,BEAUTY,2, 27.30 ,USD
+ORD-14661,2026-06-13,once1860@mail.example,Books,3,17.42,USD
+ORD-14662,2026-04-28,user270@mail.example,BOOKS,2,,USD
+ORD-14666,5 Feb 2026,user254@mail.example,Books,3,35.92,EUR
+ORD-14668,2026-10-01,user419@mail.example,Toys,1,€64.77,EUR
+ORD-14669,2026-11-13,user112@mail.example,HOME,2, 48.28 ,USD
+ORD-14672,03/18/2026,user012@mail.example,home  ,3,$274.59,USD
+ORD-14674,2026-08-13,user208@mail.example,Electronics,4,471.91,USD
+ORD-14676,2026-02-13,user408@mail.example,Books,4, $51.79 ,USD
+ORD-14679,9 May 2026,USER295@MAIL.EXAMPLE,Books,3, €67.54 ,EUR
+ORD-14680,03/25/2026,user175@mail.example,toys  ,2, 71.66 ,USD
+ORD-14681,2026-08-20,user162@mail.example,TOYS,3,37.68,USD
+ORD-14684,6 May 2026, User010@mail.example ,Books,1, 20.88 ,USD
+ORD-14685,2026-01-12,user091@mail.example,OUTDOOR,3,222.83,USD
+ORD-14688,02/09/2026,user377@mail.example,Electronics,4, $169.23 ,USD
+ORD-14689,10/18/2026,user004@mail.example,Home,4,$185.60,USD
+ORD-14692,09/17/2026, User106@mail.example ,Home,1,140.72,USD
+ORD-14692,09/17/2026, User106@mail.example ,Home,1,211.08,USD
+ORD-14693,2026-01-20,user148@mail.example,beauty  ,3,102.74,usd
+ORD-14695,10/02/2026,QA5@TEST.example,BEAUTY,3,33.96,usd
+ORD-14697,2026-05-20,user409@mail.example,Outdoor,3,129.20,EUR
+ORD-14701,2026-09-06,USER053@MAIL.EXAMPLE,Beauty,-1,$38.57,USD
+ORD-14702,3 Nov 2026,user297@mail.example,Electronics,3,1134.79,USD
+ORD-14705,01/08/2026, Once1881@mail.example ,toys  ,4, 65.45 ,USD
+ORD-14709,03/16/2026,USER294@MAIL.EXAMPLE,Books,2,24.30,USD
+ORD-14712,4 Jun 2026,user126@mail.example,electronics  ,4, 534.47 ,USD
+ORD-14714,2026-06-21,user215@mail.example,Electronics,4,567.51,EUR
+ORD-14716,2026-05-15,user000@mail.example,Electronics,-2,263.71,usd
+ORD-14717,11/07/2026,user270@mail.example, beauty,1,51.93,USD
+ORD-14720,10/14/2026,user248@mail.example,books  ,3, 16.25 ,USD
+ORD-14723,2026-11-24,user189@mail.example,Books,2,$64.92,USD
+ORD-14726,2026-05-04,user410@mail.example,BOOKS,3,25.56,USD
+ORD-14728,08/25/2026,once1890@mail.example,Home,4,123.91,eur
+ORD-14730,2026-08-13,user209@mail.example, beauty,4,49.22,EUR
+ORD-14731,03/11/2026, User216@mail.example ,Electronics,3,318.76,USD
+ORD-14735,3 Apr 2026, User243@mail.example ,Beauty,4,€108.23,EUR
+ORD-14738,9 Sep 2026,once1894@mail.example,Electronics,3,185.05,USD
+ORD-14739,2026-01-02,user171@mail.example,Toys,2,53.91,EUR
+ORD-14743,2026-11-13,user377@mail.example, beauty,1,26.65,USD
+ORD-14747,11/08/2026,user172@mail.example,Toys,4,30.48,USD
+ORD-14748,2026-04-06,user360@mail.example,BOOKS,3,47.04,EUR
+ORD-14752,2026-05-01,once1899@mail.example, home,2, 242.06 ,USD
+ORD-14753,2026-01-28,user319@mail.example,Outdoor,3,$107.80,usd
+ORD-14754,01/16/2026,user126@mail.example,Books,2,23.94,EUR
+ORD-14755,2026-09-14, Once1902@mail.example ,Electronics,1,142.88,USD
+ORD-14759,2026-11-24,user056@mail.example,Beauty,2,49.97,usd
+ORD-14759,2026-11-24,user056@mail.example,Beauty,2,74.95,usd
+ORD-14762,1 Aug 2026,user023@mail.example,HOME,1,€177.50,EUR
+ORD-14762,1 Aug 2026,user023@mail.example,HOME,1,266.25,EUR
+ORD-14765,2026-01-26,user006@mail.example,Beauty,1,30.45,USD
+ORD-14766,10/05/2026,user299@mail.example,ELECTRONICS,2, 333.56 ,USD
+ORD-14769,25 Jul 2026,user011@mail.example,Books,4,$27.83,USD
+ORD-14771,2026-04-09,user105@mail.example,Books,4,30.99,USD
+ORD-14772,2026-03-01,user288@mail.example,Home,3,206.81,EUR
+ORD-14774,11/06/2026,user030@mail.example,Electronics,1, 337.33 ,USD
+ORD-14775,03/26/2026,USER109@MAIL.EXAMPLE, books,4,$81.51,USD
+ORD-14775,03/26/2026,USER109@MAIL.EXAMPLE, books,4,122.27,USD
+ORD-14776,2026-12-01,user158@mail.example,ELECTRONICS,1,222.01,USD
+ORD-14777,01/04/2026,user106@mail.example,Electronics,2,,eur
+ORD-14778,2026-05-24,USER353@MAIL.EXAMPLE,Outdoor,2,N/A,USD
+ORD-14779,15 Jan 2026,user033@mail.example,Books,3,$20.63,usd
+ORD-14783,2026-03-28,user225@mail.example, books,-1, €41.43 ,EUR
+ORD-14785,2026-11-12, User102@mail.example ,Home,1,139.81,EUR
+ORD-14786,12 Sep 2026,user237@mail.example,HOME,2, $110.13 ,USD
+ORD-14788,11/23/2026,user035@mail.example,Electronics,2,303.59,USD
+ORD-14790,2026-03-19,user058@mail.example,books  ,3, 25.98 ,USD
+ORD-14791,04/22/2026,user105@mail.example,Books,1,14.99,USD
+ORD-14794,10/22/2026,user026@mail.example,Electronics,4,€457.89,EUR
+ORD-14795,2026-05-23,once1923@mail.example,Books,1, 50.57 ,EUR
+ORD-14797,06/06/2026,user076@mail.example,Home,1,295.46,usd
+ORD-14800,01/28/2026,user043@mail.example,beauty  ,4, $38.20 ,USD
+ORD-14804,20 Nov 2026,user163@mail.example,Books,1, 18.95 ,usd
+ORD-14805,2026-11-14,once1927@mail.example, toys,4,$58.34,USD
+ORD-14809,2026-02-28, Once1928@mail.example ,Books,3,41.93,EUR
+ORD-14813,2026-02-16,user019@mail.example,OUTDOOR,4,$352.37,USD
+ORD-14817,2026-04-22, User211@mail.example ,Books,3, $29.23 ,USD
+ORD-14819,09/28/2026,user333@mail.example,Outdoor,2,70.13,USD
+ORD-14821,2026-02-09,user032@mail.example, books,1,19.49,EUR
+ORD-14824,11/08/2026,USER079@MAIL.EXAMPLE, books,4,$45.45,USD
+ORD-14824,11/08/2026,USER079@MAIL.EXAMPLE, books,4,68.18,USD
+ORD-14827,2026-03-13,user111@mail.example,Beauty,1,25.46,USD
+ORD-14830,03/10/2026,user122@mail.example,Home,3,164.96,USD
+ORD-14834,03/15/2026,user360@mail.example,home  ,2,146.75,USD
+ORD-14838,3 Dec 2026,user026@mail.example, toys,1,€115.92,EUR
+ORD-14839,2026-11-07,user169@mail.example,Toys,2, 64.42 ,USD
+ORD-14842,18 Sep 2026, User319@mail.example ,Books,2,22.90,EUR
+ORD-14844,2026-11-18, User275@mail.example ,Toys,4,25.70,USD
+ORD-14848,01/11/2026, User217@mail.example ,Home,1,$169.04,USD
+ORD-14850,2026-09-20,user102@mail.example,Books,4, €37.97 ,EUR
+ORD-14853,4 Aug 2026,user119@mail.example,Books,1, 18.58 ,USD
+ORD-14855,2026-06-14,once1944@mail.example,Toys,1,$55.07,USD
+ORD-14859,2026-05-26,user265@mail.example,HOME,3,€59.36,EUR
+ORD-14860,11/17/2026,user153@mail.example, electronics,4,$370.85,USD
+ORD-14864,2026-07-18, User081@mail.example ,Electronics,3,€403.87,EUR
+ORD-14866,02/07/2026,once1948@mail.example,Books,4,19.76,USD
+ORD-14869,7 May 2026,once1949@mail.example, outdoor,4,249.28,EUR
+ORD-14873,09/02/2026, User247@mail.example ,Beauty,2,50.34,EUR
+ORD-14876,06/05/2026,user094@mail.example,Books,4, 12.14 ,usd
+ORD-14880,01/10/2026,user173@mail.example,Home,2, 266.56 ,USD
+ORD-14883,2026-03-07,QA2@TEST.example, outdoor,4,91.40,USD
+ORD-14884,2026-01-13,user353@mail.example,Books,2,38.54,USD
+ORD-14886,11/01/2026, Once1955@mail.example ,Home,1,111.56,usd
+ORD-14888,2026-10-28,once1956@mail.example,Books,0,$23.28,USD
+ORD-14891,2026-11-04,user290@mail.example,Outdoor,4,244.16,USD
+ORD-14893,25 Oct 2026,USER303@MAIL.EXAMPLE,Home,4,$137.07,USD
+ORD-14897,2 Oct 2026,user385@mail.example,Beauty,3,$88.54,USD
+ORD-14898,04/13/2026,USER189@MAIL.EXAMPLE,Home,2,54.19,USD
+ORD-14899,2026-05-15, User012@mail.example , books,4,€28.46,EUR
+ORD-14902,04/25/2026,once1962@mail.example,Books,2,$9.26,USD
+ORD-14906,2026-08-11,USER360@MAIL.EXAMPLE,Electronics,3,925.27,USD
+ORD-14909,2026-11-10,USER340@MAIL.EXAMPLE,Home,1,389.70,EUR
+ORD-14910,2026-11-11,USER338@MAIL.EXAMPLE,Toys,4, 25.20 ,USD
+ORD-14911,2026-05-17,user269@mail.example, books,2,15.57,USD
+ORD-14914,26 Jul 2026,user355@mail.example,Books,3,40.61,eur
+ORD-14918,2026-11-01,qa7@test.example,ELECTRONICS,1,592.24,USD
+ORD-14920,2026-02-15,once1969@mail.example,BEAUTY,2,54.03,USD
+ORD-14922,02/19/2026, User287@mail.example ,Home,2,$57.38,USD
+ORD-14924,2026-03-19,USER206@MAIL.EXAMPLE,Home,1, €93.05 ,EUR
+ORD-14927,2026-10-21,user002@mail.example,Home,1,219.49,USD
+ORD-14931,2026-10-16,user228@mail.example,Toys,3, 81.77 ,eur
+ORD-14933,04/20/2026,user020@mail.example, electronics,3,460.84,USD
+ORD-14935,08/02/2026,once1975@mail.example,Home,3,$232.15,USD
+ORD-14937,3 Jan 2026,user408@mail.example,Electronics,3, 376.34 ,USD
+ORD-14938,11/10/2026,user300@mail.example,ELECTRONICS,4,285.05,EUR
+ORD-14940,2026-09-20,user083@mail.example,Books,3,$16.07,USD
+ORD-14944,02/08/2026,USER119@MAIL.EXAMPLE,books  ,4,38.56,USD
+ORD-14947,2026-03-21,QA8@TEST.EXAMPLE,Electronics,3,994.74,EUR
+ORD-14949,07/13/2026, User199@mail.example ,electronics  ,1, $134.22 ,USD
+ORD-14952,02/28/2026,user367@mail.example,Home,2, $202.14 ,USD
+ORD-14955,05/25/2026,user338@mail.example,Home,2, $227.36 ,USD
+ORD-14956,05/23/2026,once1984@mail.example,BOOKS,4,27.60,usd
+ORD-14958,2026-10-17,ONCE1985@MAIL.EXAMPLE,Books,4,$19.16,USD
+ORD-14959,2026-07-17, User390@mail.example , home,2,181.98,EUR
+ORD-14963,12 Nov 2026,user078@mail.example,Home,2,142.76,USD
+ORD-14965,2026-11-14,user373@mail.example,Outdoor,3,123.08,USD
+ORD-14968,2026-02-04,user279@mail.example,Books,3,€47.73,EUR
+ORD-14970,04/03/2026,USER223@MAIL.EXAMPLE,ELECTRONICS,3, 323.02 ,USD
+ORD-14971,13 Apr 2026,user400@mail.example, beauty,1,77.18,USD
+ORD-14973,11/12/2026, User125@mail.example ,Toys,2,84.63,usd
+ORD-14975,2026-06-24,ONCE1993@MAIL.EXAMPLE,Outdoor,1,355.46,USD
+ORD-14976,2026-08-28,USER130@MAIL.EXAMPLE,Books,1,12.87,USD
+ORD-14978,02/17/2026, User257@mail.example , beauty,2,$73.33,USD
+ORD-14980,2026-05-10,user104@mail.example,Electronics,3, $404.55 ,USD
+ORD-14982,2026-01-01,user348@mail.example, books,1, €20.10 ,eur
+ORD-14986,02/14/2026,user256@mail.example,books  ,4,24.49,eur
+ORD-14990,2026-01-20, User012@mail.example , home,1,411.51,USD
+ORD-14991,2026-11-18,user046@mail.example, electronics,1,364.83,EUR
+ORD-14995,2026-05-26,user401@mail.example,Home,3,60.42,usd
+ORD-14999,2026-12-03,user148@mail.example,Toys,4, 24.73 ,USD
+ORD-15002,03/04/2026,user031@mail.example,Beauty,4,$63.38,USD
+ORD-15006,2026-07-18,once2004@mail.example,electronics  ,4, 926.38 ,usd
+ORD-15010,2026-09-02, User197@mail.example , beauty,3,37.93,USD
+ORD-15011,2026-11-01, User277@mail.example ,BEAUTY,2,€83.01,EUR
+ORD-15015,2026-01-23,USER090@MAIL.EXAMPLE,Electronics,1,$149.45,USD
+ORD-15017,07/08/2026,USER104@MAIL.EXAMPLE,books  ,4,$30.90,USD
+ORD-15020,13 Apr 2026,user321@mail.example, home,-2, 217.64 ,USD
+ORD-15023,03/11/2026,user065@mail.example,Toys,3,46.66,EUR
+ORD-15023,03/11/2026,user065@mail.example,Toys,3,€69.99,EUR
+ORD-15027,2026-04-10,user358@mail.example, books,1,32.54,usd
+ORD-15030,9 Sep 2026,once2012@mail.example,Beauty,1,75.35,eur
+ORD-15030,9 Sep 2026,once2012@mail.example,Beauty,1, €113.02 ,eur
+ORD-15033,08/04/2026,once2013@mail.example,home  ,4,,USD
+ORD-15036,2026-08-05,user377@mail.example,OUTDOOR,2, $562.96 ,USD
+ORD-15040,2026-10-05,once2015@mail.example,Home,3,$294.32,USD
+ORD-15044,11/16/2026,once2016@mail.example,TOYS,3, 69.98 ,USD
+ORD-15046,7 Sep 2026,user157@mail.example,Books,2,$54.41,usd
+ORD-15048,11/18/2026,user121@mail.example, toys,1,$24.95,USD
+ORD-15049,24 Jun 2026,user287@mail.example,Home,3, €150.62 ,EUR
+ORD-15051,2026-09-28, User329@mail.example ,ELECTRONICS,2, 574.35 ,USD
+ORD-15055,2026-08-14,user240@mail.example,Electronics,4,N/A,EUR
+ORD-15057,06/01/2026,user112@mail.example, electronics,3,$136.52,USD
+ORD-15061,2026-03-18,user007@mail.example,BOOKS,4,$22.79,USD
+ORD-15062,02/05/2026,user007@mail.example, books,4, 18.15 ,USD
+ORD-15063,5 Jul 2026,USER154@MAIL.EXAMPLE,Home,3,173.27,USD
+ORD-15066,2026-08-10,user056@mail.example, books,1,46.88,USD
+ORD-15067,2026-04-02,user407@mail.example,BOOKS,1,24.62,EUR
+ORD-15068,7 Aug 2026,user074@mail.example,Books,3,47.26,USD
+ORD-15069,10/21/2026,USER341@MAIL.EXAMPLE, books,2,5.29,USD
+ORD-15069,10/21/2026,USER341@MAIL.EXAMPLE, books,2,$7.94,USD
+ORD-15073,2026-05-06,user196@mail.example,Outdoor,4,177.41,usd
+ORD-15073,2026-05-06,user196@mail.example,Outdoor,4, 266.12 ,usd
+ORD-15075,2026-04-05,QA6@TEST.EXAMPLE,Books,2,13.45,USD
+ORD-15077,2026-02-22,once2032@mail.example,Home,4,109.87,USD
+ORD-15080,2026-07-04,ONCE2033@MAIL.EXAMPLE,Beauty,1,$91.67,USD
+ORD-15083,20 Sep 2026,user229@mail.example,OUTDOOR,4,117.48,USD
+ORD-15085,2026-07-05,USER251@MAIL.EXAMPLE,Electronics,2,942.60,USD
+ORD-15088,11/15/2026,user067@mail.example,Beauty,1,38.42,USD
+ORD-15090,05/12/2026,user254@mail.example,BEAUTY,4,74.82,USD
+ORD-15094,1 Sep 2026,user406@mail.example,ELECTRONICS,3,,USD
+ORD-15095,2026-01-22,user130@mail.example, home,4,216.46,EUR
+ORD-15099,2026-12-04,user145@mail.example,Home,2,$43.83,USD
+ORD-15100,2026-04-13,user050@mail.example,toys  ,3,19.31,USD
+ORD-15104,2026-07-17,user408@mail.example,Home,4,76.57,eur
+ORD-15105,2026-10-06,user053@mail.example,Books,4,43.48,usd
+ORD-15109,13 Feb 2026,ONCE2044@MAIL.EXAMPLE,Books,4, 18.47 ,USD
+ORD-15112,15 Feb 2026,USER067@MAIL.EXAMPLE,Electronics,4,160.17,usd
+ORD-15114,8 Aug 2026,USER247@MAIL.EXAMPLE,Home,2,581.19,USD
+ORD-15114,8 Aug 2026,USER247@MAIL.EXAMPLE,Home,2,871.79,USD
+ORD-15116,12 Apr 2026,user290@mail.example, toys,1,€29.03,EUR
+ORD-15120,2026-11-14,QA7@TEST.example,Home,2,$252.77,USD
+ORD-15123,2026-10-14,user182@mail.example,Beauty,3,$130.03,USD
+ORD-15127,13 Jan 2026,user403@mail.example,Outdoor,3,205.24,USD
+ORD-15130,08/25/2026,user364@mail.example,Home,4, 118.81 ,USD
+ORD-15134,11/01/2026,user249@mail.example,Home,4,$119.27,USD
+ORD-15138,20 Sep 2026,QA8@TEST.example, home,3,$97.82,USD
+ORD-15141,05/28/2026,user040@mail.example,electronics  ,3,,USD
+ORD-15142,2 Apr 2026,user402@mail.example,books  ,2,$77.39,USD
+ORD-15146,2026-03-27, User304@mail.example ,home  ,1,133.45,USD
+ORD-15149,2026-09-20,user249@mail.example,TOYS,1, $73.67 ,USD
+ORD-15152,2026-01-16,user137@mail.example,Books,4, 62.33 ,USD
+ORD-15154,2026-03-22,user164@mail.example,Books,3,61.48,usd
+ORD-15157,2026-09-01,user010@mail.example,Beauty,3,€75.41,EUR
+ORD-15160,2026-10-28,USER229@MAIL.EXAMPLE,HOME,2,144.03,USD
+ORD-15163,2026-08-04, User267@mail.example ,Beauty,4,87.24,EUR
+ORD-15166,2026-08-27,user271@mail.example, outdoor,4,301.73,USD
+ORD-15167,2026-09-11,user363@mail.example,Books,1,€33.55,EUR
+ORD-15171,2026-11-26,user265@mail.example,Beauty,2, 39.62 ,EUR
+ORD-15173,2026-04-16,USER018@MAIL.EXAMPLE, outdoor,2,167.21,EUR
+ORD-15175,2026-08-17,user386@mail.example,beauty  ,2,46.59,USD
+ORD-15175,2026-08-17,user386@mail.example,beauty  ,2,$69.89,USD
+ORD-15177,2026-10-19,once2068@mail.example,Electronics,4,505.32,USD
+ORD-15181,2026-11-28,user259@mail.example,Books,4,29.86,USD
+ORD-15182,2026-01-16, Qa1@test.example ,Electronics,2, $331.18 ,USD
+ORD-15186,02/12/2026,user038@mail.example,Toys,1,$21.07,USD
+ORD-15190,2026-11-15,once2072@mail.example,Home,3,73.53,USD
+ORD-15194,2026-08-27,user108@mail.example,Books,2,48.51,USD
+ORD-15195,2026-04-10,user132@mail.example,BOOKS,-2, 13.16 ,USD
+ORD-15196,2026-11-08,user305@mail.example,electronics  ,2,425.02,EUR
+ORD-15199,2026-09-25,user345@mail.example,Books,4,$36.08,USD
+ORD-15200,2026-10-07,user366@mail.example,Outdoor,1, $206.96 ,USD
+ORD-15201,02/01/2026,user308@mail.example,Beauty,3,$356.68,usd
+ORD-15204,2026-01-12,user234@mail.example,Outdoor,2,N/A,USD
+ORD-15206,2026-06-15,user376@mail.example,HOME,3,106.22,USD
+ORD-15207,21 Jul 2026,user053@mail.example,HOME,3,93.82,USD
+ORD-15209,2026-07-01, User352@mail.example , books,4,31.21,USD
+ORD-15211,2026-09-27,user301@mail.example, beauty,1, $83.86 ,USD
+ORD-15212,2026-12-02,user069@mail.example,Toys,3,$22.50,USD
+ORD-15214,2026-11-06,user079@mail.example,Outdoor,3,€350.73,EUR
+ORD-15217,2026-10-19,user405@mail.example,HOME,2,55.16,USD
+ORD-15219,03/21/2026,once2087@mail.example,Books,2,16.27,USD
+ORD-15223,01/09/2026,user006@mail.example, home,1,N/A,EUR
+ORD-15224,2026-11-25,user062@mail.example,ELECTRONICS,2,$248.64,USD
+ORD-15225,01/04/2026,user157@mail.example, books,4,32.87,EUR
+ORD-15226,07/28/2026,user281@mail.example,Home,2,$107.18,USD
+ORD-15228,2026-11-09,user411@mail.example,Toys,-1,52.96,EUR
+ORD-15230,2026-07-08,USER162@MAIL.EXAMPLE,TOYS,1,56.03,EUR
+ORD-15233,16 Nov 2026,user064@mail.example,Home,2,118.45,USD
+ORD-15237,2026-01-12,user133@mail.example,Home,1,165.78,USD
+ORD-15239,27 Oct 2026,once2096@mail.example,Electronics,2,$314.09,USD
+ORD-15243,2026-02-21,user253@mail.example,Home,1,$230.58,USD
+ORD-15245,05/14/2026,user042@mail.example,electronics  ,1,227.70,USD
+ORD-15247,01/09/2026,user224@mail.example,HOME,2,€300.11,EUR
+ORD-15248,2026-02-26,user279@mail.example,Home,2, 226.50 ,USD
+ORD-15252,2026-01-21,QA5@TEST.example,Home,3, $38.35 ,usd
+ORD-15256,2026-01-14,user351@mail.example,beauty  ,2,108.82,USD
+ORD-15259,2026-11-08,once2103@mail.example,BOOKS,1,€21.07,EUR
+ORD-15263,2026-12-03,USER198@MAIL.EXAMPLE,Beauty,4,49.68,USD
+ORD-15265,23 Nov 2026,user068@mail.example,Books,1, 50.84 ,EUR
+ORD-15266,2026-02-24,user253@mail.example,Electronics,2,254.85,usd
+ORD-15268,2026-08-05,user168@mail.example,electronics  ,1,394.76,EUR
+ORD-15269,2026-01-21,user285@mail.example,Toys,4, 49.70 ,EUR
+ORD-15272,07/07/2026,USER113@MAIL.EXAMPLE,Toys,4,$31.97,USD
+ORD-15273,23 Mar 2026,user096@mail.example, toys,1,$77.66,usd
+ORD-15276,12/03/2026,user185@mail.example,Electronics,1,€356.57,EUR
+ORD-15279,08/24/2026,user071@mail.example,Books,3,9.47,usd
+ORD-15282,2026-01-17,user002@mail.example,electronics  ,-1,289.58,USD
+ORD-15284,01/11/2026,qa3@test.example,Electronics,1,202.40,USD
+ORD-15285,06/18/2026, User033@mail.example ,Toys,3, 44.69 ,USD
+ORD-15289,05/24/2026, User297@mail.example ,Books,3,21.50,USD
+ORD-15292,2026-12-04,QA6@TEST.example,Books,4,38.49,EUR
+ORD-15293,2026-10-01,user097@mail.example,Toys,4, $37.30 ,USD
+ORD-15296,13 Feb 2026,once2119@mail.example,Electronics,4,$497.87,USD
+ORD-15299,2026-03-06,user364@mail.example,ELECTRONICS,2,€515.16,EUR
+ORD-15303,28 Aug 2026,user339@mail.example,Books,2,€19.45,EUR
+ORD-15305,7 Feb 2026,user203@mail.example,Books,1,$24.36,USD
+ORD-15306,04/14/2026,user230@mail.example,Toys,1,71.01,USD
+ORD-15307,2026-09-01,once2124@mail.example,Books,4,55.74,EUR
+ORD-15310,2026-08-08,user293@mail.example, books,3,$53.13,USD
+ORD-15313,2026-11-11,user397@mail.example,Books,3,51.93,EUR
+ORD-15313,2026-11-11,user397@mail.example,Books,3,77.89,EUR
+ORD-15315,09/24/2026,user113@mail.example,Toys,2, 31.18 ,USD
+ORD-15318,10 Sep 2026, User361@mail.example ,Electronics,3,295.36,EUR
+ORD-15320,14 Jan 2026,user408@mail.example, books,4,23.44,USD
+ORD-15323,19 Feb 2026,user136@mail.example,Home,2,167.99,eur
+ORD-15327,2026-11-06,USER047@MAIL.EXAMPLE,Home,2,$173.55,usd
+ORD-15330,2026-01-13,QA4@TEST.example,Home,3, $80.35 ,USD
+ORD-15333,10 Apr 2026,user178@mail.example,Electronics,1,258.32,USD
+ORD-15335,2026-11-27,user240@mail.example,Home,4,$92.88,USD
+ORD-15337,08/24/2026,user118@mail.example,Home,-2,341.20,USD
+ORD-15340,2026-10-02,user336@mail.example,Beauty,3,€28.57,EUR
+ORD-15344,2026-09-17,user057@mail.example,Electronics,3,217.66,USD
+ORD-15345,19 Nov 2026,user273@mail.example,books  ,1,37.60,USD
+ORD-15349,2026-05-26,user313@mail.example,Toys,2,$50.28,USD
+ORD-15351,2026-03-17,user052@mail.example,BOOKS,1,43.52,USD
+ORD-15352,2026-04-20,user007@mail.example,Books,2,16.56,USD
+ORD-15354,05/10/2026,USER149@MAIL.EXAMPLE,ELECTRONICS,4,342.01,USD
+ORD-15358,14 Sep 2026,user044@mail.example,Outdoor,3,$181.75,USD
+ORD-15362,11/06/2026,user269@mail.example,Books,3,13.59,USD
+ORD-15364,04/01/2026, Once2145@mail.example ,Home,-2,220.00,USD
+ORD-15368,2026-06-20,user219@mail.example, books,2,25.18,USD
+ORD-15372,24 Feb 2026,user156@mail.example,Home,4,104.82,USD
+ORD-15375,2026-04-21,once2148@mail.example,Home,2,139.07,EUR
+ORD-15376,2026-07-01,user272@mail.example,beauty  ,2,20.57,USD
